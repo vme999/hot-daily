@@ -1,0 +1,556 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:00:42+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+          "url": "https://www.zhihu.com/question/2109260610127009780",
+          "hot": "918 万热度"
+        },
+        {
+          "title": "广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？",
+          "url": "https://www.zhihu.com/question/2110093786025911195",
+          "hot": "215 万热度"
+        },
+        {
+          "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
+          "url": "https://www.zhihu.com/question/2109732540470620377",
+          "hot": "211 万热度"
+        },
+        {
+          "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+          "url": "https://www.zhihu.com/question/2109645395240431801",
+          "hot": "175 万热度"
+        },
+        {
+          "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+          "url": "https://www.zhihu.com/question/2108257345096659165",
+          "hot": "161 万热度"
+        },
+        {
+          "title": "肯德基为什么总想下架吮指原味鸡？",
+          "url": "https://www.zhihu.com/question/40153529",
+          "hot": "154 万热度"
+        },
+        {
+          "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
+          "url": "https://www.zhihu.com/question/2109975774170014529",
+          "hot": "148 万热度"
+        },
+        {
+          "title": "销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？",
+          "url": "https://www.zhihu.com/question/2109650280723780503",
+          "hot": "141 万热度"
+        },
+        {
+          "title": "「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？",
+          "url": "https://www.zhihu.com/question/2109971136511473499",
+          "hot": "141 万热度"
+        },
+        {
+          "title": "为什么中国人没有使用牙线的习惯？",
+          "url": "https://www.zhihu.com/question/23932999",
+          "hot": "135 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "重量级定调！国常会首提“国家队”，释放重要信号",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34583696",
+          "hot": ""
+        },
+        {
+          "title": "下周有的地方能到30℃？全国多地气温将迎来大回暖",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34583718",
+          "hot": ""
+        },
+        {
+          "title": "人类首次获取的月背月壤在上海科技馆展出",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34584560",
+          "hot": ""
+        },
+        {
+          "title": "当美国民众在抗议数据中心建设浪潮时，他们在抗议些什么",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34556228",
+          "hot": ""
+        },
+        {
+          "title": "长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34583072",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜中国汽车行业到底需要什么样的“快”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34582821",
+          "hot": ""
+        },
+        {
+          "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34583112",
+          "hot": ""
+        },
+        {
+          "title": "歼-35A飞抵珠海，将首次真机进馆展出",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34581386",
+          "hot": ""
+        },
+        {
+          "title": "三家品牌电视开机仍有广告，小米：我们属于互联网电视，但可协助关闭",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34582682",
+          "hot": ""
+        },
+        {
+          "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕，5人被立案审查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34584209",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "户籍工作人员把刘招男改成刘照嫣",
+          "url": "https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3",
+          "hot": "58万"
+        },
+        {
+          "title": "司机送还遗失手机收100元乘客报警",
+          "url": "https://s.weibo.com/weibo?q=%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6",
+          "hot": "41万"
+        },
+        {
+          "title": "冰雪旅游全域升温燃动冬日文旅",
+          "url": "https://s.weibo.com/weibo?q=%E5%86%B0%E9%9B%AA%E6%97%85%E6%B8%B8%E5%85%A8%E5%9F%9F%E5%8D%87%E6%B8%A9%E7%87%83%E5%8A%A8%E5%86%AC%E6%97%A5%E6%96%87%E6%97%85",
+          "hot": "32万"
+        },
+        {
+          "title": "霍启山娜然宣布恋情",
+          "url": "https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85",
+          "hot": "28万"
+        },
+        {
+          "title": "厉娜察觉被点煤气灯",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%AF%9F%E8%A7%89%E8%A2%AB%E7%82%B9%E7%85%A4%E6%B0%94%E7%81%AF",
+          "hot": "24万"
+        },
+        {
+          "title": "皇马vs阿拉维斯",
+          "url": "https://s.weibo.com/weibo?q=%E7%9A%87%E9%A9%ACvs%E9%98%BF%E6%8B%89%E7%BB%B4%E6%96%AF",
+          "hot": "8万"
+        },
+        {
+          "title": "女生回应酒吧蹦迪偶遇于东来",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%94%9F%E5%9B%9E%E5%BA%94%E9%85%92%E5%90%A7%E8%B9%A6%E8%BF%AA%E5%81%B6%E9%81%87%E4%BA%8E%E4%B8%9C%E6%9D%A5",
+          "hot": "8万"
+        },
+        {
+          "title": "曝寡姐美队卷入私密录像风波",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%AF%A1%E5%A7%90%E7%BE%8E%E9%98%9F%E5%8D%B7%E5%85%A5%E7%A7%81%E5%AF%86%E5%BD%95%E5%83%8F%E9%A3%8E%E6%B3%A2",
+          "hot": "7万"
+        },
+        {
+          "title": "宇树机器人杀进美国达人秀总决赛",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B",
+          "hot": "7万"
+        },
+        {
+          "title": "美媒卧底中国电子市场闹大笑话",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%AA%92%E5%8D%A7%E5%BA%95%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%AD%90%E5%B8%82%E5%9C%BA%E9%97%B9%E5%A4%A7%E7%AC%91%E8%AF%9D",
+          "hot": "6万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+          "url": "https://www.ifanr.com/1696077",
+          "hot": ""
+        },
+        {
+          "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+          "url": "https://www.ifanr.com/1696066",
+          "hot": ""
+        },
+        {
+          "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+          "url": "https://www.ifanr.com/1696049",
+          "hot": ""
+        },
+        {
+          "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
+          "url": "https://www.ifanr.com/1696001",
+          "hot": ""
+        },
+        {
+          "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
+          "url": "https://www.ifanr.com/1695987",
+          "hot": ""
+        },
+        {
+          "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
+          "url": "https://www.ifanr.com/1695964",
+          "hot": ""
+        },
+        {
+          "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
+          "url": "https://www.ifanr.com/1695948",
+          "hot": ""
+        },
+        {
+          "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
+          "url": "https://www.ifanr.com/1695936",
+          "hot": ""
+        },
+        {
+          "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展",
+          "url": "https://www.ifanr.com/1695926",
+          "hot": ""
+        },
+        {
+          "title": "43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展",
+          "url": "https://www.ifanr.com/1695915",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "「黑五」值得买：不容错过的数码硬件优惠",
+          "url": "https://sspai.com/post/119651",
+          "hot": ""
+        },
+        {
+          "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+          "url": "https://sspai.com/post/119686",
+          "hot": ""
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 8 部作品",
+          "url": "https://sspai.com/post/119658",
+          "hot": ""
+        },
+        {
+          "title": "「黑五」值得买：不容错过的 App 和服务优惠",
+          "url": "https://sspai.com/post/119601",
+          "hot": ""
+        },
+        {
+          "title": "派早报：1Password 确认内部系统遭入侵等",
+          "url": "https://sspai.com/post/119632",
+          "hot": ""
+        },
+        {
+          "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+          "url": "https://sspai.com/post/116773",
+          "hot": ""
+        },
+        {
+          "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+          "url": "https://sspai.com/post/119563",
+          "hot": ""
+        },
+        {
+          "title": "我用AI做了一张两千年的中国历史地图",
+          "url": "https://sspai.com/post/117510",
+          "hot": ""
+        },
+        {
+          "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+          "url": "https://sspai.com/post/119560",
+          "hot": ""
+        },
+        {
+          "title": "翻开 2027， 值得入手的新年日历推荐",
+          "url": "https://sspai.com/post/119264",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "我最近听到最有水平的两句话",
+          "url": "https://www.huxiu.com/article/4907013.html",
+          "hot": "84.3万"
+        },
+        {
+          "title": "黄仁勋杀回来了，英伟达却回不去了",
+          "url": "https://www.huxiu.com/article/4907867.html",
+          "hot": "66.1万"
+        },
+        {
+          "title": "腾讯到最危险的时刻了？",
+          "url": "https://www.huxiu.com/article/4906811.html",
+          "hot": "61.6万"
+        },
+        {
+          "title": "10个看人极准的细节",
+          "url": "https://www.huxiu.com/article/4908518.html",
+          "hot": "47.9万"
+        },
+        {
+          "title": "B站盈利的代价",
+          "url": "https://www.huxiu.com/article/4908174.html",
+          "hot": "45.3万"
+        },
+        {
+          "title": "我发现，真正的高手都很会闲聊",
+          "url": "https://www.huxiu.com/article/4908203.html",
+          "hot": "42.3万"
+        },
+        {
+          "title": "朋友圈进入集体大失声时代",
+          "url": "https://www.huxiu.com/article/4908188.html",
+          "hot": "39.4万"
+        },
+        {
+          "title": "贬值世代",
+          "url": "https://www.huxiu.com/article/4907424.html",
+          "hot": "38.5万"
+        },
+        {
+          "title": "如果你离异带娃，想再婚，一定要格外慎重",
+          "url": "https://www.huxiu.com/article/4907477.html",
+          "hot": "36.8万"
+        },
+        {
+          "title": "文科最体面的职业，劝退中国年轻人",
+          "url": "https://www.huxiu.com/article/4908607.html",
+          "hot": "36.3万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "elementalsouls / Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "hot": "2.7万"
+        },
+        {
+          "title": "obra / superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "hot": "32.9万"
+        },
+        {
+          "title": "HKUDS / CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "hot": "6.8万"
+        },
+        {
+          "title": "jingyaogong / minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "hot": "7.3万"
+        },
+        {
+          "title": "cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "hot": "2.0万"
+        },
+        {
+          "title": "firecrawl / firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "hot": "21.2万"
+        },
+        {
+          "title": "nginx / nginx",
+          "url": "https://github.com/nginx/nginx",
+          "hot": "3.4万"
+        },
+        {
+          "title": "openvinotoolkit / openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "hot": "1.3万"
+        },
+        {
+          "title": "cathrynlavery / diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "hot": "7.5万"
+        },
+        {
+          "title": "mvanhorn / last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "hot": "7.7万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "hot": "1054 分"
+        },
+        {
+          "title": "Farewell",
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "hot": "1009 分"
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "hot": "901 分"
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "hot": "615 分"
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "hot": "259 分"
+        },
+        {
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "hot": "258 分"
+        },
+        {
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/",
+          "hot": "257 分"
+        },
+        {
+          "title": "Diablo II",
+          "url": "https://www.filfre.net/2026/11/diablo-ii/",
+          "hot": "247 分"
+        },
+        {
+          "title": "Computer Disease (2020)",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "hot": "194 分"
+        },
+        {
+          "title": "Physics Breakthrough Simulator",
+          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "hot": "153 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
+          "url": "https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici",
+          "hot": "50 赞"
+        },
+        {
+          "title": "What If Every AI Model Was a Pokémon? I Built It.",
+          "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+          "hot": "28 赞"
+        },
+        {
+          "title": "30 minutes, they said 😅",
+          "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+          "hot": "39 赞"
+        },
+        {
+          "title": "One Developer, Five Roles",
+          "url": "https://dev.to/thethirdcup/one-developer-five-roles-43id",
+          "hot": "40 赞"
+        },
+        {
+          "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+          "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+          "hot": "15 赞"
+        },
+        {
+          "title": "Per My Last Email.",
+          "url": "https://dev.to/debashish_ghosal/per-my-last-email-3p9c",
+          "hot": "13 赞"
+        },
+        {
+          "title": "I put a ghost on Kiro's Approve button",
+          "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+          "hot": "8 赞"
+        },
+        {
+          "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+          "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
+          "hot": "2 赞"
+        },
+        {
+          "title": "Can AI agents maintain our software architecture documentation?",
+          "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+          "hot": ""
+        },
+        {
+          "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
+          "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a",
+          "hot": "2 赞"
+        }
+      ]
+    }
+  ]
+}
