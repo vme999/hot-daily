@@ -1,0 +1,556 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:00:43+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？",
+          "url": "https://www.zhihu.com/question/2110493581592848260",
+          "hot": "710 万热度"
+        },
+        {
+          "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
+          "url": "https://www.zhihu.com/question/2110294327440011837",
+          "hot": "310 万热度"
+        },
+        {
+          "title": "如何评价刚播出的俄剧《斯大林》？",
+          "url": "https://www.zhihu.com/question/2109645263338054421",
+          "hot": "232 万热度"
+        },
+        {
+          "title": "董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？",
+          "url": "https://www.zhihu.com/question/2109463374316820029",
+          "hot": "180 万热度"
+        },
+        {
+          "title": "马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？",
+          "url": "https://www.zhihu.com/question/2110101769749636540",
+          "hot": "169 万热度"
+        },
+        {
+          "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
+          "url": "https://www.zhihu.com/question/2110074920109720252",
+          "hot": "151 万热度"
+        },
+        {
+          "title": "如何看待蔚来李斌称「速成车」标签是对中国智能电动汽车产业这么多年创新的污名化？这一争议的本质是什么？",
+          "url": "https://www.zhihu.com/question/2109699944902926920",
+          "hot": "141 万热度"
+        },
+        {
+          "title": "A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？",
+          "url": "https://www.zhihu.com/question/2110398274209145463",
+          "hot": "132 万热度"
+        },
+        {
+          "title": "如何评价《潜伏》里的谢若林？",
+          "url": "https://www.zhihu.com/question/31000436",
+          "hot": "116 万热度"
+        },
+        {
+          "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
+          "url": "https://www.zhihu.com/question/2087908973966116312",
+          "hot": "114 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34588503",
+          "hot": ""
+        },
+        {
+          "title": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34589118",
+          "hot": ""
+        },
+        {
+          "title": "谭案说法｜北大教师遭医疗损害单眼近乎失明维权11年获赔388万元，锁定证据是关键",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587310",
+          "hot": ""
+        },
+        {
+          "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587450",
+          "hot": ""
+        },
+        {
+          "title": "人民锐评：“Human省”论文一路过关，问题不只在作者",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34586719",
+          "hot": ""
+        },
+        {
+          "title": "言短意长｜是时候让仿品退出博物馆了",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587765",
+          "hot": ""
+        },
+        {
+          "title": "湖北成立联合调查组，对公安县丹水河受污染情况展开调查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34588470",
+          "hot": ""
+        },
+        {
+          "title": "湛江一女大学生校门口过斑马线被撞致颅内出血，多方回应",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34583540",
+          "hot": ""
+        },
+        {
+          "title": "气候资讯｜11月全球前沿气候科学研究&极端天气气候事件",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34539313",
+          "hot": ""
+        },
+        {
+          "title": "100比101不敌黎巴嫩，中国男篮致歉",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34590413",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "神23回地球",
+          "url": "https://s.weibo.com/weibo?q=%E7%A5%9E23%E5%9B%9E%E5%9C%B0%E7%90%83",
+          "hot": "63万"
+        },
+        {
+          "title": "中国男篮vs黎巴嫩男篮",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AEvs%E9%BB%8E%E5%B7%B4%E5%AB%A9%E7%94%B7%E7%AF%AE",
+          "hot": "60万"
+        },
+        {
+          "title": "服务消费上新解锁美好生活新体验",
+          "url": "https://s.weibo.com/weibo?q=%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C",
+          "hot": "59万"
+        },
+        {
+          "title": "厉娜和何洁谁在说谎",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E",
+          "hot": "59万"
+        },
+        {
+          "title": "中国男篮客场不敌黎巴嫩",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%AE%A2%E5%9C%BA%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9",
+          "hot": "43万"
+        },
+        {
+          "title": "黎家盈出舱了",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%BA%E8%88%B1%E4%BA%86",
+          "hot": "40万"
+        },
+        {
+          "title": "巴基斯坦航天员出舱了",
+          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%BA%86",
+          "hot": "26万"
+        },
+        {
+          "title": "李在明登山鞋底开裂脱落画面",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%99%BB%E5%B1%B1%E9%9E%8B%E5%BA%95%E5%BC%80%E8%A3%82%E8%84%B1%E8%90%BD%E7%94%BB%E9%9D%A2",
+          "hot": "25万"
+        },
+        {
+          "title": "上海偶遇肖战",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%81%B6%E9%81%87%E8%82%96%E6%88%98",
+          "hot": "20万"
+        },
+        {
+          "title": "中国男篮致歉",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89",
+          "hot": "18万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+          "url": "https://www.ifanr.com/1696099",
+          "hot": ""
+        },
+        {
+          "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+          "url": "https://www.ifanr.com/1696077",
+          "hot": ""
+        },
+        {
+          "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+          "url": "https://www.ifanr.com/1696066",
+          "hot": ""
+        },
+        {
+          "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+          "url": "https://www.ifanr.com/1696049",
+          "hot": ""
+        },
+        {
+          "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
+          "url": "https://www.ifanr.com/1696001",
+          "hot": ""
+        },
+        {
+          "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+          "url": "https://www.ifanr.com/1696135",
+          "hot": ""
+        },
+        {
+          "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
+          "url": "https://www.ifanr.com/1695987",
+          "hot": ""
+        },
+        {
+          "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
+          "url": "https://www.ifanr.com/1695964",
+          "hot": ""
+        },
+        {
+          "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
+          "url": "https://www.ifanr.com/1695948",
+          "hot": ""
+        },
+        {
+          "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
+          "url": "https://www.ifanr.com/1695936",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "url": "https://sspai.com/post/119766",
+          "hot": ""
+        },
+        {
+          "title": "ArcZip：更关心「下一步」的解压工具",
+          "url": "https://sspai.com/post/119133",
+          "hot": ""
+        },
+        {
+          "title": "「黑五」值得买：不容错过的数码硬件优惠",
+          "url": "https://sspai.com/post/119651",
+          "hot": ""
+        },
+        {
+          "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+          "url": "https://sspai.com/post/119686",
+          "hot": ""
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 8 部作品",
+          "url": "https://sspai.com/post/119658",
+          "hot": ""
+        },
+        {
+          "title": "「黑五」值得买：不容错过的 App 和服务优惠",
+          "url": "https://sspai.com/post/119601",
+          "hot": ""
+        },
+        {
+          "title": "派早报：1Password 确认内部系统遭入侵等",
+          "url": "https://sspai.com/post/119632",
+          "hot": ""
+        },
+        {
+          "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+          "url": "https://sspai.com/post/116773",
+          "hot": ""
+        },
+        {
+          "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+          "url": "https://sspai.com/post/119563",
+          "hot": ""
+        },
+        {
+          "title": "我用AI做了一张两千年的中国历史地图",
+          "url": "https://sspai.com/post/117510",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "黄仁勋杀回来了，英伟达却回不去了",
+          "url": "https://www.huxiu.com/article/4907867.html",
+          "hot": "66.6万"
+        },
+        {
+          "title": "10个看人极准的细节",
+          "url": "https://www.huxiu.com/article/4908518.html",
+          "hot": "49.2万"
+        },
+        {
+          "title": "B站盈利的代价",
+          "url": "https://www.huxiu.com/article/4908174.html",
+          "hot": "45.9万"
+        },
+        {
+          "title": "我发现，真正的高手都很会闲聊",
+          "url": "https://www.huxiu.com/article/4908203.html",
+          "hot": "43.1万"
+        },
+        {
+          "title": "朋友圈进入集体大失声时代",
+          "url": "https://www.huxiu.com/article/4908188.html",
+          "hot": "41.0万"
+        },
+        {
+          "title": "文科最体面的职业，劝退中国年轻人",
+          "url": "https://www.huxiu.com/article/4908607.html",
+          "hot": "38.3万"
+        },
+        {
+          "title": "农行这么强，“亲儿子”怎么垫底了？",
+          "url": "https://www.huxiu.com/article/4908686.html",
+          "hot": "37.4万"
+        },
+        {
+          "title": "00后做世界模型，还没毕业已拿到百亿估值",
+          "url": "https://www.huxiu.com/article/4905426.html",
+          "hot": "35.5万"
+        },
+        {
+          "title": "小米汽车，利润突然掉头",
+          "url": "https://www.huxiu.com/article/4908133.html",
+          "hot": "31.8万"
+        },
+        {
+          "title": "“转人工”、“转人工”、“给我转人工！”",
+          "url": "https://www.huxiu.com/article/4908298.html",
+          "hot": "30.7万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "elementalsouls / Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "hot": "2.9万"
+        },
+        {
+          "title": "obra / superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "hot": "33.0万"
+        },
+        {
+          "title": "HKUDS / CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "hot": "6.8万"
+        },
+        {
+          "title": "jingyaogong / minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "hot": "7.3万"
+        },
+        {
+          "title": "cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "hot": "2.0万"
+        },
+        {
+          "title": "firecrawl / firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "hot": "21.3万"
+        },
+        {
+          "title": "nginx / nginx",
+          "url": "https://github.com/nginx/nginx",
+          "hot": "3.4万"
+        },
+        {
+          "title": "openvinotoolkit / openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "hot": "1.3万"
+        },
+        {
+          "title": "cathrynlavery / diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "hot": "7.5万"
+        },
+        {
+          "title": "mvanhorn / last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "hot": "7.7万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Why I can't sell you a €1 email inbox",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "hot": "648 分"
+        },
+        {
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "hot": "590 分"
+        },
+        {
+          "title": "The Math Behind Counter-Strike Surfing",
+          "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+          "hot": "281 分"
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "hot": "280 分"
+        },
+        {
+          "title": "\"This message has been on the screen for almost two hours now.\"",
+          "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+          "hot": "214 分"
+        },
+        {
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "hot": "207 分"
+        },
+        {
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "url": "https://github.com/abedegno/borland-reborn",
+          "hot": "193 分"
+        },
+        {
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "hot": "185 分"
+        },
+        {
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "hot": "183 分"
+        },
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "hot": "179 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+          "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+          "hot": "69 赞"
+        },
+        {
+          "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+          "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+          "hot": "66 赞"
+        },
+        {
+          "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+          "url": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
+          "hot": "10 赞"
+        },
+        {
+          "title": "No model grades the model. Then who grades the gate?",
+          "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+          "hot": "4 赞"
+        },
+        {
+          "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+          "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+          "hot": "8 赞"
+        },
+        {
+          "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+          "url": "https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm",
+          "hot": "17 赞"
+        },
+        {
+          "title": "Node can finally mask WebSocket frames without a native addon",
+          "url": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+          "hot": "6 赞"
+        },
+        {
+          "title": "BeeLadybug: born from a daydream",
+          "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+          "hot": "21 赞"
+        },
+        {
+          "title": "I Want to Become a Google Developer Expert. Here's My Plan.",
+          "url": "https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4",
+          "hot": "2 赞"
+        },
+        {
+          "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+          "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+          "hot": "23 赞"
+        }
+      ]
+    }
+  ]
+}
