@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:00:42+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？",
+          "url": "https://www.zhihu.com/question/2111195290569131837",
+          "hot": "1071 万热度"
+        },
+        {
+          "title": "12 名师范生入职三个月被通知「不能聘用」，贵州安顺市已通报，后续该如何合理处置？",
+          "url": "https://www.zhihu.com/question/2110916820332962311",
+          "hot": "293 万热度"
+        },
+        {
+          "title": "京东烧钱 500 亿做外卖订单份额仅 5%，其花钱效率和美团阿里差在哪？",
+          "url": "https://www.zhihu.com/question/2108991666476553662",
+          "hot": "243 万热度"
+        },
+        {
+          "title": "怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?",
+          "url": "https://www.zhihu.com/question/2110360942190109969",
+          "hot": "205 万热度"
+        },
+        {
+          "title": "你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？",
+          "url": "https://www.zhihu.com/question/2109579163854181474",
+          "hot": "168 万热度"
+        },
+        {
+          "title": "股神巴菲特去世，如何评价他的一生？他给这个世界留下了什么？",
+          "url": "https://www.zhihu.com/question/2111361694308081788",
+          "hot": "152 万热度"
+        },
+        {
+          "title": "究竟是我们高估了黎曼猜想的难度还是低估了ai？",
+          "url": "https://www.zhihu.com/question/2107811957806059845",
+          "hot": "137 万热度"
+        },
+        {
+          "title": "网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？",
+          "url": "https://www.zhihu.com/question/2110323116136035814",
+          "hot": "127 万热度"
+        },
+        {
+          "title": "如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？",
+          "url": "https://www.zhihu.com/question/2110686990966449367",
+          "hot": "120 万热度"
+        },
+        {
+          "title": "豆包工作开始面向医护群体免费，能真的对医护人员有帮助吗？",
+          "url": "https://www.zhihu.com/question/2111143574821495442",
+          "hot": "116 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "中共中央举行纪念朱德同志诞辰140周年座谈会，习近平发表重要讲话",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34600664",
+          "hot": ""
+        },
+        {
+          "title": "详讯丨习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34602845",
+          "hot": ""
+        },
+        {
+          "title": "“中餐”申遗成功！我国入选联合国教科文组织非遗名录、名册项目总数居世界第一",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34600481",
+          "hot": ""
+        },
+        {
+          "title": "实测货拉拉“运赃”漏洞：下单全程不用露面，上锁的车照样运",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34600817",
+          "hot": ""
+        },
+        {
+          "title": "广电总局部署微短剧专项治理，切实解决低俗化等问题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34604178",
+          "hot": ""
+        },
+        {
+          "title": "新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34597691",
+          "hot": ""
+        },
+        {
+          "title": "上海地铁就“计次票出现状况”致歉：已快速恢复正常，将持续优化软件系统",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34600050",
+          "hot": ""
+        },
+        {
+          "title": "四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰一审被判死缓",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34601071",
+          "hot": ""
+        },
+        {
+          "title": "沃伦·巴菲特去世，终年96岁",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34605872",
+          "hot": ""
+        },
+        {
+          "title": "力箭一号首次进行海上发射，成功执行“一箭3星”发射任务",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34597698",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "日本推人事件致3.8万人受影响",
+          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E8%87%B43.8%E4%B8%87%E4%BA%BA%E5%8F%97%E5%BD%B1%E5%93%8D",
+          "hot": "63万"
+        },
+        {
+          "title": "哈尔滨一初中2026级新生仅3人",
+          "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA",
+          "hot": "47万"
+        },
+        {
+          "title": "幸福河湖的10年答卷",
+          "url": "https://s.weibo.com/weibo?q=%E5%B9%B8%E7%A6%8F%E6%B2%B3%E6%B9%96%E7%9A%8410%E5%B9%B4%E7%AD%94%E5%8D%B7",
+          "hot": "35万"
+        },
+        {
+          "title": "杭州一电车起火193秒发生7次爆炸",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB193%E7%A7%92%E5%8F%91%E7%94%9F7%E6%AC%A1%E7%88%86%E7%82%B8",
+          "hot": "35万"
+        },
+        {
+          "title": "黄仁勋穿西装打领带抵达美国国会",
+          "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A",
+          "hot": "22万"
+        },
+        {
+          "title": "这竟然是赵本山家晚饭吃的菜",
+          "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%AB%9F%E7%84%B6%E6%98%AF%E8%B5%B5%E6%9C%AC%E5%B1%B1%E5%AE%B6%E6%99%9A%E9%A5%AD%E5%90%83%E7%9A%84%E8%8F%9C",
+          "hot": "22万"
+        },
+        {
+          "title": "企业境外投资所得税缴纳三大误区",
+          "url": "https://s.weibo.com/weibo?q=%E4%BC%81%E4%B8%9A%E5%A2%83%E5%A4%96%E6%8A%95%E8%B5%84%E6%89%80%E5%BE%97%E7%A8%8E%E7%BC%B4%E7%BA%B3%E4%B8%89%E5%A4%A7%E8%AF%AF%E5%8C%BA",
+          "hot": "21万"
+        },
+        {
+          "title": "傅如乔退圈",
+          "url": "https://s.weibo.com/weibo?q=%E5%82%85%E5%A6%82%E4%B9%94%E9%80%80%E5%9C%88",
+          "hot": "20万"
+        },
+        {
+          "title": "杉杉来了赶上好时候了",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86",
+          "hot": "17万"
+        },
+        {
+          "title": "厉娜广告文案被指内涵许飞",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%B9%BF%E5%91%8A%E6%96%87%E6%A1%88%E8%A2%AB%E6%8C%87%E5%86%85%E6%B6%B5%E8%AE%B8%E9%A3%9E",
+          "hot": "13万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+          "url": "https://www.ifanr.com/1697104",
+          "hot": ""
+        },
+        {
+          "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+          "url": "https://www.ifanr.com/1697071",
+          "hot": ""
+        },
+        {
+          "title": "后 AI 时代，创造力即生产力",
+          "url": "https://www.ifanr.com/1697035",
+          "hot": ""
+        },
+        {
+          "title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
+          "url": "https://www.ifanr.com/1696879",
+          "hot": ""
+        },
+        {
+          "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+          "url": "https://www.ifanr.com/1696832",
+          "hot": ""
+        },
+        {
+          "title": "突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时",
+          "url": "https://www.ifanr.com/1696846",
+          "hot": ""
+        },
+        {
+          "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
+          "url": "https://www.ifanr.com/1696839",
+          "hot": ""
+        },
+        {
+          "title": "早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价",
+          "url": "https://www.ifanr.com/1696015",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+          "url": "https://www.ifanr.com/1696778",
+          "hot": ""
+        },
+        {
+          "title": "L3 级架构，是长期主义的起点",
+          "url": "https://www.ifanr.com/1696749",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+          "url": "https://sspai.com/post/119862",
+          "hot": ""
+        },
+        {
+          "title": "往返日本数次，这是我的东京购物地图",
+          "url": "https://sspai.com/post/119848",
+          "hot": ""
+        },
+        {
+          "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+          "url": "https://sspai.com/post/119006",
+          "hot": ""
+        },
+        {
+          "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+          "url": "https://sspai.com/post/119840",
+          "hot": ""
+        },
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/119811",
+          "hot": ""
+        },
+        {
+          "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+          "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+          "hot": ""
+        },
+        {
+          "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+          "url": "https://sspai.com/post/119669",
+          "hot": ""
+        },
+        {
+          "title": "思维导图：要自己「画」，不要「读」别人的",
+          "url": "https://sspai.com/post/119533",
+          "hot": ""
+        },
+        {
+          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "url": "https://sspai.com/post/119766",
+          "hot": ""
+        },
+        {
+          "title": "ArcZip：更关心「下一步」的解压工具",
+          "url": "https://sspai.com/post/119133",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "10个看人极准的细节",
+          "url": "https://www.huxiu.com/article/4908518.html",
+          "hot": "58.5万"
+        },
+        {
+          "title": "一代人有一代人的文化垃圾",
+          "url": "https://www.huxiu.com/article/4908688.html",
+          "hot": "48.8万"
+        },
+        {
+          "title": "我发现，真正的高手都很会闲聊",
+          "url": "https://www.huxiu.com/article/4908203.html",
+          "hot": "48.5万"
+        },
+        {
+          "title": "文科最体面的职业，劝退中国年轻人",
+          "url": "https://www.huxiu.com/article/4908607.html",
+          "hot": "43.3万"
+        },
+        {
+          "title": "冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写",
+          "url": "https://www.huxiu.com/article/4909142.html",
+          "hot": "41.4万"
+        },
+        {
+          "title": "农行这么强，“亲儿子”怎么垫底了？",
+          "url": "https://www.huxiu.com/article/4908686.html",
+          "hot": "39.7万"
+        },
+        {
+          "title": "00后做世界模型，还没毕业已拿到百亿估值",
+          "url": "https://www.huxiu.com/article/4905426.html",
+          "hot": "37.3万"
+        },
+        {
+          "title": "“转人工”、“转人工”、“给我转人工！”",
+          "url": "https://www.huxiu.com/article/4908298.html",
+          "hot": "34.0万"
+        },
+        {
+          "title": "我终于发现了世界上最好的工作",
+          "url": "https://www.huxiu.com/article/4908804.html",
+          "hot": "31.9万"
+        },
+        {
+          "title": "6折具身老股，没人接",
+          "url": "https://www.huxiu.com/article/4909288.html",
+          "hot": "32.1万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "elementalsouls / Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "hot": "3.2万"
+        },
+        {
+          "title": "obra / superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "hot": "33.1万"
+        },
+        {
+          "title": "HKUDS / CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "hot": "6.9万"
+        },
+        {
+          "title": "jingyaogong / minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "hot": "7.4万"
+        },
+        {
+          "title": "cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "hot": "2.1万"
+        },
+        {
+          "title": "firecrawl / firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "hot": "21.5万"
+        },
+        {
+          "title": "nginx / nginx",
+          "url": "https://github.com/nginx/nginx",
+          "hot": "3.4万"
+        },
+        {
+          "title": "openvinotoolkit / openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "hot": "1.3万"
+        },
+        {
+          "title": "cathrynlavery / diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "hot": "7.7万"
+        },
+        {
+          "title": "mvanhorn / last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "hot": "7.9万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "hot": "907 分"
+        },
+        {
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "hot": "828 分"
+        },
+        {
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "hot": "513 分"
+        },
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "hot": "463 分"
+        },
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "hot": "417 分"
+        },
+        {
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "hot": "410 分"
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/",
+          "hot": "344 分"
+        },
+        {
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "hot": "330 分"
+        },
+        {
+          "title": "C++ needs to catch up",
+          "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+          "hot": "311 分"
+        },
+        {
+          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "url": "https://hugo0.com/micromorts",
+          "hot": "297 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "I didn't know what a \"git forge\" was until last month",
+          "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+          "hot": "42 赞"
+        },
+        {
+          "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+          "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+          "hot": "28 赞"
+        },
+        {
+          "title": "Trying My Hand at Writing WGSL Shaders",
+          "url": "https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p",
+          "hot": "5 赞"
+        },
+        {
+          "title": "The Third Cup: Where Do I Go From Here?",
+          "url": "https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d",
+          "hot": "48 赞"
+        },
+        {
+          "title": "Your Network Is Your Net Worth. Does It Actually Matter?",
+          "url": "https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn",
+          "hot": "29 赞"
+        },
+        {
+          "title": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password",
+          "url": "https://dev.to/playfulprogramming/connect-claude-code-or-codex-to-a-raspberry-pi-without-sharing-your-password-29m4",
+          "hot": "5 赞"
+        },
+        {
+          "title": "Sealing My Own Experiment",
+          "url": "https://dev.to/kenwalger/sealing-my-own-experiment-1674",
+          "hot": "11 赞"
+        },
+        {
+          "title": "[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook & 26-Minute End-to-End Run",
+          "url": "https://dev.to/gde/antigravity-in-action-building-a-fully-automated-dev-team-with-google-antigravity-swarm-playbook-3hcd",
+          "hot": "1 赞"
+        },
+        {
+          "title": "Tuesday music",
+          "url": "https://dev.to/necoz/tuesday-music-2m4a",
+          "hot": "45 赞"
+        },
+        {
+          "title": "What If Developers Could Bring Their Own AI Models to a Cursor-Like IDE?",
+          "url": "https://dev.to/necoz/what-if-developers-could-bring-their-own-ai-models-to-a-cursor-like-ide-1gb2",
+          "hot": "34 赞"
+        }
+      ]
+    }
+  ]
+}
