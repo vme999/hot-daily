@@ -285,6 +285,12 @@ a:hover { text-decoration: underline; }
 }
 .month-row .chip { font-weight: 500; color: var(--muted); }
 .month-row .chip:hover { color: var(--text); }
+.month-row .chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
 .month { scroll-margin-top: 112px; }
 .month-title {
   display: flex;
