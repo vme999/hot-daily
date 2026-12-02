@@ -299,6 +299,12 @@ a:hover { text-decoration: underline; }
 }
 .month-row .chip { font-weight: 500; color: var(--muted); }
 .month-row .chip:hover { color: var(--text); }
+.month-row .chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
 .month { scroll-margin-top: 112px; }
 .month-title {
   display: flex;
@@ -501,6 +507,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 INDEX_JS = """(function () {
   var years = Array.prototype.slice.call(document.querySelectorAll(".year-chip"));
   var months = Array.prototype.slice.call(document.querySelectorAll(".month-chip"));
+  var sections = Array.prototype.slice.call(document.querySelectorAll(".month"));
   function selectYear(year) {
     years.forEach(function (chip) {
       chip.setAttribute("aria-pressed", String(chip.dataset.year === year));
@@ -509,33 +516,52 @@ INDEX_JS = """(function () {
       chip.hidden = chip.dataset.year !== year;
     });
   }
-  function openMonth(section) {
-    var details = section && section.querySelector("details");
-    if (details) details.open = true;
+  function syncChips(section) {
+    months.forEach(function (chip) {
+      chip.setAttribute(
+        "aria-pressed",
+        String(!!section && chip.dataset.target === section.id)
+      );
+    });
   }
-  function jump(section) {
+  function openSection(section, scroll) {
     if (!section) return;
     selectYear(section.dataset.year);
-    openMonth(section);
-    section.scrollIntoView({ behavior: "smooth", block: "start" });
+    sections.forEach(function (other) {
+      if (other === section) return;
+      var details = other.querySelector("details");
+      if (details) details.open = false;
+    });
+    var details = section.querySelector("details");
+    if (details) details.open = true;
+    syncChips(section);
+    if (scroll) section.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+  sections.forEach(function (section) {
+    var details = section.querySelector("details");
+    if (!details) return;
+    details.addEventListener("toggle", function () {
+      if (details.open) openSection(section, false);
+      else syncChips(null);
+    });
+  });
   years.forEach(function (chip) {
     chip.addEventListener("click", function () {
-      jump(document.querySelector('.month[data-year="' + chip.dataset.year + '"]'));
+      openSection(
+        document.querySelector('.month[data-year="' + chip.dataset.year + '"]'),
+        true
+      );
     });
   });
   months.forEach(function (chip) {
     chip.addEventListener("click", function () {
-      jump(document.getElementById(chip.dataset.target));
+      openSection(document.getElementById(chip.dataset.target), true);
     });
   });
   var hash = location.hash.replace("#", "");
   if (hash) {
     var target = document.getElementById(hash);
-    if (target && target.classList.contains("month")) {
-      selectYear(target.dataset.year);
-      openMonth(target);
-    }
+    if (target && target.classList.contains("month")) openSection(target, false);
   }
 })();"""
 
@@ -650,10 +676,10 @@ def render_index(records: list[dict]) -> str:
         )
         month_chips = "".join(
             f'<button type="button" class="chip month-chip" data-year="{year_month[:4]}" '
-            f'data-target="m-{year_month}"'
+            f'data-target="m-{year_month}" aria-pressed="{str(index == 0).lower()}"'
             f'{" hidden" if year_month[:4] != years[0] else ""}>'
             f"{int(year_month[5:])}月</button>"
-            for year_month in groups
+            for index, year_month in enumerate(groups)
         )
         filters = (
             '<nav class="filters" aria-label="按年月筛选">'
