@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:01:24+08:00",
+  "time": "09:01",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？",
+          "url": "https://www.zhihu.com/question/2111844258558890741",
+          "hot": "1252 万热度"
+        },
+        {
+          "title": "长期早睡是一种怎样的体验？",
+          "url": "https://www.zhihu.com/question/32260203",
+          "hot": "333 万热度"
+        },
+        {
+          "title": "这两年电池厂商都疯狂卷磷酸铁锂电池，为什么没有人去卷三元锂呢？",
+          "url": "https://www.zhihu.com/question/1956391838735926558",
+          "hot": "206 万热度"
+        },
+        {
+          "title": "如何评价综艺《后会友期》第八期？",
+          "url": "https://www.zhihu.com/question/2111785958995670386",
+          "hot": "184 万热度"
+        },
+        {
+          "title": "DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？",
+          "url": "https://www.zhihu.com/question/2111456186310595419",
+          "hot": "155 万热度"
+        },
+        {
+          "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
+          "url": "https://www.zhihu.com/question/2111523632942007889",
+          "hot": "150 万热度"
+        },
+        {
+          "title": "演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？",
+          "url": "https://www.zhihu.com/question/2108926191084233430",
+          "hot": "132 万热度"
+        },
+        {
+          "title": "《知识分子》曝一博士生以审稿人身份向作者索款 2000 元，同行评议为何变成生意？如何看待这件事情？",
+          "url": "https://www.zhihu.com/question/2111800876994262024",
+          "hot": "121 万热度"
+        },
+        {
+          "title": "如何评价库洛科技登记《游戏主线剧情流程循火之旅》这一著作权信息？",
+          "url": "https://www.zhihu.com/question/2111755898226058190",
+          "hot": "118 万热度"
+        },
+        {
+          "title": "为什么老外的house是独栋，中国的别墅也建成小区的形式?",
+          "url": "https://www.zhihu.com/question/1040826990",
+          "hot": "110 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34606965",
+          "hot": ""
+        },
+        {
+          "title": "沈晓明被查，湖南省委常委会召开会议：坚决拥护党中央决定",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34613593",
+          "hot": ""
+        },
+        {
+          "title": "机构：重点城市二手住宅11月成交同比增17%，港澳居民赴大湾区购房需求升温",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34613455",
+          "hot": ""
+        },
+        {
+          "title": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34614140",
+          "hot": ""
+        },
+        {
+          "title": "城事｜十二月短袖返场！南方暖热再破纪录，中东部雨雪将至",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34607879",
+          "hot": ""
+        },
+        {
+          "title": "再创新高！腾讯混元Hy4系列模型单日Tokens调用量突破100万亿，跻身最强开源模型之列",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34615244",
+          "hot": ""
+        },
+        {
+          "title": "女子称妇科手术后体内发现一只手套：院方质疑女子自行塞入，云南卫健部门已介入处理",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34609402",
+          "hot": ""
+        },
+        {
+          "title": "湖南益阳一女子未戴头盔骑电动车闯红灯被撞，交警认定其负全责",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34613581",
+          "hot": ""
+        },
+        {
+          "title": "华中师范大学：全天候禁止携带犬只进入，将协同公安机关依法依规处置无主犬、流浪犬",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34614668",
+          "hot": ""
+        },
+        {
+          "title": "铁路客运价格新规月底施行，有哪些新变化？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34615253",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "红楼梦的小戏骨们就这样暴力长开",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E7%25BA%25A2%25E6%25A5%25BC%25E6%25A2%25A6%25E7%259A%2584%25E5%25B0%258F%25E6%2588%258F%25E9%25AA%25A8%25E4%25BB%25AC%25E5%25B0%25B1%25E8%25BF%2599%25E6%25A0%25B7%25E6%259A%25B4%25E5%258A%259B%25E9%2595%25BF%25E5%25BC%2580",
+          "hot": "57万"
+        },
+        {
+          "title": "英伟达市值一夜蒸发7900亿元",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E8%258B%25B1%25E4%25BC%259F%25E8%25BE%25BE%25E5%25B8%2582%25E5%2580%25BC%25E4%25B8%2580%25E5%25A4%259C%25E8%2592%25B8%25E5%258F%25917900%25E4%25BA%25BF%25E5%2585%2583",
+          "hot": "40万"
+        },
+        {
+          "title": "2026网络执法成效主题宣传",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D2026%25E7%25BD%2591%25E7%25BB%259C%25E6%2589%25A7%25E6%25B3%2595%25E6%2588%2590%25E6%2595%2588%25E4%25B8%25BB%25E9%25A2%2598%25E5%25AE%25A3%25E4%25BC%25A0",
+          "hot": "33万"
+        },
+        {
+          "title": "霸王茶姬逆水寒联名",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E9%259C%25B8%25E7%258E%258B%25E8%258C%25B6%25E5%25A7%25AC%25E9%2580%2586%25E6%25B0%25B4%25E5%25AF%2592%25E8%2581%2594%25E5%2590%258D",
+          "hot": "24万"
+        },
+        {
+          "title": "我国癌症从感染型向生活型转变",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E6%2588%2591%25E5%259B%25BD%25E7%2599%258C%25E7%2597%2587%25E4%25BB%258E%25E6%2584%259F%25E6%259F%2593%25E5%259E%258B%25E5%2590%2591%25E7%2594%259F%25E6%25B4%25BB%25E5%259E%258B%25E8%25BD%25AC%25E5%258F%2598",
+          "hot": "13万"
+        },
+        {
+          "title": "睡前9分钟修复皮质醇快速入睡",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E7%259D%25A1%25E5%2589%258D9%25E5%2588%2586%25E9%2592%259F%25E4%25BF%25AE%25E5%25A4%258D%25E7%259A%25AE%25E8%25B4%25A8%25E9%2586%2587%25E5%25BF%25AB%25E9%2580%259F%25E5%2585%25A5%25E7%259D%25A1",
+          "hot": "11万"
+        },
+        {
+          "title": "中戏演员说600一天没法接",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25B8%25AD%25E6%2588%258F%25E6%25BC%2594%25E5%2591%2598%25E8%25AF%25B4600%25E4%25B8%2580%25E5%25A4%25A9%25E6%25B2%25A1%25E6%25B3%2595%25E6%258E%25A5",
+          "hot": "11万"
+        },
+        {
+          "title": "晒太阳补充维D的常见误区",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E6%2599%2592%25E5%25A4%25AA%25E9%2598%25B3%25E8%25A1%25A5%25E5%2585%2585%25E7%25BB%25B4D%25E7%259A%2584%25E5%25B8%25B8%25E8%25A7%2581%25E8%25AF%25AF%25E5%258C%25BA",
+          "hot": "11万"
+        },
+        {
+          "title": "世界泳联回应张展硕夺冠",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25B8%2596%25E7%2595%258C%25E6%25B3%25B3%25E8%2581%2594%25E5%259B%259E%25E5%25BA%2594%25E5%25BC%25A0%25E5%25B1%2595%25E7%25A1%2595%25E5%25A4%25BA%25E5%2586%25A0",
+          "hot": "11万"
+        },
+        {
+          "title": "后会友期 变质",
+          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%2590%258E%25E4%25BC%259A%25E5%258F%258B%25E6%259C%259F%2B%25E5%258F%2598%25E8%25B4%25A8",
+          "hot": "10万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+          "url": "https://www.ifanr.com/1698418",
+          "hot": ""
+        },
+        {
+          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+          "url": "https://www.ifanr.com/1698237",
+          "hot": ""
+        },
+        {
+          "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+          "url": "https://www.ifanr.com/1698206",
+          "hot": ""
+        },
+        {
+          "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+          "url": "https://www.ifanr.com/1698183",
+          "hot": ""
+        },
+        {
+          "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+          "url": "https://www.ifanr.com/1698142",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+          "url": "https://www.ifanr.com/1698121",
+          "hot": ""
+        },
+        {
+          "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+          "url": "https://www.ifanr.com/1698035",
+          "hot": ""
+        },
+        {
+          "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+          "url": "https://www.ifanr.com/1697716",
+          "hot": ""
+        },
+        {
+          "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+          "url": "https://www.ifanr.com/1697756",
+          "hot": ""
+        },
+        {
+          "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+          "url": "https://www.ifanr.com/1697968",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+          "url": "https://sspai.com/post/119984",
+          "hot": ""
+        },
+        {
+          "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+          "url": "https://sspai.com/post/119988",
+          "hot": ""
+        },
+        {
+          "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+          "url": "https://sspai.com/post/119957",
+          "hot": ""
+        },
+        {
+          "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+          "url": "https://sspai.com/post/119930",
+          "hot": ""
+        },
+        {
+          "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+          "url": "https://sspai.com/post/119918",
+          "hot": ""
+        },
+        {
+          "title": "入门到精通：从今天开始成为感冒专家",
+          "url": "https://sspai.com/post/84574",
+          "hot": ""
+        },
+        {
+          "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+          "url": "https://sspai.com/post/119867",
+          "hot": ""
+        },
+        {
+          "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+          "url": "https://sspai.com/post/119902",
+          "hot": ""
+        },
+        {
+          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+          "url": "https://sspai.com/post/119862",
+          "hot": ""
+        },
+        {
+          "title": "往返日本数次，这是我的东京购物地图",
+          "url": "https://sspai.com/post/119848",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "一代人有一代人的文化垃圾",
+          "url": "https://www.huxiu.com/article/4908688.html",
+          "hot": "57.8万"
+        },
+        {
+          "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
+          "url": "https://www.huxiu.com/article/4909724.html",
+          "hot": "55.5万"
+        },
+        {
+          "title": "冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写",
+          "url": "https://www.huxiu.com/article/4909142.html",
+          "hot": "45.4万"
+        },
+        {
+          "title": "一个简单但非常顶级的社交原则",
+          "url": "https://www.huxiu.com/article/4909709.html",
+          "hot": "45.5万"
+        },
+        {
+          "title": "董明珠痛骂的造车害虫，到底是谁？",
+          "url": "https://www.huxiu.com/article/4909572.html",
+          "hot": "41.8万"
+        },
+        {
+          "title": "是时候重估中芯国际了",
+          "url": "https://www.huxiu.com/article/4907844.html",
+          "hot": "42.1万"
+        },
+        {
+          "title": "6折具身老股，没人接",
+          "url": "https://www.huxiu.com/article/4909288.html",
+          "hot": "36.3万"
+        },
+        {
+          "title": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
+          "url": "https://www.huxiu.com/article/4910071.html",
+          "hot": "34.7万"
+        },
+        {
+          "title": "世界第一大国，人口也要负增长了",
+          "url": "https://www.huxiu.com/article/4910182.html",
+          "hot": "34.7万"
+        },
+        {
+          "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界",
+          "url": "https://www.huxiu.com/article/4909374.html",
+          "hot": "32.9万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "elementalsouls / Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "hot": "3.4万"
+        },
+        {
+          "title": "obra / superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "hot": "33.2万"
+        },
+        {
+          "title": "HKUDS / CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "hot": "7.1万"
+        },
+        {
+          "title": "jingyaogong / minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "hot": "7.5万"
+        },
+        {
+          "title": "cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "hot": "2.1万"
+        },
+        {
+          "title": "firecrawl / firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "hot": "21.6万"
+        },
+        {
+          "title": "nginx / nginx",
+          "url": "https://github.com/nginx/nginx",
+          "hot": "3.4万"
+        },
+        {
+          "title": "openvinotoolkit / openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "hot": "1.4万"
+        },
+        {
+          "title": "cathrynlavery / diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "hot": "7.9万"
+        },
+        {
+          "title": "mvanhorn / last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "hot": "8.0万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Prelude 9B open European model",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "hot": "793 分"
+        },
+        {
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "hot": "744 分"
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "hot": "604 分"
+        },
+        {
+          "title": "How Far Behind Are Open-Weight Models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "hot": "491 分"
+        },
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "hot": "396 分"
+        },
+        {
+          "title": "Laravel for COBOL",
+          "url": "https://github.com/pihedy/laravel-cobol",
+          "hot": "367 分"
+        },
+        {
+          "title": "NixOS 26.11",
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+          "hot": "344 分"
+        },
+        {
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "hot": "279 分"
+        },
+        {
+          "title": "Transferring Human Thoughts into Qwen",
+          "url": "https://ruxytrace.com/research/thought-transfer/",
+          "hot": "209 分"
+        },
+        {
+          "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+          "hot": "192 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "The Third Cup: A Place to Land",
+          "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+          "hot": "98 赞"
+        },
+        {
+          "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+          "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+          "hot": "24 赞"
+        },
+        {
+          "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+          "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+          "hot": "32 赞"
+        },
+        {
+          "title": "🛠️🐈 Catbot's Job Hunting Tool",
+          "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+          "hot": "25 赞"
+        },
+        {
+          "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+          "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+          "hot": "17 赞"
+        },
+        {
+          "title": "How to Use Engineering Metrics Without Turning Them Into a Scoreboard",
+          "url": "https://dev.to/pixel-wraith/how-to-use-engineering-metrics-without-turning-them-into-a-scoreboard-5b2n",
+          "hot": "5 赞"
+        },
+        {
+          "title": "Trading maintenance branches for build complexity",
+          "url": "https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835",
+          "hot": "8 赞"
+        },
+        {
+          "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
+          "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
+          "hot": "21 赞"
+        },
+        {
+          "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+          "url": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
+          "hot": "10 赞"
+        },
+        {
+          "title": "System Colors in CSS",
+          "url": "https://dev.to/alvaromontoro/system-colors-in-css-18j",
+          "hot": "3 赞"
+        }
+      ]
+    }
+  ]
+}
