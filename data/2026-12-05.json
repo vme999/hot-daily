@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:00:42+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？",
+          "url": "https://www.zhihu.com/question/2112217130133409806",
+          "hot": "325 万热度"
+        },
+        {
+          "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
+          "url": "https://www.zhihu.com/question/2112152076054688842",
+          "hot": "305 万热度"
+        },
+        {
+          "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
+          "url": "https://www.zhihu.com/question/2111882333594968803",
+          "hot": "209 万热度"
+        },
+        {
+          "title": "如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？",
+          "url": "https://www.zhihu.com/question/2112144233972999685",
+          "hot": "154 万热度"
+        },
+        {
+          "title": "如何评价“全面实行中小学生每天一节体育课”？",
+          "url": "https://www.zhihu.com/question/2111751735890928919",
+          "hot": "149 万热度"
+        },
+        {
+          "title": "如何评价小米YU7GT 将于 2027 年 1 月 1 日起上调售价至 40.99 万元起？",
+          "url": "https://www.zhihu.com/question/2111075898581574010",
+          "hot": "130 万热度"
+        },
+        {
+          "title": "《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？",
+          "url": "https://www.zhihu.com/question/2108282758170679188",
+          "hot": "112 万热度"
+        },
+        {
+          "title": "大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？",
+          "url": "https://www.zhihu.com/question/2111215123067048395",
+          "hot": "110 万热度"
+        },
+        {
+          "title": "怎么评价 Jetbrains 启动自愿离职计划，IDE 是不是要消失了？",
+          "url": "https://www.zhihu.com/question/2111527672887223691",
+          "hot": "99 万热度"
+        },
+        {
+          "title": "怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？",
+          "url": "https://www.zhihu.com/question/2112311755045070718",
+          "hot": "98 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34624973",
+          "hot": ""
+        },
+        {
+          "title": "德国前总理：美国在意分化欧洲，欧洲不能无条件顺从",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34625768",
+          "hot": ""
+        },
+        {
+          "title": "通过“闲鱼”等二手交易平台出售闲置物品是否需缴纳个税？官方回应",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34623627",
+          "hot": ""
+        },
+        {
+          "title": "香港名媛蔡天凤遇害案宣判，法官斥凶手“不只是谋杀，是屠杀”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34623212",
+          "hot": ""
+        },
+        {
+          "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34624584",
+          "hot": ""
+        },
+        {
+          "title": "国家文物局成功追索中国被盗文物",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34624982",
+          "hot": ""
+        },
+        {
+          "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34622195",
+          "hot": ""
+        },
+        {
+          "title": "纽约华裔厨师遇袭画面曝光：从地铁车厢被追打到站台，倒地后头部遭踩踏",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34622261",
+          "hot": ""
+        },
+        {
+          "title": "兴业银行员工被指套路客户向第三人借贷，泰州金融监管分局：已对该行采取监管措施",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34608322",
+          "hot": ""
+        },
+        {
+          "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34629890",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "特斯拉FSD付费租赁体验",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+          "hot": "58万"
+        },
+        {
+          "title": "小林制药毒保健品已致数百人死亡",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+          "hot": "41万"
+        },
+        {
+          "title": "探访海南热带雨林国家公园",
+          "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
+          "hot": "34万"
+        },
+        {
+          "title": "央视鸿蒙星光盛典",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E9%B8%BF%E8%92%99%E6%98%9F%E5%85%89%E7%9B%9B%E5%85%B8",
+          "hot": "28万"
+        },
+        {
+          "title": "唐嫣新剧一个月房贷还八万",
+          "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87",
+          "hot": "16万"
+        },
+        {
+          "title": "肖战喜欢孙燕姿整整21年",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4",
+          "hot": "15万"
+        },
+        {
+          "title": "纳斯达克23小时交易",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B23%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93",
+          "hot": "14万"
+        },
+        {
+          "title": "网传氨糖可根治关节炎系谣言",
+          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E4%BC%A0%E6%B0%A8%E7%B3%96%E5%8F%AF%E6%A0%B9%E6%B2%BB%E5%85%B3%E8%8A%82%E7%82%8E%E7%B3%BB%E8%B0%A3%E8%A8%80",
+          "hot": "12万"
+        },
+        {
+          "title": "张佳宁营业照旁有婴儿车",
+          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BD%B3%E5%AE%81%E8%90%A5%E4%B8%9A%E7%85%A7%E6%97%81%E6%9C%89%E5%A9%B4%E5%84%BF%E8%BD%A6",
+          "hot": "9万"
+        },
+        {
+          "title": "特斯拉FSD入华鲶鱼效应",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%85%A5%E5%8D%8E%E9%B2%B6%E9%B1%BC%E6%95%88%E5%BA%94",
+          "hot": "9万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+          "url": "https://www.ifanr.com/1698837",
+          "hot": ""
+        },
+        {
+          "title": "AI 已经能「开盒」所有人",
+          "url": "https://www.ifanr.com/1698594",
+          "hot": ""
+        },
+        {
+          "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+          "url": "https://www.ifanr.com/1698489",
+          "hot": ""
+        },
+        {
+          "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+          "url": "https://www.ifanr.com/1698418",
+          "hot": ""
+        },
+        {
+          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+          "url": "https://www.ifanr.com/1698237",
+          "hot": ""
+        },
+        {
+          "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+          "url": "https://www.ifanr.com/1698206",
+          "hot": ""
+        },
+        {
+          "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+          "url": "https://www.ifanr.com/1698183",
+          "hot": ""
+        },
+        {
+          "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+          "url": "https://www.ifanr.com/1698142",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+          "url": "https://www.ifanr.com/1698121",
+          "hot": ""
+        },
+        {
+          "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+          "url": "https://www.ifanr.com/1698035",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "url": "https://sspai.com/post/120038",
+          "hot": ""
+        },
+        {
+          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "url": "https://sspai.com/post/119145",
+          "hot": ""
+        },
+        {
+          "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+          "url": "https://sspai.com/post/119956",
+          "hot": ""
+        },
+        {
+          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+          "url": "https://sspai.com/post/119998",
+          "hot": ""
+        },
+        {
+          "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+          "url": "https://sspai.com/post/119984",
+          "hot": ""
+        },
+        {
+          "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+          "url": "https://sspai.com/post/119988",
+          "hot": ""
+        },
+        {
+          "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+          "url": "https://sspai.com/post/119957",
+          "hot": ""
+        },
+        {
+          "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+          "url": "https://sspai.com/post/119930",
+          "hot": ""
+        },
+        {
+          "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+          "url": "https://sspai.com/post/119918",
+          "hot": ""
+        },
+        {
+          "title": "入门到精通：从今天开始成为感冒专家",
+          "url": "https://sspai.com/post/84574",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "一代人有一代人的文化垃圾",
+          "url": "https://www.huxiu.com/article/4908688.html",
+          "hot": "62.1万"
+        },
+        {
+          "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
+          "url": "https://www.huxiu.com/article/4909724.html",
+          "hot": "60.7万"
+        },
+        {
+          "title": "黄仁勋为什么非要透露自己和黄乐睡了很多次？",
+          "url": "https://www.huxiu.com/article/4910732.html",
+          "hot": "56.6万"
+        },
+        {
+          "title": "是时候重估中芯国际了",
+          "url": "https://www.huxiu.com/article/4907844.html",
+          "hot": "52.0万"
+        },
+        {
+          "title": "一个简单但非常顶级的社交原则",
+          "url": "https://www.huxiu.com/article/4909709.html",
+          "hot": "48.0万"
+        },
+        {
+          "title": "冯骥的8000字长文：他说对了最难说对的地方，但下一段不归他写",
+          "url": "https://www.huxiu.com/article/4909142.html",
+          "hot": "46.8万"
+        },
+        {
+          "title": "董明珠痛骂的造车害虫，到底是谁？",
+          "url": "https://www.huxiu.com/article/4909572.html",
+          "hot": "44.6万"
+        },
+        {
+          "title": "世界第一大国，人口也要负增长了",
+          "url": "https://www.huxiu.com/article/4910182.html",
+          "hot": "42.9万"
+        },
+        {
+          "title": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
+          "url": "https://www.huxiu.com/article/4910071.html",
+          "hot": "36.9万"
+        },
+        {
+          "title": "6折具身老股，没人接",
+          "url": "https://www.huxiu.com/article/4909288.html",
+          "hot": "36.9万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "mattpocock / skills",
+          "url": "https://github.com/mattpocock/skills",
+          "hot": "34.0万"
+        },
+        {
+          "title": "bitcoin / bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "hot": "9.1万"
+        },
+        {
+          "title": "thesysdev / openui",
+          "url": "https://github.com/thesysdev/openui",
+          "hot": "1.7万"
+        },
+        {
+          "title": "andrewyng / openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "hot": "2.0万"
+        },
+        {
+          "title": "Universidade-Livre / ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "hot": "2.1万"
+        },
+        {
+          "title": "ravindu644 / Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "hot": "3076"
+        },
+        {
+          "title": "BitterSecurity / Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "hot": "7186"
+        },
+        {
+          "title": "Infisical / infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "hot": "3.1万"
+        },
+        {
+          "title": "cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "hot": "2.2万"
+        },
+        {
+          "title": "ChromeDevTools / chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "hot": "6.1万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "hot": "740 分"
+        },
+        {
+          "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+          "hot": "654 分"
+        },
+        {
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "hot": "465 分"
+        },
+        {
+          "title": "Avoiding embarrassment is getting expensive",
+          "url": "https://tornikeo.com/avoiding-embarrassment/",
+          "hot": "443 分"
+        },
+        {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv",
+          "hot": "395 分"
+        },
+        {
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "hot": "345 分"
+        },
+        {
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com",
+          "hot": "342 分"
+        },
+        {
+          "title": "HN Jobs Trends",
+          "url": "https://hnjobs.mathieularose.com/",
+          "hot": "300 分"
+        },
+        {
+          "title": "Got PQC?",
+          "url": "https://www.gotpqc.com",
+          "hot": "296 分"
+        },
+        {
+          "title": "An OS with no threads: The Actor Model",
+          "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+          "hot": "289 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "What was your win this week?",
+          "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+          "hot": "75 赞"
+        },
+        {
+          "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+          "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+          "hot": "61 赞"
+        },
+        {
+          "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+          "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+          "hot": "52 赞"
+        },
+        {
+          "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+          "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+          "hot": "58 赞"
+        },
+        {
+          "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+          "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+          "hot": "14 赞"
+        },
+        {
+          "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+          "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+          "hot": "87 赞"
+        },
+        {
+          "title": "☕ The Weekly Coffee #01 💟",
+          "url": "https://dev.to/thethirdcup/the-weekly-coffee-01-2374",
+          "hot": "49 赞"
+        },
+        {
+          "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+          "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+          "hot": "11 赞"
+        },
+        {
+          "title": "What Becoming a Developer Taught Me",
+          "url": "https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7",
+          "hot": "28 赞"
+        },
+        {
+          "title": "Do I need a laptop with a lot of RAM in 2026?",
+          "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
+          "hot": "22 赞"
+        }
+      ]
+    }
+  ]
+}
