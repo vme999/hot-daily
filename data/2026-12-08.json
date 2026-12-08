@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:00:47+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？",
+          "url": "https://www.zhihu.com/question/2113276539303487391",
+          "hot": "314 万热度"
+        },
+        {
+          "title": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
+          "url": "https://www.zhihu.com/question/2113032793701750646",
+          "hot": "300 万热度"
+        },
+        {
+          "title": "广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？",
+          "url": "https://www.zhihu.com/question/2113327369889003137",
+          "hot": "224 万热度"
+        },
+        {
+          "title": "中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2113363648899051990",
+          "hot": "216 万热度"
+        },
+        {
+          "title": "C919、C929等国产大飞机亮相中国航展，中国商飞首日获超200架订单，怎样看待这一成绩？",
+          "url": "https://www.zhihu.com/question/2113301822706410700",
+          "hot": "208 万热度"
+        },
+        {
+          "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
+          "url": "https://www.zhihu.com/question/2113205883715055769",
+          "hot": "182 万热度"
+        },
+        {
+          "title": "既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？",
+          "url": "https://www.zhihu.com/question/2112112803897263829",
+          "hot": "181 万热度"
+        },
+        {
+          "title": "如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？",
+          "url": "https://www.zhihu.com/question/2113016033703368335",
+          "hot": "176 万热度"
+        },
+        {
+          "title": "儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？",
+          "url": "https://www.zhihu.com/question/2112914618263905757",
+          "hot": "166 万热度"
+        },
+        {
+          "title": "你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？",
+          "url": "https://www.zhihu.com/question/2107159006787670549",
+          "hot": "155 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "中共中央政治局召开会议，中共中央总书记习近平主持会议",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34645190",
+          "hot": ""
+        },
+        {
+          "title": "上海市委主要负责同志职务调整",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34646570",
+          "hot": ""
+        },
+        {
+          "title": "上海市召开全市领导干部会议，石泰峰宣布中央决定，张国清讲话",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34647385",
+          "hot": ""
+        },
+        {
+          "title": "大学应有的模样｜少一些量化考核，多一些成长留白",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34555572",
+          "hot": ""
+        },
+        {
+          "title": "全年接待两百多万海外游客背后：一座新晋5A古镇的“主客共享”之道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34607685",
+          "hot": ""
+        },
+        {
+          "title": "中华全国总工会原党组成员、书记处书记、副主席张世平被提起公诉",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34643640",
+          "hot": ""
+        },
+        {
+          "title": "中国科学院发布关于网传“中国天眼”付费参观的情况通报",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34647314",
+          "hot": ""
+        },
+        {
+          "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34644547",
+          "hot": ""
+        },
+        {
+          "title": "言短意长｜别让“以犬制犬”变成“狗咬狗”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34643424",
+          "hot": ""
+        },
+        {
+          "title": "中国男子在东京推人坠轨致死，外交部：中国没有所谓的“仇日教育”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34645592",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "纽约法官安慰17岁杀人嫌犯",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF",
+          "hot": "62万"
+        },
+        {
+          "title": "美国华人处境",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E5%A4%84%E5%A2%83",
+          "hot": "46万"
+        },
+        {
+          "title": "文化中国行大雪节气",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E5%8C%96%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94",
+          "hot": "36万"
+        },
+        {
+          "title": "肩颈不舒服试试靠墙拉伸",
+          "url": "https://s.weibo.com/weibo?q=%E8%82%A9%E9%A2%88%E4%B8%8D%E8%88%92%E6%9C%8D%E8%AF%95%E8%AF%95%E9%9D%A0%E5%A2%99%E6%8B%89%E4%BC%B8",
+          "hot": "13万"
+        },
+        {
+          "title": "贾玲低调打磨新片",
+          "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E4%BD%8E%E8%B0%83%E6%89%93%E7%A3%A8%E6%96%B0%E7%89%87",
+          "hot": "8万"
+        },
+        {
+          "title": "陈赫家里到处漏水只有健身房不漏",
+          "url": "https://s.weibo.com/weibo?q=%E9%99%88%E8%B5%AB%E5%AE%B6%E9%87%8C%E5%88%B0%E5%A4%84%E6%BC%8F%E6%B0%B4%E5%8F%AA%E6%9C%89%E5%81%A5%E8%BA%AB%E6%88%BF%E4%B8%8D%E6%BC%8F",
+          "hot": "8万"
+        },
+        {
+          "title": "厉娜",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C",
+          "hot": "8万"
+        },
+        {
+          "title": "同事回应表白被拒后霸凌女子5年",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8C%E4%BA%8B%E5%9B%9E%E5%BA%94%E8%A1%A8%E7%99%BD%E8%A2%AB%E6%8B%92%E5%90%8E%E9%9C%B8%E5%87%8C%E5%A5%B3%E5%AD%905%E5%B9%B4",
+          "hot": "8万"
+        },
+        {
+          "title": "A股定心丸来了",
+          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E5%AE%9A%E5%BF%83%E4%B8%B8%E6%9D%A5%E4%BA%86",
+          "hot": "8万"
+        },
+        {
+          "title": "印度网红拍干净列车被垃圾抢镜",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E7%BD%91%E7%BA%A2%E6%8B%8D%E5%B9%B2%E5%87%80%E5%88%97%E8%BD%A6%E8%A2%AB%E5%9E%83%E5%9C%BE%E6%8A%A2%E9%95%9C",
+          "hot": "8万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+          "url": "https://www.ifanr.com/1699340",
+          "hot": ""
+        },
+        {
+          "title": "国产大模型的天花板，不该由英伟达决定",
+          "url": "https://www.ifanr.com/1699315",
+          "hot": ""
+        },
+        {
+          "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+          "url": "https://www.ifanr.com/1699290",
+          "hot": ""
+        },
+        {
+          "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+          "url": "https://www.ifanr.com/1699109",
+          "hot": ""
+        },
+        {
+          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+          "url": "https://www.ifanr.com/1699139",
+          "hot": ""
+        },
+        {
+          "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+          "url": "https://www.ifanr.com/1699083",
+          "hot": ""
+        },
+        {
+          "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+          "url": "https://www.ifanr.com/1699040",
+          "hot": ""
+        },
+        {
+          "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+          "url": "https://www.ifanr.com/1698533",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+          "url": "https://www.ifanr.com/1698991",
+          "hot": ""
+        },
+        {
+          "title": "鸿蒙星光盛典把排面留给伙伴",
+          "url": "https://www.ifanr.com/1698898",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/120157",
+          "hot": ""
+        },
+        {
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "url": "https://sspai.com/post/120120",
+          "hot": ""
+        },
+        {
+          "title": "LaunchOS：原生的启动台，给念旧的你",
+          "url": "https://sspai.com/post/103701",
+          "hot": ""
+        },
+        {
+          "title": "派早报：特斯拉 FSD 在中国落地",
+          "url": "https://sspai.com/post/120108",
+          "hot": ""
+        },
+        {
+          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+          "url": "https://sspai.com/post/119330",
+          "hot": ""
+        },
+        {
+          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+          "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+          "hot": ""
+        },
+        {
+          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+          "url": "https://sspai.com/post/120053",
+          "hot": ""
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "url": "https://sspai.com/post/120038",
+          "hot": ""
+        },
+        {
+          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "url": "https://sspai.com/post/119145",
+          "hot": ""
+        },
+        {
+          "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+          "url": "https://sspai.com/post/119956",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "黄仁勋为什么非要透露自己和黄乐睡了很多次？",
+          "url": "https://www.huxiu.com/article/4910732.html",
+          "hot": "123.1万"
+        },
+        {
+          "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
+          "url": "https://www.huxiu.com/article/4909724.html",
+          "hot": "69.7万"
+        },
+        {
+          "title": "是时候重估中芯国际了",
+          "url": "https://www.huxiu.com/article/4907844.html",
+          "hot": "58.5万"
+        },
+        {
+          "title": "董明珠痛骂的造车害虫，到底是谁？",
+          "url": "https://www.huxiu.com/article/4909572.html",
+          "hot": "48.8万"
+        },
+        {
+          "title": "世界第一大国，人口也要负增长了",
+          "url": "https://www.huxiu.com/article/4910182.html",
+          "hot": "47.6万"
+        },
+        {
+          "title": "湖南零食帮：把价格打穿，然后被价格困住",
+          "url": "https://www.huxiu.com/article/4910703.html",
+          "hot": "43.9万"
+        },
+        {
+          "title": "又一个大师进去了",
+          "url": "https://www.huxiu.com/article/4910813.html",
+          "hot": "43.5万"
+        },
+        {
+          "title": "苹果吃瘪的大坑，字节又跳进去了？",
+          "url": "https://www.huxiu.com/article/4910558.html",
+          "hot": "43.6万"
+        },
+        {
+          "title": "绝望的年轻人，正让国家变成恐惧之地",
+          "url": "https://www.huxiu.com/article/4910350.html",
+          "hot": "39.6万"
+        },
+        {
+          "title": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
+          "url": "https://www.huxiu.com/article/4910071.html",
+          "hot": "37.8万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "RinDig / icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "hot": "8821"
+        },
+        {
+          "title": "Niko1221 / Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "hot": "5.6万"
+        },
+        {
+          "title": "bitcoin / bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "hot": "9.2万"
+        },
+        {
+          "title": "thesysdev / openui",
+          "url": "https://github.com/thesysdev/openui",
+          "hot": "2.1万"
+        },
+        {
+          "title": "Infisical / infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "hot": "3.3万"
+        },
+        {
+          "title": "jesdga95 / basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "hot": "4023"
+        },
+        {
+          "title": "magnitudedev / magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "hot": "1.2万"
+        },
+        {
+          "title": "unslothai / unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "hot": "8.2万"
+        },
+        {
+          "title": "jundot / omlx",
+          "url": "https://github.com/jundot/omlx",
+          "hot": "2.5万"
+        },
+        {
+          "title": "lukasz-madon / awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "hot": "5.4万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "hot": "613 分"
+        },
+        {
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "hot": "518 分"
+        },
+        {
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "hot": "496 分"
+        },
+        {
+          "title": "So all software is free as in money now?",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "hot": "486 分"
+        },
+        {
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "hot": "424 分"
+        },
+        {
+          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "hot": "356 分"
+        },
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "hot": "346 分"
+        },
+        {
+          "title": "Tesla and SpaceX end talks over merger",
+          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+          "hot": "305 分"
+        },
+        {
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "url": "https://wasmdroid.dev/",
+          "hot": "301 分"
+        },
+        {
+          "title": "Ask HN: Is Learning a Waste of Time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "hot": "292 分"
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "name": "dev.to",
+      "icon": "dev",
+      "color": "#6366f1",
+      "home": "https://dev.to/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+          "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+          "hot": "67 赞"
+        },
+        {
+          "title": "The latent heat of developer tools",
+          "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+          "hot": "19 赞"
+        },
+        {
+          "title": "I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉",
+          "url": "https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g",
+          "hot": "55 赞"
+        },
+        {
+          "title": "The Startup Café, Part 3: 17 More Chairs at the Table ☕",
+          "url": "https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2",
+          "hot": "68 赞"
+        },
+        {
+          "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+          "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+          "hot": "37 赞"
+        },
+        {
+          "title": "Testing bug reports that never touched a SQLite database",
+          "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+          "hot": "18 赞"
+        },
+        {
+          "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+          "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+          "hot": "23 赞"
+        },
+        {
+          "title": "Hello, Necoz! A dashboard for how our projects are doing 😺",
+          "url": "https://dev.to/necoz/hello-necoz-a-dashboard-for-how-our-projects-are-doing-2b8e",
+          "hot": "38 赞"
+        },
+        {
+          "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+          "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+          "hot": "19 赞"
+        },
+        {
+          "title": "Technical Certifications or Management Ones. Which Way Would You Bet?",
+          "url": "https://dev.to/josaphatstar/technical-certifications-or-management-ones-which-way-would-you-bet-1im0",
+          "hot": "3 赞"
+        }
+      ]
+    }
+  ]
+}
