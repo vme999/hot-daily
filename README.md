@@ -25,7 +25,7 @@ The root URL always shows the newest snapshot; past issues are listed at
 | Weibo | codelife aggregate API |
 | ifanr | official RSS |
 | SSPAI | official RSS |
-| 36Kr | codelife aggregate API |
+| 36Kr | official hot rank API |
 | Huxiu | codelife aggregate API |
 | GitHub Trending | codelife (Trending Today) |
 | Hacker News | HN Algolia `front_page` |

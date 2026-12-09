@@ -27,7 +27,7 @@ UA = (
 
 
 def request(url: str, headers: dict | None = None, timeout: int = 20,
-            encoding: str = "utf-8") -> str:
+            encoding: str = "utf-8", body: bytes | None = None) -> str:
     hdrs = {
         "User-Agent": UA,
         "Accept": "*/*",
@@ -37,7 +37,7 @@ def request(url: str, headers: dict | None = None, timeout: int = 20,
     last: Exception | None = None
     for _ in range(2):
         try:
-            req = urllib.request.Request(url, headers=hdrs)
+            req = urllib.request.Request(url, data=body, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
                 if resp.headers.get("Content-Encoding") == "gzip":
@@ -184,7 +184,32 @@ def src_hackernews() -> list[dict]:
 
 
 def src_36kr() -> list[dict]:
-    return codelife("Q1Vd5Ko85R")
+    """36氪官方热榜接口（codelife 只返回 8 条，官方接口可拿到完整榜单）。"""
+    payload = json.dumps({
+        "partner_id": "wap",
+        "param": {"siteId": 1, "platformId": 2},
+        "timestamp": int(time.time() * 1000),
+    }).encode()
+    data = json.loads(request(
+        "https://gateway.36kr.com/api/mis/nav/home/nav/rank/hot",
+        {"Content-Type": "application/json"},
+        body=payload,
+    ))
+    items = []
+    for row in (data.get("data") or {}).get("hotRankList") or []:
+        material = row.get("templateMaterial") or {}
+        title = clean_text(material.get("widgetTitle"))
+        item_id = row.get("itemId")
+        if not title or not item_id:
+            continue
+        items.append({
+            "title": title,
+            "url": f"https://www.36kr.com/p/{item_id}",
+            "hot": "",
+        })
+        if len(items) >= LIMIT:
+            break
+    return items
 
 
 SOURCES = [
