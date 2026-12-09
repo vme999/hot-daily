@@ -25,10 +25,10 @@ The root URL always shows the newest snapshot; past issues are listed at
 | Weibo | codelife aggregate API |
 | ifanr | official RSS |
 | SSPAI | official RSS |
+| 36Kr | codelife aggregate API |
 | Huxiu | codelife aggregate API |
 | GitHub Trending | codelife (Trending Today) |
 | Hacker News | HN Algolia `front_page` |
-| dev.to | dev.to API (top of last day, shows reactions) |
 
 ## Deployment
 

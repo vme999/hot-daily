@@ -183,26 +183,8 @@ def src_hackernews() -> list[dict]:
     return items
 
 
-def src_devto() -> list[dict]:
-    data = json_get(
-        "https://dev.to/api/articles?top=1&per_page=20",
-        {"Accept": "application/json"},
-    )
-    items = []
-    for row in data if isinstance(data, list) else []:
-        title = clean_text(row.get("title"))
-        url = row.get("url") or ""
-        if not title or not url:
-            continue
-        reactions = row.get("public_reactions_count") or 0
-        items.append({
-            "title": title,
-            "url": url,
-            "hot": f"{reactions} 赞" if reactions else "",
-        })
-        if len(items) >= LIMIT:
-            break
-    return items
+def src_36kr() -> list[dict]:
+    return codelife("Q1Vd5Ko85R")
 
 
 SOURCES = [
@@ -211,10 +193,10 @@ SOURCES = [
     ("weibo", "微博热搜", "微", "#e6162d", "https://s.weibo.com/top/summary", src_weibo),
     ("ifanr", "爱范儿", "爱", "#ff5a36", "https://www.ifanr.com/", src_ifanr),
     ("sspai", "少数派", "少", "#1f8aa8", "https://sspai.com/", src_sspai),
+    ("36kr", "36氪", "36", "#0a6cff", "https://36kr.com/", src_36kr),
     ("huxiu", "虎嗅", "嗅", "#ff6a00", "https://www.huxiu.com/", src_huxiu),
     ("github", "GitHub 趋势", "GH", "#24292f", "https://github.com/trending", src_github),
     ("hackernews", "Hacker News", "HN", "#ff6600", "https://news.ycombinator.com/", src_hackernews),
-    ("devto", "dev.to", "dev", "#6366f1", "https://dev.to/", src_devto),
 ]
 
 
