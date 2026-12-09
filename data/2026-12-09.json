@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T17:14:15+08:00",
-  "time": "17:14",
+  "generated_at": "2026-12-09T17:23:21+08:00",
+  "time": "17:23",
   "sources": [
     {
       "id": "zhihu",
@@ -15,52 +15,52 @@
         {
           "title": "如何评价《流浪地球 3》首支片段？",
           "url": "https://www.zhihu.com/question/2113935981166475077",
-          "hot": "1217 万热度"
+          "hot": "1239 万热度"
         },
         {
           "title": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
           "url": "https://www.zhihu.com/question/2113292723277120243",
-          "hot": "849 万热度"
+          "hot": "853 万热度"
         },
         {
           "title": "中国公民梁杰财在纽约遇袭身亡，马斯克、王嘉尔、刘亦菲相继捐款，为什么这次事件能收获这么多关注？",
           "url": "https://www.zhihu.com/question/2113731275160867813",
-          "hot": "648 万热度"
+          "hot": "657 万热度"
         },
         {
           "title": "腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？",
           "url": "https://www.zhihu.com/question/2113732610417504694",
-          "hot": "481 万热度"
+          "hot": "508 万热度"
         },
         {
           "title": "明知道100℃开水几十秒不能杀菌，人们饭前还是坚持用开水烫碗筷的原因是什么？",
           "url": "https://www.zhihu.com/question/2112213200116650101",
-          "hot": "340 万热度"
+          "hot": "346 万热度"
         },
         {
           "title": "女子购「2 大 1 小」自助餐套餐被告知限 0.6 米以下儿童，这合理吗？这算文字游戏吗？",
           "url": "https://www.zhihu.com/question/2113638702958244282",
-          "hot": "261 万热度"
+          "hot": "265 万热度"
         },
         {
           "title": "台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？",
           "url": "https://www.zhihu.com/question/2113639528821019280",
-          "hot": "233 万热度"
+          "hot": "234 万热度"
         },
         {
           "title": "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
           "url": "https://www.zhihu.com/question/2113625920615608822",
-          "hot": "225 万热度"
+          "hot": "226 万热度"
         },
         {
-          "title": "有老外称学中文就去东北，在东北学习中文有哪些独特优势？",
-          "url": "https://www.zhihu.com/question/2110022340297991935",
-          "hot": "221 万热度"
+          "title": "妻儿因木桥断裂坠河离世，丈夫称木桥存在管理过失，当地表示已履行警示职责，政府无责，这个说法站得住脚吗？",
+          "url": "https://www.zhihu.com/question/2111866023108526196",
+          "hot": "218 万热度"
         },
         {
           "title": "《流浪地球3》为什么分上、下部而不是把上部叫3，下部叫4？",
           "url": "https://www.zhihu.com/question/2112487632051749581",
-          "hot": "219 万热度"
+          "hot": "209 万热度"
         }
       ]
     },
@@ -323,11 +323,6 @@
           "hot": ""
         },
         {
-          "title": "马斯克的世纪合并，死在自己人手里",
-          "url": "https://www.36kr.com/p/4103293671589381",
-          "hot": ""
-        },
-        {
           "title": "短剧出海：在没有字节跳动的世界｜深氪",
           "url": "https://www.36kr.com/p/4103402185246208",
           "hot": ""
@@ -353,8 +348,23 @@
           "hot": ""
         },
         {
+          "title": "刚刚，小扎放出最小模型，只花1%，编程反超自家旗舰",
+          "url": "https://www.36kr.com/p/4104368138520327",
+          "hot": ""
+        },
+        {
           "title": "如果美国的AI泡沫破了，中国的AI泡沫也会破",
           "url": "https://www.36kr.com/p/4103498020750853",
+          "hot": ""
+        },
+        {
+          "title": "智驾要收费了？真正改口的只有一家",
+          "url": "https://www.36kr.com/p/4104206179665671",
+          "hot": ""
+        },
+        {
+          "title": "Claude一口气连破8大世纪猜想，横扫数论界",
+          "url": "https://www.36kr.com/p/4103385586845190",
           "hot": ""
         }
       ]
@@ -457,7 +467,7 @@
         {
           "title": "fluxcd / flux2",
           "url": "https://github.com/fluxcd/flux2",
-          "hot": "8773"
+          "hot": "8775"
         },
         {
           "title": "rohitg00 / ai-engineering-from-scratch",
@@ -493,22 +503,22 @@
         {
           "title": "Nano Banana 3",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "hot": "1041 分"
+          "hot": "1047 分"
         },
         {
           "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
           "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "hot": "865 分"
+          "hot": "867 分"
         },
         {
           "title": "Ask HN: I'm burned out",
           "url": "https://news.ycombinator.com/item?id=50808749",
-          "hot": "864 分"
+          "hot": "867 分"
         },
         {
           "title": "The EU is sneaking Chat Control through the backdoor",
           "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-          "hot": "853 分"
+          "hot": "859 分"
         },
         {
           "title": "Security Update Regarding HashiCorp CI Systems",
@@ -518,12 +528,12 @@
         {
           "title": "State of AI, 2026",
           "url": "https://openrouter.ai/state-of-ai/2026",
-          "hot": "455 分"
+          "hot": "457 分"
         },
         {
           "title": "Vega",
           "url": "https://www.nianticspatial.com/blog/vega",
-          "hot": "395 分"
+          "hot": "398 分"
         },
         {
           "title": "Local LLM development is here?",
