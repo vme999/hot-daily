@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:00:44+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "美众议员南希·梅斯主张对梁杰财案17岁嫌犯判死刑，特朗普、多位议员的发声会修改州法，判处嫌犯死刑吗？",
+          "url": "https://www.zhihu.com/question/2114319626448528728",
+          "hot": "306 万热度"
+        },
+        {
+          "title": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
+          "url": "https://www.zhihu.com/question/2114424308470641755",
+          "hot": "277 万热度"
+        },
+        {
+          "title": "如何看待诉状披露 Dario 亲自批准BT下载盗版书库 LibGen，且追溯至 GPT-3 研发时期？",
+          "url": "https://www.zhihu.com/question/2114315371897436119",
+          "hot": "200 万热度"
+        },
+        {
+          "title": "字节内部全员信提出学习苹果、台积电，回归职能化管理，为何要这样调整？过去的事业部制不适合AI时代了吗？",
+          "url": "https://www.zhihu.com/question/2114033366697898064",
+          "hot": "191 万热度"
+        },
+        {
+          "title": "西安铁警通报「女子列车霸座自称养128个人」，扰乱公共交通工具秩序，已被行政拘留，这一处罚力度如何？",
+          "url": "https://www.zhihu.com/question/2114493683508835707",
+          "hot": "188 万热度"
+        },
+        {
+          "title": "男子上班时间取奶茶摔骨裂，申请工伤被拒，人社局称奶茶非「必需的基本生理需要」，有道理吗？该算工伤吗？",
+          "url": "https://www.zhihu.com/question/2114364810188084083",
+          "hot": "149 万热度"
+        },
+        {
+          "title": "2026 珠海航展的「机器狼」进化到什么程度了？挂载的武器是实装还是展示？离形成战斗力还有多远？",
+          "url": "https://www.zhihu.com/question/2113000288047125533",
+          "hot": "140 万热度"
+        },
+        {
+          "title": "为什么普通的中国厨师在美国纽约遭殴打致死，会引发纽约市长、美国总统和首富伊隆•马斯克的关注？",
+          "url": "https://www.zhihu.com/question/2113327399152764553",
+          "hot": "134 万热度"
+        },
+        {
+          "title": "怎样看待泰山挑山工抬3000斤变压器上南天门这件事？",
+          "url": "https://www.zhihu.com/question/2113635062289847234",
+          "hot": "115 万热度"
+        },
+        {
+          "title": "标榜「全网唯一真吃」的吃播博主邓炫疯，被线下粉丝拍到假吃铁证，你怎么看吃播行业屡禁不止的「假吃」乱象？",
+          "url": "https://www.zhihu.com/question/2113569864786957188",
+          "hot": "114 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34671013",
+          "hot": ""
+        },
+        {
+          "title": "“空中小摩托”井喷，反无装备升级：中国航展折射无人机攻防新变革",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34669756",
+          "hot": ""
+        },
+        {
+          "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34668282",
+          "hot": ""
+        },
+        {
+          "title": "中国加入世贸组织25年来，经济总量增长11倍多",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34668395",
+          "hot": ""
+        },
+        {
+          "title": "言短意长｜“身心健康课堂”，最不该发生师生“身心冲突”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665980",
+          "hot": ""
+        },
+        {
+          "title": "言短意长｜天津消协为何“硬刚”奇瑞汽车？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34667707",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34666316",
+          "hot": ""
+        },
+        {
+          "title": "空军“试飞英雄”黄炳新首飞“飞豹”时的遗书公开",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34666320",
+          "hot": ""
+        },
+        {
+          "title": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34670168",
+          "hot": ""
+        },
+        {
+          "title": "甘肃一镇政府被指拖欠44万余元米面款超四年，回复：经费紧张，正在争取",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34668918",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "中央定调生育政策",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
+          "hot": "106万"
+        },
+        {
+          "title": "爱吃苹果糖的人天塌了",
+          "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86",
+          "hot": "54万"
+        },
+        {
+          "title": "中国制造持续向新向优",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98",
+          "hot": "43万"
+        },
+        {
+          "title": "夫妻长期凌晨1点睡觉先后患癌",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C",
+          "hot": "32万"
+        },
+        {
+          "title": "玛莎拉蒂纯电挂尊界标",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E7%BA%AF%E7%94%B5%E6%8C%82%E5%B0%8A%E7%95%8C%E6%A0%87",
+          "hot": "17万"
+        },
+        {
+          "title": "许飞单方面和厉娜断联了",
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8D%95%E6%96%B9%E9%9D%A2%E5%92%8C%E5%8E%89%E5%A8%9C%E6%96%AD%E8%81%94%E4%BA%86",
+          "hot": "16万"
+        },
+        {
+          "title": "虞书欣 宋亚轩",
+          "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3+%E5%AE%8B%E4%BA%9A%E8%BD%A9",
+          "hot": "16万"
+        },
+        {
+          "title": "适当提高退休人员基本养老金",
+          "url": "https://s.weibo.com/weibo?q=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91",
+          "hot": "14万"
+        },
+        {
+          "title": "陈梦揭秘巴黎奥运女单决赛名场面",
+          "url": "https://s.weibo.com/weibo?q=%E9%99%88%E6%A2%A6%E6%8F%AD%E7%A7%98%E5%B7%B4%E9%BB%8E%E5%A5%A5%E8%BF%90%E5%A5%B3%E5%8D%95%E5%86%B3%E8%B5%9B%E5%90%8D%E5%9C%BA%E9%9D%A2",
+          "hot": "8万"
+        },
+        {
+          "title": "甲亢哥被中国机器人复刻动作",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%A4%8D%E5%88%BB%E5%8A%A8%E4%BD%9C",
+          "hot": "8万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+          "url": "https://www.ifanr.com/1700325",
+          "hot": ""
+        },
+        {
+          "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+          "url": "https://www.ifanr.com/1700258",
+          "hot": ""
+        },
+        {
+          "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+          "url": "https://www.ifanr.com/1700223",
+          "hot": ""
+        },
+        {
+          "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+          "url": "https://www.ifanr.com/1700177",
+          "hot": ""
+        },
+        {
+          "title": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？",
+          "url": "https://www.ifanr.com/1700155",
+          "hot": ""
+        },
+        {
+          "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+          "url": "https://www.ifanr.com/1699994",
+          "hot": ""
+        },
+        {
+          "title": "替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……",
+          "url": "https://www.ifanr.com/1700309",
+          "hot": ""
+        },
+        {
+          "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+          "url": "https://www.ifanr.com/1700060",
+          "hot": ""
+        },
+        {
+          "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+          "url": "https://www.ifanr.com/1700019",
+          "hot": ""
+        },
+        {
+          "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+          "url": "https://www.ifanr.com/1699948",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "url": "https://sspai.com/post/117393",
+          "hot": ""
+        },
+        {
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "url": "https://sspai.com/post/93614",
+          "hot": ""
+        },
+        {
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "url": "https://sspai.com/post/120288",
+          "hot": ""
+        },
+        {
+          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+          "url": "https://sspai.com/post/120244",
+          "hot": ""
+        },
+        {
+          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+          "url": "https://sspai.com/post/120224",
+          "hot": ""
+        },
+        {
+          "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+          "url": "https://sspai.com/post/120073",
+          "hot": ""
+        },
+        {
+          "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+          "url": "https://sspai.com/post/120249",
+          "hot": ""
+        },
+        {
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "url": "https://sspai.com/post/120201",
+          "hot": ""
+        },
+        {
+          "title": "我的 2026 年度好物",
+          "url": "https://sspai.com/post/120162",
+          "hot": ""
+        },
+        {
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "url": "https://sspai.com/post/120065",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "GPT-6.3猛龙出洞，OpenAl首曝下一代内部模型，跑分惊人",
+          "url": "https://www.36kr.com/p/4105755272709890",
+          "hot": ""
+        },
+        {
+          "title": "Anthropic自曝上千Claude失控，人类喊停都没用",
+          "url": "https://www.36kr.com/p/4106121178679049",
+          "hot": ""
+        },
+        {
+          "title": "Windows暴雷，微软急发补丁，OpenAI挖出潜伏十余年极危漏洞",
+          "url": "https://www.36kr.com/p/4105715167938056",
+          "hot": ""
+        },
+        {
+          "title": "梁文锋，今年最强VC",
+          "url": "https://www.36kr.com/p/4105872479012358",
+          "hot": ""
+        },
+        {
+          "title": "AI进工厂，为什么赢家反而可能是“最传统”的制造企业？",
+          "url": "https://www.36kr.com/p/4105835986667268",
+          "hot": ""
+        },
+        {
+          "title": "两年了，宗馥莉还是解不开娃娃哈这团乱麻",
+          "url": "https://www.36kr.com/p/4106229382628869",
+          "hot": ""
+        },
+        {
+          "title": "“5-10年实现全民史诗级收入”，马斯克最新访谈聊未来预测：我可能会迟到，但从不爽约",
+          "url": "https://www.36kr.com/p/4105740435736068",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，OpenAI被曝解散了数学团队",
+          "url": "https://www.36kr.com/p/4106006380004869",
+          "hot": ""
+        },
+        {
+          "title": "微软总裁拉响警报：AI之间开始说人类听不懂的「神经语」",
+          "url": "https://www.36kr.com/p/4105718968813064",
+          "hot": ""
+        },
+        {
+          "title": "每问一次AI，要消耗多少水和电？OpenAI发布首份详细测算报告",
+          "url": "https://www.36kr.com/p/4105860597827335",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "苹果吃瘪的大坑，字节又跳进去了？",
+          "url": "https://www.huxiu.com/article/4910558.html",
+          "hot": "65.8万"
+        },
+        {
+          "title": "又一个大师进去了",
+          "url": "https://www.huxiu.com/article/4910813.html",
+          "hot": "48.9万"
+        },
+        {
+          "title": "美团被撞了一下腰",
+          "url": "https://www.huxiu.com/article/4911277.html",
+          "hot": "48.7万"
+        },
+        {
+          "title": "一夜之间，它凭啥从斩杀线翻红？",
+          "url": "https://www.huxiu.com/article/4911354.html",
+          "hot": "45.7万"
+        },
+        {
+          "title": "性早熟的中国孩子，越来越多了",
+          "url": "https://www.huxiu.com/article/4910895.html",
+          "hot": "40.6万"
+        },
+        {
+          "title": "具身公司的桌子要被掀翻了",
+          "url": "https://www.huxiu.com/article/4910294.html",
+          "hot": "37.4万"
+        },
+        {
+          "title": "热搜爆了！小林制药到底害死了多少人？",
+          "url": "https://www.huxiu.com/article/4911170.html",
+          "hot": "37.0万"
+        },
+        {
+          "title": "一个足以改变你人生的人性潜规则",
+          "url": "https://www.huxiu.com/article/4911348.html",
+          "hot": "33.8万"
+        },
+        {
+          "title": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+          "url": "https://www.huxiu.com/article/4911887.html",
+          "hot": "34.0万"
+        },
+        {
+          "title": "永远不要在朋友圈分享3件事",
+          "url": "https://www.huxiu.com/article/4911655.html",
+          "hot": "32.5万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "langbot-app / LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "hot": "2.2万"
+        },
+        {
+          "title": "magnitudedev / magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "hot": "1.6万"
+        },
+        {
+          "title": "mksglu / context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "hot": "3.6万"
+        },
+        {
+          "title": "forcedotcom / sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "hot": "1344"
+        },
+        {
+          "title": "NousResearch / hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "hot": "27.0万"
+        },
+        {
+          "title": "hindsightai / hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "hot": "7.0万"
+        },
+        {
+          "title": "XiaomingX / ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "hot": "1.1万"
+        },
+        {
+          "title": "zed-industries / gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "hot": "4538"
+        },
+        {
+          "title": "koala73 / worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "hot": "9.2万"
+        },
+        {
+          "title": "MiniMax-AI / minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "hot": "2989"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "hot": "2885 分"
+        },
+        {
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "hot": "1089 分"
+        },
+        {
+          "title": "Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "hot": "635 分"
+        },
+        {
+          "title": "Worst Car Rental Ever",
+          "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+          "hot": "544 分"
+        },
+        {
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "hot": "406 分"
+        },
+        {
+          "title": "Private equity is making pet care worse, vets and owners say",
+          "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+          "hot": "380 分"
+        },
+        {
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "hot": "364 分"
+        },
+        {
+          "title": "Attention really is all you need",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+          "hot": "298 分"
+        },
+        {
+          "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+          "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+          "hot": "276 分"
+        },
+        {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "hot": "266 分"
+        }
+      ]
+    }
+  ]
+}
