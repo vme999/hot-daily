@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:00:44+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
+          "url": "https://www.zhihu.com/question/2115418737289589134",
+          "hot": "1878 万热度"
+        },
+        {
+          "title": "如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？",
+          "url": "https://www.zhihu.com/question/2114981466127995868",
+          "hot": "837 万热度"
+        },
+        {
+          "title": "WTT香港总决赛男单决赛，雨果4:3战胜户上隼辅夺冠，如何评价本场比赛？",
+          "url": "https://www.zhihu.com/question/2115579256394757182",
+          "hot": "371 万热度"
+        },
+        {
+          "title": "国泰海通一营业部总经理离世，曾称面临高压考核，有哪些信息值得关注？券商营业部的考核机制是怎样的？",
+          "url": "https://www.zhihu.com/question/2114401830511965008",
+          "hot": "219 万热度"
+        },
+        {
+          "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
+          "url": "https://www.zhihu.com/question/2115085628043948340",
+          "hot": "210 万热度"
+        },
+        {
+          "title": "深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么？",
+          "url": "https://www.zhihu.com/question/2114668642109617343",
+          "hot": "196 万热度"
+        },
+        {
+          "title": "长城汽车公告收到约 41.74 亿元海外税收政策补贴，如何评价这笔海外本地化经营的兑现？",
+          "url": "https://www.zhihu.com/question/2115026797595194653",
+          "hot": "182 万热度"
+        },
+        {
+          "title": "东北三省为何能成为低物价的天堂?",
+          "url": "https://www.zhihu.com/question/2113058340708282990",
+          "hot": "181 万热度"
+        },
+        {
+          "title": "骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？",
+          "url": "https://www.zhihu.com/question/2063389711398450224",
+          "hot": "115 万热度"
+        },
+        {
+          "title": "不看BBC也得交钱，不少英国民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？",
+          "url": "https://www.zhihu.com/question/2115410830963635435",
+          "hot": "115 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692341",
+          "hot": ""
+        },
+        {
+          "title": "一图知政丨G20峰会看点前瞻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690272",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691131",
+          "hot": ""
+        },
+        {
+          "title": "中国奥委会原秘书长魏纪中逝世",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691356",
+          "hot": ""
+        },
+        {
+          "title": "白岩松谈受贿22亿杨有林被执行死刑：明刑正法，绝不姑息",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34689101",
+          "hot": ""
+        },
+        {
+          "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34689109",
+          "hot": ""
+        },
+        {
+          "title": "陕西汉中：一初中生体测后离世，多部门介入处理",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690716",
+          "hot": ""
+        },
+        {
+          "title": "人民日报深聚焦：不唯论文，学位评价的“指挥棒”之变",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34688274",
+          "hot": ""
+        },
+        {
+          "title": "顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677175",
+          "hot": ""
+        },
+        {
+          "title": "大方之谈丨对话俞勇：教育是一场“还原”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34659803",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "央视曝光后苏州连夜核查处置",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE",
+          "hot": "63万"
+        },
+        {
+          "title": "为什么睡眠不足反而建议锻炼",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E5%8F%8D%E8%80%8C%E5%BB%BA%E8%AE%AE%E9%94%BB%E7%82%BC",
+          "hot": "45万"
+        },
+        {
+          "title": "一起秒懂G20",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20",
+          "hot": "35万"
+        },
+        {
+          "title": "vivo S70",
+          "url": "https://s.weibo.com/weibo?q=vivo+S70",
+          "hot": "32万"
+        },
+        {
+          "title": "山东地震",
+          "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E5%9C%B0%E9%9C%87",
+          "hot": "30万"
+        },
+        {
+          "title": "雨果总决赛冠军",
+          "url": "https://s.weibo.com/weibo?q=%E9%9B%A8%E6%9E%9C%E6%80%BB%E5%86%B3%E8%B5%9B%E5%86%A0%E5%86%9B",
+          "hot": "25万"
+        },
+        {
+          "title": "G20迈阿密峰会",
+          "url": "https://s.weibo.com/weibo?q=G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A",
+          "hot": "15万"
+        },
+        {
+          "title": "白银之城全球公测",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E7%90%83%E5%85%AC%E6%B5%8B",
+          "hot": "15万"
+        },
+        {
+          "title": "2026最具幸福感城市发布",
+          "url": "https://s.weibo.com/weibo?q=2026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83",
+          "hot": "14万"
+        },
+        {
+          "title": "现在就出发",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+          "hot": "14万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+          "url": "https://www.ifanr.com/1700774",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+          "url": "https://www.ifanr.com/1700755",
+          "hot": ""
+        },
+        {
+          "title": "这颗星球，总有一些生命让人念念不忘",
+          "url": "https://www.ifanr.com/1700729",
+          "hot": ""
+        },
+        {
+          "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+          "url": "https://www.ifanr.com/1700690",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+          "url": "https://www.ifanr.com/1700660",
+          "hot": ""
+        },
+        {
+          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "url": "https://www.ifanr.com/1700537",
+          "hot": ""
+        },
+        {
+          "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+          "url": "https://www.ifanr.com/1700605",
+          "hot": ""
+        },
+        {
+          "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+          "url": "https://www.ifanr.com/1700562",
+          "hot": ""
+        },
+        {
+          "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+          "url": "https://www.ifanr.com/1700415",
+          "hot": ""
+        },
+        {
+          "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+          "url": "https://www.ifanr.com/1700384",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+          "url": "https://sspai.com/post/120643",
+          "hot": ""
+        },
+        {
+          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+          "url": "https://sspai.com/post/118271",
+          "hot": ""
+        },
+        {
+          "title": "如何看待可穿戴设备给出的健康建议？",
+          "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+          "hot": ""
+        },
+        {
+          "title": "2026 全球主流 AI 大模型实测盘点",
+          "url": "https://sspai.com/post/120297",
+          "hot": ""
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 11 部作品",
+          "url": "https://sspai.com/post/120420",
+          "hot": ""
+        },
+        {
+          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+          "url": "https://sspai.com/post/84834",
+          "hot": ""
+        },
+        {
+          "title": "AI 时代，孩子还需要培养阅读能力吗？",
+          "url": "https://sspai.com/post/118462",
+          "hot": ""
+        },
+        {
+          "title": "派早报：小米推出多款新品等",
+          "url": "https://sspai.com/post/120372",
+          "hot": ""
+        },
+        {
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "url": "https://sspai.com/post/117393",
+          "hot": ""
+        },
+        {
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "url": "https://sspai.com/post/93614",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+          "url": "https://www.36kr.com/p/4109996474893827",
+          "hot": ""
+        },
+        {
+          "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
+          "url": "https://www.36kr.com/p/4110345211397635",
+          "hot": ""
+        },
+        {
+          "title": "如何利用 AI 打造你的\"不公平优势\"",
+          "url": "https://www.36kr.com/p/4073560957326213",
+          "hot": ""
+        },
+        {
+          "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+          "url": "https://www.36kr.com/p/4110512196355591",
+          "hot": ""
+        },
+        {
+          "title": "房费一两百元，配置过万也救不活电竞酒店?",
+          "url": "https://www.36kr.com/p/4110102037890566",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+          "url": "https://www.36kr.com/p/4110135068083969",
+          "hot": ""
+        },
+        {
+          "title": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活",
+          "url": "https://www.36kr.com/p/4110163670681093",
+          "hot": ""
+        },
+        {
+          "title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号",
+          "url": "https://www.36kr.com/p/4111312497690112",
+          "hot": ""
+        },
+        {
+          "title": "财富的失衡：别再攀登错误的人生高峰",
+          "url": "https://www.36kr.com/p/4072520368034696",
+          "hot": ""
+        },
+        {
+          "title": "中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资",
+          "url": "https://www.36kr.com/p/4109965787678464",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "一夜之间，它凭啥从斩杀线翻红？",
+          "url": "https://www.huxiu.com/article/4911354.html",
+          "hot": "54.6万"
+        },
+        {
+          "title": "美团被撞了一下腰",
+          "url": "https://www.huxiu.com/article/4911277.html",
+          "hot": "51.8万"
+        },
+        {
+          "title": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+          "url": "https://www.huxiu.com/article/4911887.html",
+          "hot": "41.6万"
+        },
+        {
+          "title": "张一鸣2800亿重仓",
+          "url": "https://www.huxiu.com/article/4912140.html",
+          "hot": "40.6万"
+        },
+        {
+          "title": "永远不要在朋友圈分享3件事",
+          "url": "https://www.huxiu.com/article/4911655.html",
+          "hot": "36.6万"
+        },
+        {
+          "title": "一个足以改变你人生的人性潜规则",
+          "url": "https://www.huxiu.com/article/4911348.html",
+          "hot": "36.1万"
+        },
+        {
+          "title": "具身最大自我欺骗：假装有商业模式",
+          "url": "https://www.huxiu.com/article/4910057.html",
+          "hot": "34.4万"
+        },
+        {
+          "title": "50元一条，新型擦边围猎中老年人",
+          "url": "https://www.huxiu.com/article/4911712.html",
+          "hot": "34.2万"
+        },
+        {
+          "title": "大众前CEO：别买中国车，五年后或一文不值",
+          "url": "https://www.huxiu.com/article/4912234.html",
+          "hot": "33.9万"
+        },
+        {
+          "title": "现在的年轻人，找对象到底有多能装？",
+          "url": "https://www.huxiu.com/article/4912224.html",
+          "hot": "33.3万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "mksglu / context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "hot": "3.9万"
+        },
+        {
+          "title": "DietrichGebert / ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "hot": "21.2万"
+        },
+        {
+          "title": "cloudflare / security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "hot": "8.7万"
+        },
+        {
+          "title": "twobirdsfly / Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "hot": "1.2万"
+        },
+        {
+          "title": "koala73 / worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "hot": "9.4万"
+        },
+        {
+          "title": "KeygraphHQ / shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "hot": "5.3万"
+        },
+        {
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "hot": "4.0万"
+        },
+        {
+          "title": "NousResearch / hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "hot": "27.2万"
+        },
+        {
+          "title": "shiyu-coder / Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "hot": "4.9万"
+        },
+        {
+          "title": "MervinPraison / PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "hot": "1.0万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "hot": "719 分"
+        },
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "url": "https://news.ycombinator.com/item?id=50872798",
+          "hot": "593 分"
+        },
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "hot": "391 分"
+        },
+        {
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "hot": "387 分"
+        },
+        {
+          "title": "Disappearing White Christmas",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+          "hot": "385 分"
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "hot": "328 分"
+        },
+        {
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "hot": "323 分"
+        },
+        {
+          "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+          "hot": "291 分"
+        },
+        {
+          "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+          "hot": "247 分"
+        },
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "hot": "243 分"
+        }
+      ]
+    }
+  ]
+}
