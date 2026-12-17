@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:00:49+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+          "url": "https://www.zhihu.com/question/2116561077471286361",
+          "hot": "2320 万热度"
+        },
+        {
+          "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
+          "url": "https://www.zhihu.com/question/2116576005494137742",
+          "hot": "1206 万热度"
+        },
+        {
+          "title": "怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？",
+          "url": "https://www.zhihu.com/question/2116285932609594302",
+          "hot": "422 万热度"
+        },
+        {
+          "title": "武汉这轮暴雪为什么下得又急又大？",
+          "url": "https://www.zhihu.com/question/2116110195482943765",
+          "hot": "165 万热度"
+        },
+        {
+          "title": "如何看待《复仇者联盟5》开分6.3，系列最低，高了还是低了？实至名归吗？",
+          "url": "https://www.zhihu.com/question/2116605824663556729",
+          "hot": "146 万热度"
+        },
+        {
+          "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+          "url": "https://www.zhihu.com/question/2116707029028958220",
+          "hot": "137 万热度"
+        },
+        {
+          "title": "如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？",
+          "url": "https://www.zhihu.com/question/2116304763230876242",
+          "hot": "132 万热度"
+        },
+        {
+          "title": "RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？",
+          "url": "https://www.zhihu.com/question/2114895308991755808",
+          "hot": "129 万热度"
+        },
+        {
+          "title": "张无忌身怀两大神功都无法打败少林三位神僧，为什么阳顶天可以？",
+          "url": "https://www.zhihu.com/question/533556864",
+          "hot": "127 万热度"
+        },
+        {
+          "title": "全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？",
+          "url": "https://www.zhihu.com/question/2116446911280501135",
+          "hot": "126 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
+          "hot": ""
+        },
+        {
+          "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34715316",
+          "hot": ""
+        },
+        {
+          "title": "冷门“顶流”｜“一字十万”之后，他更想为甲骨文研究铺路",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34704369",
+          "hot": ""
+        },
+        {
+          "title": "在操场上倒下后，救回来的孩子，做对了哪几步",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34651518",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜名创优品的“分层社保”就是在公然违法",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34710793",
+          "hot": ""
+        },
+        {
+          "title": "吉林省委常委、统战部部长邱江被查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜国保单位“花钱打点”即可私游，四方都要被问责",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34709779",
+          "hot": ""
+        },
+        {
+          "title": "“艺考圈房思琪案”被告人杜英哲一审被判无期，受害者达20多人",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34713288",
+          "hot": ""
+        },
+        {
+          "title": "特朗普突然结束发言：我要走了，我要和习主席共进晚餐，不能让他等我",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34711787",
+          "hot": ""
+        },
+        {
+          "title": "在流量到来之前，这些基层文保员一直在那里",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34712918",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "外卖员回应雪天别点外卖",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96",
+          "hot": "59万"
+        },
+        {
+          "title": "民航局回应充电宝新规",
+          "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+          "hot": "42万"
+        },
+        {
+          "title": "两场峰会中国主张如一",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80",
+          "hot": "34万"
+        },
+        {
+          "title": "13万华系超级纯电轿车埃安Ray7",
+          "url": "https://s.weibo.com/weibo?q=13%E4%B8%87%E5%8D%8E%E7%B3%BB%E8%B6%85%E7%BA%A7%E7%BA%AF%E7%94%B5%E8%BD%BF%E8%BD%A6%E5%9F%83%E5%AE%89Ray7",
+          "hot": "33万"
+        },
+        {
+          "title": "圆明园出现罕见冰蝴蝶景观",
+          "url": "https://s.weibo.com/weibo?q=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82",
+          "hot": "33万"
+        },
+        {
+          "title": "复联5 滥用死亡",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
+          "hot": "32万"
+        },
+        {
+          "title": "年度精品国剧",
+          "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7",
+          "hot": "32万"
+        },
+        {
+          "title": "极氪009光辉顶流云集",
+          "url": "https://s.weibo.com/weibo?q=%E6%9E%81%E6%B0%AA009%E5%85%89%E8%BE%89%E9%A1%B6%E6%B5%81%E4%BA%91%E9%9B%86",
+          "hot": "31万"
+        },
+        {
+          "title": "白小纯咚咚最后一把连追14分",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%9A%E5%92%9A%E6%9C%80%E5%90%8E%E4%B8%80%E6%8A%8A%E8%BF%9E%E8%BF%BD14%E5%88%86",
+          "hot": "31万"
+        },
+        {
+          "title": "小城良方国剧盛典获奖感谢肖战",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E8%8E%B7%E5%A5%96%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98",
+          "hot": "30万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+          "url": "https://www.ifanr.com/1702057",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+          "url": "https://www.ifanr.com/1702019",
+          "hot": ""
+        },
+        {
+          "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+          "url": "https://www.ifanr.com/1701988",
+          "hot": ""
+        },
+        {
+          "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "url": "https://www.ifanr.com/1701064",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+          "url": "https://www.ifanr.com/1701883",
+          "hot": ""
+        },
+        {
+          "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "url": "https://www.ifanr.com/1701805",
+          "hot": ""
+        },
+        {
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "url": "https://www.ifanr.com/1701553",
+          "hot": ""
+        },
+        {
+          "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+          "url": "https://www.ifanr.com/1701851",
+          "hot": ""
+        },
+        {
+          "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+          "url": "https://www.ifanr.com/1701630",
+          "hot": ""
+        },
+        {
+          "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+          "url": "https://www.ifanr.com/1701296",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "有关后量子加密，你值得了解的这些事",
+          "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+          "hot": ""
+        },
+        {
+          "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+          "url": "https://sspai.com/post/94969",
+          "hot": ""
+        },
+        {
+          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+          "url": "https://sspai.com/post/118379",
+          "hot": ""
+        },
+        {
+          "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+          "url": "https://sspai.com/post/120800",
+          "hot": ""
+        },
+        {
+          "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+          "url": "https://sspai.com/post/120727",
+          "hot": ""
+        },
+        {
+          "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+          "url": "https://sspai.com/post/120587",
+          "hot": ""
+        },
+        {
+          "title": "这个跨年夜，来贵阳和科技一起过节",
+          "url": "https://sspai.com/post/120730",
+          "hot": ""
+        },
+        {
+          "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+          "url": "https://sspai.com/post/118404",
+          "hot": ""
+        },
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/120675",
+          "hot": ""
+        },
+        {
+          "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+          "url": "https://sspai.com/post/120661",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "全人类，正在严肃进入「睡大觉时代」",
+          "url": "https://www.36kr.com/p/4114205238298369",
+          "hot": ""
+        },
+        {
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "url": "https://www.36kr.com/p/4114073028626177",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+          "url": "https://www.36kr.com/p/4114212328785665",
+          "hot": ""
+        },
+        {
+          "title": "今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原",
+          "url": "https://www.36kr.com/p/4115508681836293",
+          "hot": ""
+        },
+        {
+          "title": "《复联 5》口碑出炉，看电影前你需要知道这些",
+          "url": "https://www.36kr.com/p/4114398903682819",
+          "hot": ""
+        },
+        {
+          "title": "挖到一座冷门避寒小城！均温20℃，物价超低，躺平逛吃太舒服了",
+          "url": "https://www.36kr.com/p/4114333287368450",
+          "hot": ""
+        },
+        {
+          "title": "炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI",
+          "url": "https://www.36kr.com/p/4114520898520580",
+          "hot": ""
+        },
+        {
+          "title": "中国版 Skydive 来了：更低成本，更开源",
+          "url": "https://www.36kr.com/p/4114607440856580",
+          "hot": ""
+        },
+        {
+          "title": "谷歌决策模型登顶，1秒扫描100份PDF，速度大涨42%，价格不变",
+          "url": "https://www.36kr.com/p/4114307404908039",
+          "hot": ""
+        },
+        {
+          "title": "华尔街Anthropic首批覆盖报告发布，“近乎无限增长、迈向奇点首选”，投行夸得要词穷了",
+          "url": "https://www.36kr.com/p/4114114728396551",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+          "url": "https://www.huxiu.com/article/4913073.html",
+          "hot": "61.2万"
+        },
+        {
+          "title": "现在的年轻人，找对象到底有多能装？",
+          "url": "https://www.huxiu.com/article/4912224.html",
+          "hot": "51.8万"
+        },
+        {
+          "title": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
+          "url": "https://www.huxiu.com/article/4912961.html",
+          "hot": "48.5万"
+        },
+        {
+          "title": "大模型，更残酷的一仗要来了",
+          "url": "https://www.huxiu.com/article/4913148.html",
+          "hot": "40.4万"
+        },
+        {
+          "title": "AI时代，普通人只有3条路可以走",
+          "url": "https://www.huxiu.com/article/4913205.html",
+          "hot": "37.1万"
+        },
+        {
+          "title": "小米穿越逆境",
+          "url": "https://www.huxiu.com/article/4913085.html",
+          "hot": "36.5万"
+        },
+        {
+          "title": "“中产的第一块表”，中国年轻人不想买了",
+          "url": "https://www.huxiu.com/article/4912474.html",
+          "hot": "34.3万"
+        },
+        {
+          "title": "是时候对谷爱凌祛魅了",
+          "url": "https://www.huxiu.com/article/4913054.html",
+          "hot": "33.5万"
+        },
+        {
+          "title": "为什么“宁波炒饭情侣”让这么多人感到不适？其实，比彩礼更重要的，是谋生权与财权",
+          "url": "https://www.huxiu.com/article/4912321.html",
+          "hot": "30.7万"
+        },
+        {
+          "title": "独家｜李笛炮轰沈向洋：小冰是怎样湮灭的",
+          "url": "https://www.huxiu.com/article/4912579.html",
+          "hot": "28.7万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "openai / plugins",
+          "url": "https://github.com/openai/plugins",
+          "hot": "1.0万"
+        },
+        {
+          "title": "danieldaeschle / rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "hot": "2611"
+        },
+        {
+          "title": "heygen-com / hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "hot": "10.9万"
+        },
+        {
+          "title": "shanraisshan / claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "hot": "7.1万"
+        },
+        {
+          "title": "mattpocock / skills",
+          "url": "https://github.com/mattpocock/skills",
+          "hot": "35.0万"
+        },
+        {
+          "title": "BitterSecurity / Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "hot": "1.8万"
+        },
+        {
+          "title": "Zaneris / passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "hot": "1893"
+        },
+        {
+          "title": "horizon-rust / horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "hot": "1.5万"
+        },
+        {
+          "title": "jamwithai / production-agentic-rag-course",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "hot": "1.1万"
+        },
+        {
+          "title": "vllm-project / vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "hot": "3364"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "hot": "2223 分"
+        },
+        {
+          "title": "Own Your Phone Initiative",
+          "url": "https://www.ownyourphone.org/",
+          "hot": "641 分"
+        },
+        {
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "hot": "629 分"
+        },
+        {
+          "title": "I don't want your goddamn Claude output",
+          "url": "https://news.ycombinator.com/item?id=50927814",
+          "hot": "547 分"
+        },
+        {
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/saadkamal/opensky",
+          "hot": "424 分"
+        },
+        {
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "hot": "417 分"
+        },
+        {
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "url": "https://www.allstate.com/serviceupdate",
+          "hot": "415 分"
+        },
+        {
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "hot": "361 分"
+        },
+        {
+          "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "hot": "307 分"
+        },
+        {
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "url": "https://blog.ui.com/article/introducing-unifi-remote",
+          "hot": "281 分"
+        }
+      ]
+    }
+  ]
+}
