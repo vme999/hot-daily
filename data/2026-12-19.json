@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:01:03+08:00",
+  "time": "09:01",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
+          "url": "https://www.zhihu.com/question/2117255931318891964",
+          "hot": "642 万热度"
+        },
+        {
+          "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
+          "url": "https://www.zhihu.com/question/2117254855265993985",
+          "hot": "433 万热度"
+        },
+        {
+          "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
+          "url": "https://www.zhihu.com/question/2117404159565620833",
+          "hot": "338 万热度"
+        },
+        {
+          "title": "西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？",
+          "url": "https://www.zhihu.com/question/2117286898104325528",
+          "hot": "257 万热度"
+        },
+        {
+          "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
+          "url": "https://www.zhihu.com/question/2116174022149009535",
+          "hot": "189 万热度"
+        },
+        {
+          "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
+          "url": "https://www.zhihu.com/question/2106869627393401539",
+          "hot": "122 万热度"
+        },
+        {
+          "title": "如果《复联5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对MCU影响有多大？",
+          "url": "https://www.zhihu.com/question/2116531966413758546",
+          "hot": "115 万热度"
+        },
+        {
+          "title": "自二十世纪以来，物理学最大的失误是什么？",
+          "url": "https://www.zhihu.com/question/2097268626101482209",
+          "hot": "109 万热度"
+        },
+        {
+          "title": "羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
+          "url": "https://www.zhihu.com/question/2109900100289947315",
+          "hot": "94 万热度"
+        },
+        {
+          "title": "Creme 官宣加盟 JDG，如何评价他在 TES 时期的整体表现？你对他的未来有哪些期待？",
+          "url": "https://www.zhihu.com/question/2116923022393340268",
+          "hot": "91 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "马上评｜女大学生泼咖啡，这份高校通报为何难以服众",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34731962",
+          "hot": ""
+        },
+        {
+          "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34732706",
+          "hot": ""
+        },
+        {
+          "title": "低俗“纸质短剧”反复浸染靠重生就能一步登天的逻辑，多地学校呼吁抵制",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34728206",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜为“不拖堂”立硬规矩，把学生的时间还给学生",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34728050",
+          "hot": ""
+        },
+        {
+          "title": "报告：未成年人网络娱乐用时中刷视频居首占26.5%，玩游戏降至17.6%",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34729382",
+          "hot": ""
+        },
+        {
+          "title": "人民锐评：集资数千元给老师送名牌礼物，家委会边界在哪里",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34727994",
+          "hot": ""
+        },
+        {
+          "title": "退役士兵可免试读本科，山东、广东、四川、福建等发布通知",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34729414",
+          "hot": ""
+        },
+        {
+          "title": "智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34730721",
+          "hot": ""
+        },
+        {
+          "title": "明查｜这是“中国最卫生小吃街”？实为泰国糕点摊前蜜蜂成群",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34723943",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜荣梓杉案敲响警钟：人气再高，也不能逾越法律底线",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34729622",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "QQ音乐2026年度单曲播放量TOP50",
+          "url": "https://s.weibo.com/weibo?q=QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50",
+          "hot": "61万"
+        },
+        {
+          "title": "章莹颖遇害近10年连头发都找不到",
+          "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0",
+          "hot": "45万"
+        },
+        {
+          "title": "2027年三农工作怎么干",
+          "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2",
+          "hot": "34万"
+        },
+        {
+          "title": "在外裤里穿宽松的裤子才会暖和",
+          "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C",
+          "hot": "12万"
+        },
+        {
+          "title": "日本北海道7.2级地震",
+          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+          "hot": "9万"
+        },
+        {
+          "title": "大多数985高校已本研倒挂",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%A4%9A%E6%95%B0985%E9%AB%98%E6%A0%A1%E5%B7%B2%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82",
+          "hot": "8万"
+        },
+        {
+          "title": "王一博穿以纯新年新花YOUNG",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%A9%BF%E4%BB%A5%E7%BA%AF%E6%96%B0%E5%B9%B4%E6%96%B0%E8%8A%B1YOUNG",
+          "hot": "8万"
+        },
+        {
+          "title": "日本北海道7.2级地震现场画面",
+          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2",
+          "hot": "8万"
+        },
+        {
+          "title": "刘宇宁回丹东哭了",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%87%E5%AE%81%E5%9B%9E%E4%B8%B9%E4%B8%9C%E5%93%AD%E4%BA%86",
+          "hot": "7万"
+        },
+        {
+          "title": "考研时间",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%97%B6%E9%97%B4",
+          "hot": "7万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+          "url": "https://www.ifanr.com/1702691",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+          "url": "https://www.ifanr.com/1702652",
+          "hot": ""
+        },
+        {
+          "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+          "url": "https://www.ifanr.com/1702630",
+          "hot": ""
+        },
+        {
+          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+          "url": "https://www.ifanr.com/1702586",
+          "hot": ""
+        },
+        {
+          "title": "给汽车智驾开会员，为什么让人这么别扭？",
+          "url": "https://www.ifanr.com/1702556",
+          "hot": ""
+        },
+        {
+          "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+          "url": "https://www.ifanr.com/1702504",
+          "hot": ""
+        },
+        {
+          "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+          "url": "https://www.ifanr.com/1701933",
+          "hot": ""
+        },
+        {
+          "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+          "url": "https://www.ifanr.com/1702137",
+          "hot": ""
+        },
+        {
+          "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "url": "https://www.ifanr.com/1702325",
+          "hot": ""
+        },
+        {
+          "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
+          "url": "https://www.ifanr.com/1701692",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "url": "https://sspai.com/post/120995",
+          "hot": ""
+        },
+        {
+          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+          "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+          "hot": ""
+        },
+        {
+          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "url": "https://sspai.com/post/119798",
+          "hot": ""
+        },
+        {
+          "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+          "url": "https://sspai.com/post/120946",
+          "hot": ""
+        },
+        {
+          "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+          "url": "https://sspai.com/post/120954",
+          "hot": ""
+        },
+        {
+          "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+          "url": "https://sspai.com/post/99910",
+          "hot": ""
+        },
+        {
+          "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+          "url": "https://sspai.com/post/120090",
+          "hot": ""
+        },
+        {
+          "title": "趁着年底，我们把几款复古周边做成了盲盒",
+          "url": "https://sspai.com/post/120850",
+          "hot": ""
+        },
+        {
+          "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+          "url": "https://sspai.com/post/120537",
+          "hot": ""
+        },
+        {
+          "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+          "url": "https://sspai.com/post/120876",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "AI 时代除了睡大觉还能干嘛，25 个预测看懂 10 倍速的 2027",
+          "url": "https://www.36kr.com/p/4117145920456966",
+          "hot": ""
+        },
+        {
+          "title": "猎头今年赚翻了",
+          "url": "https://www.36kr.com/p/4117040353020163",
+          "hot": ""
+        },
+        {
+          "title": "AI卷到了床上",
+          "url": "https://www.36kr.com/p/4117233608855558",
+          "hot": ""
+        },
+        {
+          "title": "十大关键词看懂AI科技的2026年：存储涨价影响每个人，智能体应用革命才刚开始",
+          "url": "https://www.36kr.com/p/4117475843298949",
+          "hot": ""
+        },
+        {
+          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+          "url": "https://www.36kr.com/p/4117201682761734",
+          "hot": ""
+        },
+        {
+          "title": "a16z对2027年的46个预测：AI反过来“雇佣”人类、硬件迎来“万物降本”、企业安全即壁垒",
+          "url": "https://www.36kr.com/p/4116999019972871",
+          "hot": ""
+        },
+        {
+          "title": "黄峥铁了心不回拼多多",
+          "url": "https://www.36kr.com/p/4116260484601735",
+          "hot": ""
+        },
+        {
+          "title": "今天起，Claude要把电脑上的输入法送走了",
+          "url": "https://www.36kr.com/p/4117518123471104",
+          "hot": ""
+        },
+        {
+          "title": "人均70元的“日式火锅”，加速杀入商场？",
+          "url": "https://www.36kr.com/p/4117137807120262",
+          "hot": ""
+        },
+        {
+          "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+          "url": "https://www.36kr.com/p/4117124000487303",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+          "url": "https://www.huxiu.com/article/4913073.html",
+          "hot": "70.7万"
+        },
+        {
+          "title": "香港楼市为何一个月变天？",
+          "url": "https://www.huxiu.com/article/4914138.html",
+          "hot": "55.3万"
+        },
+        {
+          "title": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
+          "url": "https://www.huxiu.com/article/4912961.html",
+          "hot": "52.9万"
+        },
+        {
+          "title": "无情的算法和傲慢的盒马",
+          "url": "https://www.huxiu.com/article/4913842.html",
+          "hot": "45.3万"
+        },
+        {
+          "title": "小米穿越逆境",
+          "url": "https://www.huxiu.com/article/4913085.html",
+          "hot": "43.8万"
+        },
+        {
+          "title": "大模型，更残酷的一仗要来了",
+          "url": "https://www.huxiu.com/article/4913148.html",
+          "hot": "43.2万"
+        },
+        {
+          "title": "AI时代，普通人只有3条路可以走",
+          "url": "https://www.huxiu.com/article/4913205.html",
+          "hot": "41.4万"
+        },
+        {
+          "title": "被杀的53岁站街女，养出了三个不孝女？",
+          "url": "https://www.huxiu.com/article/4913712.html",
+          "hot": "40.0万"
+        },
+        {
+          "title": "美的估值为何高于格力？",
+          "url": "https://www.huxiu.com/article/4909343.html",
+          "hot": "38.1万"
+        },
+        {
+          "title": "是时候对谷爱凌祛魅了",
+          "url": "https://www.huxiu.com/article/4913054.html",
+          "hot": "35.5万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "mattpocock / skills",
+          "url": "https://github.com/mattpocock/skills",
+          "hot": "35.2万"
+        },
+        {
+          "title": "Leonxlnx / cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "hot": "4021"
+        },
+        {
+          "title": "openai / plugins",
+          "url": "https://github.com/openai/plugins",
+          "hot": "1.2万"
+        },
+        {
+          "title": "php / php-src",
+          "url": "https://github.com/php/php-src",
+          "hot": "4.2万"
+        },
+        {
+          "title": "google-gemini / gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "hot": "6579"
+        },
+        {
+          "title": "commaai / openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "hot": "6.6万"
+        },
+        {
+          "title": "shanraisshan / claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "hot": "7.4万"
+        },
+        {
+          "title": "obra / superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "hot": "34.0万"
+        },
+        {
+          "title": "unitycatalog / unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "hot": "4018"
+        },
+        {
+          "title": "fastrepl / anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "hot": "1.1万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Long Live Anna's Archive",
+          "url": "https://murugappan.com/long-live-annas-archive/",
+          "hot": "1126 分"
+        },
+        {
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor/",
+          "hot": "842 分"
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "hot": "597 分"
+        },
+        {
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle",
+          "hot": "561 分"
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "hot": "475 分"
+        },
+        {
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "hot": "392 分"
+        },
+        {
+          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "hot": "342 分"
+        },
+        {
+          "title": "Ask HN: Should HN have its own /meet page?",
+          "url": "https://news.ycombinator.com/item?id=50950472",
+          "hot": "317 分"
+        },
+        {
+          "title": "Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "hot": "268 分"
+        },
+        {
+          "title": "The Future of Libjpeg-Turbo",
+          "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+          "hot": "244 分"
+        }
+      ]
+    }
+  ]
+}
