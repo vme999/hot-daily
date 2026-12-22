@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:00:49+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+          "url": "https://www.zhihu.com/question/2118435357071091566",
+          "hot": "452 万热度"
+        },
+        {
+          "title": "日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？",
+          "url": "https://www.zhihu.com/question/2118409794600166242",
+          "hot": "428 万热度"
+        },
+        {
+          "title": "甲亢哥在国内直播时频频收获热烈回应，在日本直播却鲜有人围观，为啥会出现截然不同的反应？",
+          "url": "https://www.zhihu.com/question/2118373877701272679",
+          "hot": "362 万热度"
+        },
+        {
+          "title": "如何评价塞尔维亚前总理武切维奇被捕？",
+          "url": "https://www.zhihu.com/question/2118401789406073269",
+          "hot": "308 万热度"
+        },
+        {
+          "title": "《潜伏》中余则成最后学鸡叫为什么不怕被发现？",
+          "url": "https://www.zhihu.com/question/2108896329112069204",
+          "hot": "197 万热度"
+        },
+        {
+          "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+          "url": "https://www.zhihu.com/question/2118448410164516079",
+          "hot": "185 万热度"
+        },
+        {
+          "title": "邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？",
+          "url": "https://www.zhihu.com/question/2118310835131111358",
+          "hot": "174 万热度"
+        },
+        {
+          "title": "如何看待12.21日重置后gpt6.3astra的严重降智现象？",
+          "url": "https://www.zhihu.com/question/2118291734060872808",
+          "hot": "173 万热度"
+        },
+        {
+          "title": "日本开发者称正版游戏装汉化补丁等于盗版，这一观点合理吗？",
+          "url": "https://www.zhihu.com/question/2117934798568216012",
+          "hot": "171 万热度"
+        },
+        {
+          "title": "民航局建议「非必要不携带充电宝乘机」，2025 年买的 3C 充电宝，2027 年还能带上飞机吗？",
+          "url": "https://www.zhihu.com/question/2117199971841733485",
+          "hot": "164 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34754621",
+          "hot": ""
+        },
+        {
+          "title": "观点｜中国乒乓，需要多一些张超式的“狠话”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34754737",
+          "hot": ""
+        },
+        {
+          "title": "夜读｜有了B站“速成课”，为什么还要读大学",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34751954",
+          "hot": ""
+        },
+        {
+          "title": "言短意长｜又见农贸集市搬进政府大院，“复制”中有三点应把握",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34754142",
+          "hot": ""
+        },
+        {
+          "title": "洛阳“珠宝大王”年永安涉非吸案再开庭：本人未到庭，法院将择期宣判",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34751912",
+          "hot": ""
+        },
+        {
+          "title": "受贿数额特别巨大，山西省人大常委会原副主任岳普煜被提起公诉",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34751433",
+          "hot": ""
+        },
+        {
+          "title": "对台湾广播主持人徐曼逝世，系中国第一个广播节目主持人",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34751951",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜线上接单“上门羞辱”：黑产这么猖獗？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34752168",
+          "hot": ""
+        },
+        {
+          "title": "打车难不难？新规后首个早高峰四路记者实测",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34752143",
+          "hot": ""
+        },
+        {
+          "title": "上海虹桥枢纽乘客打车等待时间变长？管理方回应",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34752972",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "DeepSeek将向普通用户收费",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "hot": "66万"
+        },
+        {
+          "title": "甲亢哥取消东京直播后发中国行内容",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9",
+          "hot": "48万"
+        },
+        {
+          "title": "蛟龙号升级后完成7000米级海试",
+          "url": "https://s.weibo.com/weibo?q=%E8%9B%9F%E9%BE%99%E5%8F%B7%E5%8D%87%E7%BA%A7%E5%90%8E%E5%AE%8C%E6%88%907000%E7%B1%B3%E7%BA%A7%E6%B5%B7%E8%AF%95",
+          "hot": "38万"
+        },
+        {
+          "title": "女童误饮液体身亡父亲承认过错",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E7%88%B6%E4%BA%B2%E6%89%BF%E8%AE%A4%E8%BF%87%E9%94%99",
+          "hot": "29万"
+        },
+        {
+          "title": "东京楼市崩了",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%9C%E4%BA%AC%E6%A5%BC%E5%B8%82%E5%B4%A9%E4%BA%86",
+          "hot": "19万"
+        },
+        {
+          "title": "胡先煦下意识就护住了李宛妲的头",
+          "url": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E4%B8%8B%E6%84%8F%E8%AF%86%E5%B0%B1%E6%8A%A4%E4%BD%8F%E4%BA%86%E6%9D%8E%E5%AE%9B%E5%A6%B2%E7%9A%84%E5%A4%B4",
+          "hot": "18万"
+        },
+        {
+          "title": "大众行云智行人人人都行",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E4%BC%97%E8%A1%8C%E4%BA%91%E6%99%BA%E8%A1%8C%E4%BA%BA%E4%BA%BA%E4%BA%BA%E9%83%BD%E8%A1%8C",
+          "hot": "17万"
+        },
+        {
+          "title": "上海网约车司机生存现状",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%94%9F%E5%AD%98%E7%8E%B0%E7%8A%B6",
+          "hot": "17万"
+        },
+        {
+          "title": "方向盘加热只给2次试用",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E5%8F%AA%E7%BB%992%E6%AC%A1%E8%AF%95%E7%94%A8",
+          "hot": "17万"
+        },
+        {
+          "title": "宝马回应5系起售价不足23万",
+          "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC%E5%9B%9E%E5%BA%945%E7%B3%BB%E8%B5%B7%E5%94%AE%E4%BB%B7%E4%B8%8D%E8%B6%B323%E4%B8%87",
+          "hot": "17万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "url": "https://www.ifanr.com/1703472",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+          "url": "https://www.ifanr.com/1703424",
+          "hot": ""
+        },
+        {
+          "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+          "url": "https://www.ifanr.com/1703418",
+          "hot": ""
+        },
+        {
+          "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+          "url": "https://www.ifanr.com/1703387",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+          "url": "https://www.ifanr.com/1703355",
+          "hot": ""
+        },
+        {
+          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "url": "https://www.ifanr.com/1703327",
+          "hot": ""
+        },
+        {
+          "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+          "url": "https://www.ifanr.com/1703201",
+          "hot": ""
+        },
+        {
+          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+          "url": "https://www.ifanr.com/1702947",
+          "hot": ""
+        },
+        {
+          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+          "url": "https://www.ifanr.com/1702827",
+          "hot": ""
+        },
+        {
+          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+          "url": "https://www.ifanr.com/1702793",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/121178",
+          "hot": ""
+        },
+        {
+          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+          "url": "https://sspai.com/post/120733",
+          "hot": ""
+        },
+        {
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "url": "https://sspai.com/post/121117",
+          "hot": ""
+        },
+        {
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "url": "https://sspai.com/post/121121",
+          "hot": ""
+        },
+        {
+          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+          "url": "https://sspai.com/post/121048",
+          "hot": ""
+        },
+        {
+          "title": "装了啥：少数派编辑部的年度应用",
+          "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+          "hot": ""
+        },
+        {
+          "title": "中国古代寺庙认神指南",
+          "url": "https://sspai.com/post/119975",
+          "hot": ""
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "url": "https://sspai.com/post/120995",
+          "hot": ""
+        },
+        {
+          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+          "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+          "hot": ""
+        },
+        {
+          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "url": "https://sspai.com/post/119798",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+          "url": "https://www.36kr.com/p/4121336880631814",
+          "hot": ""
+        },
+        {
+          "title": "2027年AI开启十倍速，99%的人还活在两年前，聊聊马斯克李飞飞都在转的长文",
+          "url": "https://www.36kr.com/p/4121333786546181",
+          "hot": ""
+        },
+        {
+          "title": "年轻人又看上了二奢，但这门生意还没变容易",
+          "url": "https://www.36kr.com/p/4117763092320263",
+          "hot": ""
+        },
+        {
+          "title": "拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势",
+          "url": "https://www.36kr.com/p/4120781099257859",
+          "hot": ""
+        },
+        {
+          "title": "麦当劳中国想卖了",
+          "url": "https://www.36kr.com/p/4118901553041673",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+          "url": "https://www.36kr.com/p/4121456704475144",
+          "hot": ""
+        },
+        {
+          "title": "杨立昆又来泼冷水：现在的AI太差劲，是时候放弃生成式、放弃RL了",
+          "url": "https://www.36kr.com/p/4121417558775684",
+          "hot": ""
+        },
+        {
+          "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+          "url": "https://www.36kr.com/p/4122647347581192",
+          "hot": ""
+        },
+        {
+          "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+          "url": "https://www.36kr.com/p/4121342218457089",
+          "hot": ""
+        },
+        {
+          "title": "雷军赶上AI大模型的末班车",
+          "url": "https://www.36kr.com/p/4121925298114823",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "icon": "嗅",
+      "color": "#ff6a00",
+      "home": "https://www.huxiu.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "香港楼市为何一个月变天？",
+          "url": "https://www.huxiu.com/article/4914138.html",
+          "hot": "68.2万"
+        },
+        {
+          "title": "无情的算法和傲慢的盒马",
+          "url": "https://www.huxiu.com/article/4913842.html",
+          "hot": "51.0万"
+        },
+        {
+          "title": "尊界“刹车门”水落石出，懂车帝：“唉”",
+          "url": "https://www.huxiu.com/article/4914955.html",
+          "hot": "51.7万"
+        },
+        {
+          "title": "被杀的53岁站街女，养出了三个不孝女？",
+          "url": "https://www.huxiu.com/article/4913712.html",
+          "hot": "44.8万"
+        },
+        {
+          "title": "字节这步棋，赌大了",
+          "url": "https://www.huxiu.com/article/4914431.html",
+          "hot": "48.1万"
+        },
+        {
+          "title": "美的估值为何高于格力？",
+          "url": "https://www.huxiu.com/article/4909343.html",
+          "hot": "39.7万"
+        },
+        {
+          "title": "宗馥莉三步“掏空”娃哈哈",
+          "url": "https://www.huxiu.com/article/4914142.html",
+          "hot": "39.1万"
+        },
+        {
+          "title": "南方周末的这个文章，说上几句",
+          "url": "https://www.huxiu.com/article/4913763.html",
+          "hot": "37.6万"
+        },
+        {
+          "title": "GPT-6.3发布，软件行业的天，彻底塌了",
+          "url": "https://www.huxiu.com/article/4913843.html",
+          "hot": "31.9万"
+        },
+        {
+          "title": "张勇有了新工作，年薪1000万",
+          "url": "https://www.huxiu.com/article/4914468.html",
+          "hot": "31.4万"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Leonxlnx / cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "hot": "8844"
+        },
+        {
+          "title": "google / GNM",
+          "url": "https://github.com/google/GNM",
+          "hot": "6652"
+        },
+        {
+          "title": "openhackai / OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "hot": "4087"
+        },
+        {
+          "title": "debpalash / VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "hot": "13.3万"
+        },
+        {
+          "title": "fastrepl / anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "hot": "1.3万"
+        },
+        {
+          "title": "HKUDS / Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "hot": "4.2万"
+        },
+        {
+          "title": "NVIDIA / garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "hot": "1.2万"
+        },
+        {
+          "title": "scenario-labs / skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "hot": "5682"
+        },
+        {
+          "title": "affaan-m / ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "hot": "32.6万"
+        },
+        {
+          "title": "1jehuang / jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "hot": "2.3万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "hot": "939 分"
+        },
+        {
+          "title": "Pi Roam",
+          "url": "https://pi.dev/roam",
+          "hot": "680 分"
+        },
+        {
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "url": "https://www.jonat.li/writing/share-your-traces",
+          "hot": "562 分"
+        },
+        {
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "hot": "524 分"
+        },
+        {
+          "title": "Opus 5.6 can't write a tokenizer",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "hot": "461 分"
+        },
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "hot": "372 分"
+        },
+        {
+          "title": "Google Antigravity on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "hot": "359 分"
+        },
+        {
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "hot": "325 分"
+        },
+        {
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "hot": "318 分"
+        },
+        {
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "hot": "267 分"
+        }
+      ]
+    }
+  ]
+}
