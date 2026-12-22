@@ -23,7 +23,7 @@ BADGE_COLORS = {
     "爱范儿": "#BF5AF2",
     "少数派": "#1F8AA8",
     "36氪": "#0A6CFF",
-    "虎嗅": "#34C759",
+    "TechCrunch": "#0A9C5D",
     "GitHub 趋势": "#FF2D92",
     "Hacker News": "#FF6A00",
     "dev.to": "#6366F1",
