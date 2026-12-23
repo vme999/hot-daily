@@ -141,8 +141,18 @@ def src_sspai() -> list[dict]:
     return items
 
 
-def src_huxiu() -> list[dict]:
-    return codelife("5VaobgvAj1")
+def src_techcrunch() -> list[dict]:
+    root = ET.fromstring(request("https://techcrunch.com/feed/"))
+    items = []
+    for node in root.findall("./channel/item"):
+        title = clean_text(node.findtext("title"))
+        link = (node.findtext("link") or "").split("?")[0]
+        if not title or not link:
+            continue
+        items.append({"title": title, "url": link, "hot": ""})
+        if len(items) >= LIMIT:
+            break
+    return items
 
 
 def src_ifanr() -> list[dict]:
@@ -219,7 +229,7 @@ SOURCES = [
     ("ifanr", "爱范儿", "爱", "#ff5a36", "https://www.ifanr.com/", src_ifanr),
     ("sspai", "少数派", "少", "#1f8aa8", "https://sspai.com/", src_sspai),
     ("36kr", "36氪", "36", "#0a6cff", "https://36kr.com/", src_36kr),
-    ("huxiu", "虎嗅", "嗅", "#ff6a00", "https://www.huxiu.com/", src_huxiu),
+    ("techcrunch", "TechCrunch", "TC", "#0a9c5d", "https://techcrunch.com/", src_techcrunch),
     ("github", "GitHub 趋势", "GH", "#24292f", "https://github.com/trending", src_github),
     ("hackernews", "Hacker News", "HN", "#ff6600", "https://news.ycombinator.com/", src_hackernews),
 ]
