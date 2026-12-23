@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="12月23日今日摘要：9 个信息源的每日内容摘要。">
+<title>今日摘要 · 12月23日</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>(function () {
+  try {
+    var saved = localStorage.getItem("hot-theme");
+    var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  } catch (e) {}
+})();</script>
+<style>
+:root {
+  --bg: #fbfbfd;
+  --surface: #ffffff;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --line: rgba(0, 0, 0, .08);
+  --hover: rgba(0, 0, 0, .035);
+  --accent: #0071e3;
+  --accent-soft: rgba(0, 113, 227, .1);
+  --radius: 20px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .04);
+}
+[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #1c1c1e;
+  --text: #f5f5f7;
+  --muted: #a1a1a6;
+  --line: rgba(255, 255, 255, .1);
+  --hover: rgba(255, 255, 255, .06);
+  --accent: #2997ff;
+  --accent-soft: rgba(41, 151, 255, .14);
+  --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(42% 42% at 14% 6%, rgba(10, 132, 255, .16), transparent 70%),
+    radial-gradient(36% 36% at 86% 14%, rgba(191, 90, 242, .12), transparent 70%),
+    radial-gradient(46% 46% at 50% 104%, rgba(255, 159, 10, .10), transparent 70%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color .3s ease, color .3s ease;
+}
+[data-theme="dark"] body {
+  background-image:
+    radial-gradient(42% 42% at 14% 6%, rgba(10, 132, 255, .22), transparent 70%),
+    radial-gradient(36% 36% at 86% 14%, rgba(191, 90, 242, .18), transparent 70%),
+    radial-gradient(46% 46% at 50% 104%, rgba(255, 159, 10, .12), transparent 70%);
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.theme-toggle {
+  position: fixed;
+  right: 24px;
+  top: 24px;
+  z-index: 30;
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .6);
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .72), rgba(255, 255, 255, .42));
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  color: var(--text);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, .12),
+    inset 0 1px 0 rgba(255, 255, 255, .85);
+  cursor: pointer;
+  transition: transform .2s ease, border-color .2s ease, background-color .25s ease;
+}
+[data-theme="dark"] .theme-toggle {
+  border-color: rgba(255, 255, 255, .16);
+  background: linear-gradient(135deg, rgba(58, 58, 60, .66), rgba(28, 28, 30, .45));
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, .5),
+    inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+.theme-toggle:hover {
+  transform: scale(1.06);
+  border-color: rgba(255, 255, 255, .8);
+}
+@supports not (backdrop-filter: blur(1px)) {
+  .theme-toggle,
+  [data-theme="dark"] .theme-toggle { background: var(--surface); }
+}
+.theme-toggle svg { width: 20px; height: 20px; display: none; }
+.theme-toggle .icon-moon { display: block; }
+[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+.hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 84px 28px 34px;
+}
+.hero h1 {
+  margin: 0;
+  font-size: clamp(34px, 5.4vw, 56px);
+  line-height: 1.07;
+  letter-spacing: -.02em;
+  font-weight: 700;
+}
+.hero .sub {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--muted);
+  letter-spacing: -.01em;
+}
+.grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 6px 28px 64px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, .08),
+    inset 0 1px 0 rgba(255, 255, 255, .9);
+  padding: 20px 16px 12px;
+  transition: background-color .3s ease, border-color .2s ease;
+}
+[data-theme="dark"] .card {
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, .5),
+    inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px 10px;
+}
+.badge {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--brand) 20%, transparent);
+  color: color-mix(in srgb, var(--brand) 88%, var(--text));
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+[data-theme="dark"] .badge {
+  background: color-mix(in srgb, var(--brand) 28%, transparent);
+  color: color-mix(in srgb, var(--brand) 78%, #ffffff);
+}
+.badge.wide { font-size: 10.5px; }
+.card-head h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.list { list-style: none; margin: 0; padding: 0; }
+.list li + li { border-top: 1px solid var(--line); }
+.list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 8px;
+  margin: 0 -8px;
+  border-radius: 9px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.45;
+  letter-spacing: -.006em;
+  text-decoration: none;
+  transition: background-color .15s ease;
+}
+.list a:hover { background: var(--hover); text-decoration: none; }
+.list a:hover .title { color: var(--accent); }
+.rank {
+  flex: none;
+  width: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.list li:nth-child(-n+3) .rank { font-weight: 600; }
+.list li:nth-child(1) .rank { color: color-mix(in srgb, var(--brand) 82%, var(--text)); }
+.list li:nth-child(2) .rank { color: color-mix(in srgb, var(--brand) 64%, var(--text)); }
+.list li:nth-child(3) .rank { color: color-mix(in srgb, var(--brand) 46%, var(--text)); }
+.title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition: color .15s ease;
+}
+.hot {
+  flex: none;
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.empty {
+  padding: 22px 8px 18px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.empty a { color: var(--accent); }
+.timeline {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 64px;
+}
+.filters {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px 76px 14px 28px;
+  display: grid;
+  gap: 8px;
+  background: transparent;
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+}
+.year-row, .month-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.year-row::-webkit-scrollbar, .month-row::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none;
+  appearance: none;
+  padding: 6px 13px;
+  border: 1px solid var(--line);
+  border-radius: 980px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.chip:hover { border-color: rgba(0, 113, 227, .45); }
+.chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+}
+.month-row .chip { font-weight: 500; color: var(--muted); }
+.month-row .chip:hover { color: var(--text); }
+.month-row .chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
+.month { scroll-margin-top: 112px; }
+.month-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0 12px;
+  padding: 2px 4px;
+  list-style: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  color: var(--muted);
+  cursor: pointer;
+}
+.month-title::-webkit-details-marker { display: none; }
+.month-count { margin-left: auto; font-weight: 500; }
+.month-chevron { transition: transform .2s ease; }
+details[open] > .month-title .month-chevron { transform: rotate(90deg); }
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.entry {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+.entry:hover {
+  border-color: rgba(0, 113, 227, .45);
+  text-decoration: none;
+}
+.entry-date { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.entry-date b {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+.entry-date span { font-size: 13px; color: var(--muted); }
+.entry-meta {
+  margin-left: auto;
+  flex: none;
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.entry-chevron {
+  flex: none;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--muted);
+  transition: transform .2s ease, color .2s ease;
+}
+.entry:hover .entry-chevron { color: var(--accent); transform: translateX(2px); }
+.footer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4px 28px 84px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.footer a { color: var(--accent); }
+a:focus-visible, .theme-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .theme-toggle { right: 16px; top: 16px; }
+  .hero { padding: 64px 20px 26px; }
+  .hero .sub { font-size: 15px; }
+  .grid { grid-template-columns: 1fr; padding: 4px 20px 44px; gap: 14px; }
+  .timeline { padding: 0 20px 44px; }
+  .entry { padding: 16px 18px; gap: 12px; }
+  .entry-date { flex: 1; }
+  .entry-meta { display: none; }
+  .footer { padding: 4px 20px 44px; }
+  .title {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .hot { font-size: 11px; }
+  .list a { align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <h1>今日摘要</h1>
+    <p class="sub">2026 年 12 月 23 日 · 09:01 更新</p>
+  </section>
+  <div class="grid"><section class="card" style="--brand:#0A84FF"><div class="card-head"><span class="badge">知</span><h2>知乎热榜</h2></div><ol class="list"><li><a href="https://www.zhihu.com/question/623567368" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="为什么中国人能占据着世界最好的一块土地？">为什么中国人能占据着世界最好的一块土地？</span><span class="hot">540 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2115228937928307967" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？">美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？</span><span class="hot">478 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2118746932877252450" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？">宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？</span><span class="hot">181 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2115585707481764618" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？">一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？</span><span class="hot">163 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2113717825412112986" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="现在不少团队开会就是互丢 AI 生成的万字文档，这种「看起来很提效」的伪努力该怎么治？">现在不少团队开会就是互丢 AI 生成的万字文档，这种「看起来很提效」的伪努力该怎么治？</span><span class="hot">156 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2118918211919991607" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="星舰第16次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？">星舰第16次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？</span><span class="hot">152 万热度</span></a></li><li><a href="https://www.zhihu.com/question/495647821" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="为啥小孩会被叫做&quot;吞金巨兽&quot;，&quot;行走的碎钞机&quot;?">为啥小孩会被叫做&quot;吞金巨兽&quot;，&quot;行走的碎钞机&quot;?</span><span class="hot">150 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2118015290172891290" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？">一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？</span><span class="hot">149 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2118650321845219351" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？">中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？</span><span class="hot">148 万热度</span></a></li><li><a href="https://www.zhihu.com/question/2118478785238648681" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？">如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？</span><span class="hot">135 万热度</span></a></li></ol></section>
+<section class="card" style="--brand:#FF9F0A"><div class="card-head"><span class="badge">澎</span><h2>澎湃新闻</h2></div><ol class="list"><li><a href="https://www.thepaper.cn/newsDetail_forward_34593819" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="2026超强厄尔尼诺年终观察｜一粒米的警示">2026超强厄尔尼诺年终观察｜一粒米的警示</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34758899" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治">假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34758292" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？">联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34753471" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="求解户籍登记疑难：如何兜住一个没有户口的孩子？">求解户籍登记疑难：如何兜住一个没有户口的孩子？</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34758775" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链">人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34761188" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年">中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34758621" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="成都市民称在河道内挖到铜钱，官方：属文物，请31日前主动上交">成都市民称在河道内挖到铜钱，官方：属文物，请31日前主动上交</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34760226" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="马上评｜河道淘宝不是“万人考古”，出土文物理应上交">马上评｜河道淘宝不是“万人考古”，出土文物理应上交</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34758023" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="言短意长｜大病筹款10万患者仅得1.5万，平台难辞其责">言短意长｜大病筹款10万患者仅得1.5万，平台难辞其责</span></a></li><li><a href="https://www.thepaper.cn/newsDetail_forward_34756352" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="言短意长丨提醒“消费入座”被骂，对无理取闹行为不能纵容">言短意长丨提醒“消费入座”被骂，对无理取闹行为不能纵容</span></a></li></ol></section>
+<section class="card" style="--brand:#FF453A"><div class="card-head"><span class="badge">微</span><h2>微博热搜</h2></div><ol class="list"><li><a href="https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="中国半导体行业协会呼吁反制">中国半导体行业协会呼吁反制</span><span class="hot">68万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E9%81%AD%E7%9B%9F%E5%8F%8B%E6%8A%B5%E5%88%B6" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="美国芯片管制遭盟友抵制">美国芯片管制遭盟友抵制</span><span class="hot">50万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E9%82%AE%E6%94%BF%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E8%A7%84%E6%A8%A1%E6%8C%81%E7%BB%AD%E5%A3%AE%E5%A4%A7" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="我国邮政快递市场规模持续壮大">我国邮政快递市场规模持续壮大</span><span class="hot">39万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E5%AF%BB%E5%B8%B8%E5%A4%84%E8%A7%81%E9%9D%9E%E5%87%A1" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="寻常处见非凡">寻常处见非凡</span><span class="hot">30万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E5%B0%8F%E5%AD%A9%E6%9C%80%E5%A4%A7%E7%9A%84%E6%8C%AB%E6%8A%98%E5%8F%AF%E8%83%BD%E6%9D%A5%E8%87%AA%E7%88%B6%E6%AF%8D" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="小孩最大的挫折可能来自父母">小孩最大的挫折可能来自父母</span><span class="hot">17万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E6%B6%89%E4%BA%8B%E8%A1%8C%E9%95%BF%E5%B7%B2%E9%81%93%E6%AD%89" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="女子存款少1700元涉事行长已道歉">女子存款少1700元涉事行长已道歉</span><span class="hot">17万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E7%BC%BA%E5%B8%AD%E8%8A%92%E6%9E%9C%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="谢娜缺席芒果跨年主持">谢娜缺席芒果跨年主持</span><span class="hot">12万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6+%E5%87%BA%E5%9C%88" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="王楚然 出圈">王楚然 出圈</span><span class="hot">11万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="逼生3胎男子称心疼妻子熬夜上班">逼生3胎男子称心疼妻子熬夜上班</span><span class="hot">11万</span></a></li><li><a href="https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C%E7%A7%B0%E8%BF%BD%E8%A7%85%E4%BB%98%E5%87%BA%E6%B2%89%E9%87%8D%E4%BB%A3%E4%BB%B7" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="京东称追觅付出沉重代价">京东称追觅付出沉重代价</span><span class="hot">11万</span></a></li></ol></section>
+<section class="card" style="--brand:#BF5AF2"><div class="card-head"><span class="badge">爱</span><h2>爱范儿</h2></div><ol class="list"><li><a href="https://www.ifanr.com/1703760" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%">早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%</span></a></li><li><a href="https://www.ifanr.com/1703729" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择">REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择</span></a></li><li><a href="https://www.ifanr.com/1703628" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了">实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了</span></a></li><li><a href="https://www.ifanr.com/1703684" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="使用 Claude 的最好方法就是卸载 Claude">使用 Claude 的最好方法就是卸载 Claude</span></a></li><li><a href="https://www.ifanr.com/1703599" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI">对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI</span></a></li><li><a href="https://www.ifanr.com/1703310" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活">终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活</span></a></li><li><a href="https://www.ifanr.com/1703561" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="上岛送 Token！全国首个「Token自由岛」开服了，速来打卡">上岛送 Token！全国首个「Token自由岛」开服了，速来打卡</span></a></li><li><a href="https://www.ifanr.com/1703472" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大">AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大</span></a></li><li><a href="https://www.ifanr.com/1703424" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了">刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了</span></a></li><li><a href="https://www.ifanr.com/1703418" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队">早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队</span></a></li></ol></section>
+<section class="card" style="--brand:#1F8AA8"><div class="card-head"><span class="badge">少</span><h2>少数派</h2></div><ol class="list"><li><a href="https://sspai.com/post/121233" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据">社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据</span></a></li><li><a href="https://sspai.com/post/120416" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔">App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔</span></a></li><li><a href="https://sspai.com/post/121051" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="回顾 2026 这一年，我的远程工作、开源与商业化">回顾 2026 这一年，我的远程工作、开源与商业化</span></a></li><li><a href="https://sspai.com/post/121210" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等">派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等</span></a></li><li><a href="https://sspai.com/post/121178" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="派评 | 近期值得关注的 App">派评 | 近期值得关注的 App</span></a></li><li><a href="https://sspai.com/post/120733" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家">尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家</span></a></li><li><a href="https://sspai.com/post/121117" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="一起盘算盘算，2026 到底哪家盘划算？">一起盘算盘算，2026 到底哪家盘划算？</span></a></li><li><a href="https://sspai.com/post/121048" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点">从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点</span></a></li><li><a href="https://sspai.com/prime/story/zhuanglesha-261219" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="装了啥：少数派编辑部的年度应用">装了啥：少数派编辑部的年度应用</span></a></li><li><a href="https://sspai.com/post/119975" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="中国古代寺庙认神指南">中国古代寺庙认神指南</span></a></li></ol></section>
+<section class="card" style="--brand:#0A6CFF"><div class="card-head"><span class="badge wide">36</span><h2>36氪</h2></div><ol class="list"><li><a href="https://www.36kr.com/p/4122634278883585" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="6年读博，被GPT-Ada周末超车">6年读博，被GPT-Ada周末超车</span></a></li><li><a href="https://www.36kr.com/p/4122738762305544" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”">刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”</span></a></li><li><a href="https://www.36kr.com/p/4122700691591425" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="“你人生的一切不幸，都怪「蛋白质」没吃够”">“你人生的一切不幸，都怪「蛋白质」没吃够”</span></a></li><li><a href="https://www.36kr.com/p/4122924382474246" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="第4个万亿出口城市，来了">第4个万亿出口城市，来了</span></a></li><li><a href="https://www.36kr.com/p/4122867336025728" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="DeepSeek 即将收费，小白一个月顶多花几块钱">DeepSeek 即将收费，小白一个月顶多花几块钱</span></a></li><li><a href="https://www.36kr.com/p/4124060129824775" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="8点1氪丨追觅俞浩发文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地">8点1氪丨追觅俞浩发文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地</span></a></li><li><a href="https://www.36kr.com/p/4123216155758592" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界">李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界</span></a></li><li><a href="https://www.36kr.com/p/4123229586593412" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="谁能吃到最大的“追觅红利”？">谁能吃到最大的“追觅红利”？</span></a></li><li><a href="https://www.36kr.com/p/4123007259219584" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="iPhone官宣停产，一个时代落幕了">iPhone官宣停产，一个时代落幕了</span></a></li><li><a href="https://www.36kr.com/p/4122644484872070" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="Anthropic发布Opus和Sonnet 5.6，最惊艳的功能竟然是3D视频">Anthropic发布Opus和Sonnet 5.6，最惊艳的功能竟然是3D视频</span></a></li></ol></section>
+<section class="card" style="--brand:#34C759"><div class="card-head"><span class="badge">嗅</span><h2>虎嗅</h2></div><ol class="list"><li><a href="https://www.huxiu.com/article/4914138.html" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="香港楼市为何一个月变天？">香港楼市为何一个月变天？</span><span class="hot">71.1万</span></a></li><li><a href="https://www.huxiu.com/article/4914431.html" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="字节这步棋，赌大了">字节这步棋，赌大了</span><span class="hot">62.7万</span></a></li><li><a href="https://www.huxiu.com/article/4914955.html" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="尊界“刹车门”水落石出，懂车帝：“唉”">尊界“刹车门”水落石出，懂车帝：“唉”</span><span class="hot">57.5万</span></a></li><li><a href="https://www.huxiu.com/article/4913842.html" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="无情的算法和傲慢的盒马">无情的算法和傲慢的盒马</span><span class="hot">53.1万</span></a></li><li><a href="https://www.huxiu.com/article/4915024.html" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="第一性原理，是人生最大的捷径">第一性原理，是人生最大的捷径</span><span class="hot">41.7万</span></a></li><li><a href="https://www.huxiu.com/article/4914142.html" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="宗馥莉三步“掏空”娃哈哈">宗馥莉三步“掏空”娃哈哈</span><span class="hot">40.2万</span></a></li><li><a href="https://www.huxiu.com/article/4913843.html" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="GPT-6.3发布，软件行业的天，彻底塌了">GPT-6.3发布，软件行业的天，彻底塌了</span><span class="hot">33.6万</span></a></li><li><a href="https://www.huxiu.com/article/4914468.html" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="张勇有了新工作，年薪1000万">张勇有了新工作，年薪1000万</span><span class="hot">32.5万</span></a></li><li><a href="https://www.huxiu.com/article/4914064.html" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="意外，意外，太意外">意外，意外，太意外</span><span class="hot">27.5万</span></a></li><li><a href="https://www.huxiu.com/article/4912800.html" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="具身公司的下一轮融资悬了">具身公司的下一轮融资悬了</span><span class="hot">27.0万</span></a></li></ol></section>
+<section class="card" style="--brand:#FF2D92"><div class="card-head"><span class="badge wide">GH</span><h2>GitHub 趋势</h2></div><ol class="list"><li><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="NVIDIA / NOCA">NVIDIA / NOCA</span><span class="hot">8770</span></a></li><li><a href="https://github.com/google/GNM" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="google / GNM">google / GNM</span><span class="hot">8212</span></a></li><li><a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="deepseek-ai / 3FS">deepseek-ai / 3FS</span><span class="hot">1.2万</span></a></li><li><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="kalil0321 / reverse-api-engineer">kalil0321 / reverse-api-engineer</span><span class="hot">7837</span></a></li><li><a href="https://github.com/google/skills" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="google / skills">google / skills</span><span class="hot">2.7万</span></a></li><li><a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="HKUDS / Vibe-Trading">HKUDS / Vibe-Trading</span><span class="hot">4.2万</span></a></li><li><a href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="NVIDIA / garak">NVIDIA / garak</span><span class="hot">1.3万</span></a></li><li><a href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="google-research / harness2">google-research / harness2</span><span class="hot">3.2万</span></a></li><li><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="alibaba / open-code-review">alibaba / open-code-review</span><span class="hot">6.0万</span></a></li><li><a href="https://github.com/openhackai/OpenHack" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="openhackai / OpenHack">openhackai / OpenHack</span><span class="hot">5004</span></a></li></ol></section>
+<section class="card" style="--brand:#FF6A00"><div class="card-head"><span class="badge wide">HN</span><h2>Hacker News</h2></div><ol class="list"><li><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer"><span class="rank">1</span><span class="title" title="Mistral Discovery: Frontier AI in the hands of scientists">Mistral Discovery: Frontier AI in the hands of scientists</span><span class="hot">1269 分</span></a></li><li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" rel="noopener noreferrer"><span class="rank">2</span><span class="title" title="Starship Caught">Starship Caught</span><span class="hot">935 分</span></a></li><li><a href="https://aurorasilicon.org/" target="_blank" rel="noopener noreferrer"><span class="rank">3</span><span class="title" title="Linux on Apple Silicon M1-M6">Linux on Apple Silicon M1-M6</span><span class="hot">733 分</span></a></li><li><a href="https://www.intechopen.com/chapters/1241764" target="_blank" rel="noopener noreferrer"><span class="rank">4</span><span class="title" title="Endometriosis: A cancer-like phenomenon">Endometriosis: A cancer-like phenomenon</span><span class="hot">484 分</span></a></li><li><a href="https://developer.bosch-homecomfortgroup.com/" target="_blank" rel="noopener noreferrer"><span class="rank">5</span><span class="title" title="Bosch launches official heat pump APIs for local and remote access">Bosch launches official heat pump APIs for local and remote access</span><span class="hot">464 分</span></a></li><li><a href="https://news.ycombinator.com/item?id=51008888" target="_blank" rel="noopener noreferrer"><span class="rank">6</span><span class="title" title="Tell HN: Upvote interesting stories on /newest">Tell HN: Upvote interesting stories on /newest</span><span class="hot">417 分</span></a></li><li><a href="https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/" target="_blank" rel="noopener noreferrer"><span class="rank">7</span><span class="title" title="I do not consent to be governed by AI corporations">I do not consent to be governed by AI corporations</span><span class="hot">369 分</span></a></li><li><a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener noreferrer"><span class="rank">8</span><span class="title" title="OpenRouter Introduces &quot;Verified ZDR&quot;">OpenRouter Introduces &quot;Verified ZDR&quot;</span><span class="hot">324 分</span></a></li><li><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer"><span class="rank">9</span><span class="title" title="The Blood programming language">The Blood programming language</span><span class="hot">297 分</span></a></li><li><a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" rel="noopener noreferrer"><span class="rank">10</span><span class="title" title="New York governor vetoes threat to the open web">New York governor vetoes threat to the open web</span><span class="hot">266 分</span></a></li></ol></section></div>
+</main>
+<footer class="footer"><a href="../directory.html">查看往期日报</a></footer>
+<button id="themeToggle" class="theme-toggle" type="button" aria-label="切换浅色 / 深色模式">
+  <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><mask id="moonMask"><rect width="24" height="24" fill="#fff"/><circle cx="18" cy="6.6" r="9" fill="#000"/></mask><circle cx="12" cy="12" r="8.5" fill="currentColor" mask="url(#moonMask)"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.6v2.4M12 19v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.6 12h2.4M19 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+</button>
+<script>(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById("themeToggle");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("hot-theme", next); } catch (e) {}
+  });
+
+  // 在 IDE 预览等受限 iframe 中，浏览器会拦截新标签页，改为当前框架内跳转
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[href^='http']");
+    if (!link || window.self === window.top) return;
+    event.preventDefault();
+    window.location.href = link.href;
+  });
+})();</script>
+</body>
+</html>
