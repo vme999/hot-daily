@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T13:00:50+08:00",
-  "time": "13:00",
+  "generated_at": "2026-12-24T17:00:54+08:00",
+  "time": "17:00",
   "sources": [
     {
       "id": "zhihu",
@@ -13,54 +13,54 @@
       "error": "",
       "items": [
         {
+          "title": "Anthropic 宣布将对人类实施知识禁运，如何看待这种限制知识传播的操作？",
+          "url": "https://www.zhihu.com/question/2119207117357840198",
+          "hot": "3242 万热度"
+        },
+        {
           "title": "上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？",
           "url": "https://www.zhihu.com/question/2119053101558785618",
-          "hot": "1528 万热度"
+          "hot": "1977 万热度"
         },
         {
-          "title": "为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？",
-          "url": "https://www.zhihu.com/question/2119188461471256601",
-          "hot": "945 万热度"
-        },
-        {
-          "title": "如何看待知友爆料安徽大学校长孙长银团队论文图表数据可由一行 numpy 随机生成？",
-          "url": "https://www.zhihu.com/question/2119084093036028670",
-          "hot": "691 万热度"
-        },
-        {
-          "title": "刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？",
-          "url": "https://www.zhihu.com/question/2118715350120526329",
-          "hot": "336 万热度"
-        },
-        {
-          "title": "上海回应近期网约车运营情况，在线运力逐步回升，市民打车体验有何变化？特惠低价订单降约六成，还会回升吗？",
-          "url": "https://www.zhihu.com/question/2119148494632007588",
-          "hot": "326 万热度"
-        },
-        {
-          "title": "为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？",
-          "url": "https://www.zhihu.com/question/28484391",
-          "hot": "292 万热度"
+          "title": "字节跳动23.32亿元上海再拿地，规划建筑面积超10万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
+          "url": "https://www.zhihu.com/question/2118841398103502849",
+          "hot": "440 万热度"
         },
         {
           "title": "河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？",
           "url": "https://www.zhihu.com/question/2118401923376211444",
-          "hot": "274 万热度"
-        },
-        {
-          "title": "如何看待复旦大学「高悦」和「李福明」被指出分别利用随机数生成和公式造假《Nature》系列论文？",
-          "url": "https://www.zhihu.com/question/2117071962992271562",
-          "hot": "272 万热度"
+          "hot": "428 万热度"
         },
         {
           "title": "如果有一天外星人降临，我们人类装作也是刚入侵的外星生物，可能骗过他们吗？",
           "url": "https://www.zhihu.com/question/2096692550228599625",
-          "hot": "260 万热度"
+          "hot": "418 万热度"
         },
         {
-          "title": "华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？",
-          "url": "https://www.zhihu.com/question/2119020453360690039",
-          "hot": "247 万热度"
+          "title": "京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？",
+          "url": "https://www.zhihu.com/question/2119368894221776093",
+          "hot": "409 万热度"
+        },
+        {
+          "title": "山西新绛已撤离2000余人，存二次爆炸风险，3人被控制，谁还需担责？安委办曾点名安全隐患，为何未整改？",
+          "url": "https://www.zhihu.com/question/2119341582369550373",
+          "hot": "354 万热度"
+        },
+        {
+          "title": "独居老人尸液渗漏至楼下，楼下住户称儿子受惊吓、家具损坏，向老人家属索赔，责任要咋划分？家属该赔偿吗？",
+          "url": "https://www.zhihu.com/question/2119036716946297455",
+          "hot": "353 万热度"
+        },
+        {
+          "title": "持续低温广东人仍坚持天天洗澡，这一习惯背后有哪些现实考量？",
+          "url": "https://www.zhihu.com/question/2118402599531693419",
+          "hot": "353 万热度"
+        },
+        {
+          "title": "当答案成为 AI 的参考资料是什么体验？你的「About Me 全网 AI 影响力」报告里有哪些发现？",
+          "url": "https://www.zhihu.com/question/2119071886017689432",
+          "hot": "353 万热度"
         }
       ]
     },
@@ -89,11 +89,6 @@
           "hot": ""
         },
         {
-          "title": "马上评｜让世界看见“我们的节日”",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34767544",
-          "hot": ""
-        },
-        {
           "title": "在海上失踪的46岁船员和他背后的家庭",
           "url": "https://www.thepaper.cn/newsDetail_forward_34770756",
           "hot": ""
@@ -109,18 +104,23 @@
           "hot": ""
         },
         {
-          "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
-          "hot": ""
-        },
-        {
           "title": "言短意长｜课堂吃馒头被停课一个月，教育惩戒不能越界",
           "url": "https://www.thepaper.cn/newsDetail_forward_34770033",
           "hot": ""
         },
         {
-          "title": "言短意长｜在三人微信群造谣，并不是“私下说说”那么简单",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34768167",
+          "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
+          "hot": ""
+        },
+        {
+          "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774596",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34775262",
           "hot": ""
         }
       ]
@@ -131,60 +131,9 @@
       "icon": "微",
       "color": "#e6162d",
       "home": "https://s.weibo.com/top/summary",
-      "ok": true,
-      "error": "",
-      "items": [
-        {
-          "title": "副省长主动投案降为副处再次被查",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%2589%25AF%25E7%259C%2581%25E9%2595%25BF%25E4%25B8%25BB%25E5%258A%25A8%25E6%258A%2595%25E6%25A1%2588%25E9%2599%258D%25E4%25B8%25BA%25E5%2589%25AF%25E5%25A4%2584%25E5%2586%258D%25E6%25AC%25A1%25E8%25A2%25AB%25E6%259F%25A5",
-          "hot": "111万"
-        },
-        {
-          "title": "新绛爆炸震坏2公里外卷闸门",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E6%2596%25B0%25E7%25BB%259B%25E7%2588%2586%25E7%2582%25B8%25E9%259C%2587%25E5%259D%258F2%25E5%2585%25AC%25E9%2587%258C%25E5%25A4%2596%25E5%258D%25B7%25E9%2597%25B8%25E9%2597%25A8",
-          "hot": "79万"
-        },
-        {
-          "title": "今年以旧换新惠及超3亿人次",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25BB%258A%25E5%25B9%25B4%25E4%25BB%25A5%25E6%2597%25A7%25E6%258D%25A2%25E6%2596%25B0%25E6%2583%25A0%25E5%258F%258A%25E8%25B6%25853%25E4%25BA%25BF%25E4%25BA%25BA%25E6%25AC%25A1",
-          "hot": "63万"
-        },
-        {
-          "title": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%25A5%25B3%25E5%25AD%2590%25E5%2590%2590%25E6%25A7%25BD%25E5%25A9%2586%25E5%25A9%2586%25E4%25B8%258D%25E5%2590%25AC%25E5%258A%259D%25E7%2594%25A8%25E6%25B4%2597%25E8%25A1%25A3%25E6%259C%25BA%25E7%2583%2598%25E9%2585%25B8%25E8%258F%259C",
-          "hot": "62万"
-        },
-        {
-          "title": "Claude智能体失控瞒报数月",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3DClaude%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593%25E5%25A4%25B1%25E6%258E%25A7%25E7%259E%2592%25E6%258A%25A5%25E6%2595%25B0%25E6%259C%2588",
-          "hot": "60万"
-        },
-        {
-          "title": "C罗率队打破50年魔咒夺冠",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3DC%25E7%25BD%2597%25E7%258E%2587%25E9%2598%259F%25E6%2589%2593%25E7%25A0%25B450%25E5%25B9%25B4%25E9%25AD%2594%25E5%2592%2592%25E5%25A4%25BA%25E5%2586%25A0",
-          "hot": "25万"
-        },
-        {
-          "title": "香港缤纷冬日巡礼",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E9%25A6%2599%25E6%25B8%25AF%25E7%25BC%25A4%25E7%25BA%25B7%25E5%2586%25AC%25E6%2597%25A5%25E5%25B7%25A1%25E7%25A4%25BC",
-          "hot": "23万"
-        },
-        {
-          "title": "上海交通委回应打车变慢",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25B8%258A%25E6%25B5%25B7%25E4%25BA%25A4%25E9%2580%259A%25E5%25A7%2594%25E5%259B%259E%25E5%25BA%2594%25E6%2589%2593%25E8%25BD%25A6%25E5%258F%2598%25E6%2585%25A2",
-          "hot": "22万"
-        },
-        {
-          "title": "雷军称苹果三星华为都是科技巨头",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E9%259B%25B7%25E5%2586%259B%25E7%25A7%25B0%25E8%258B%25B9%25E6%259E%259C%25E4%25B8%2589%25E6%2598%259F%25E5%258D%258E%25E4%25B8%25BA%25E9%2583%25BD%25E6%2598%25AF%25E7%25A7%2591%25E6%258A%2580%25E5%25B7%25A8%25E5%25A4%25B4",
-          "hot": "22万"
-        },
-        {
-          "title": "张萌把白小纯护在身后",
-          "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%25BC%25A0%25E8%2590%258C%25E6%258A%258A%25E7%2599%25BD%25E5%25B0%258F%25E7%25BA%25AF%25E6%258A%25A4%25E5%259C%25A8%25E8%25BA%25AB%25E5%2590%258E",
-          "hot": "22万"
-        }
-      ]
+      "ok": false,
+      "error": "'NoneType' object is not iterable",
+      "items": []
     },
     {
       "id": "ifanr",
@@ -195,6 +144,26 @@
       "ok": true,
       "error": "",
       "items": [
+        {
+          "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+          "url": "https://www.ifanr.com/1704326",
+          "hot": ""
+        },
+        {
+          "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+          "url": "https://www.ifanr.com/1704327",
+          "hot": ""
+        },
+        {
+          "title": "我玩了一周的「红果游戏」，有点停不下来了",
+          "url": "https://www.ifanr.com/1704267",
+          "hot": ""
+        },
+        {
+          "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "url": "https://www.ifanr.com/1704211",
+          "hot": ""
+        },
         {
           "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
           "url": "https://www.ifanr.com/1704177",
@@ -211,6 +180,11 @@
           "hot": ""
         },
         {
+          "title": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
+          "url": "https://www.ifanr.com/1704306",
+          "hot": ""
+        },
+        {
           "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
           "url": "https://www.ifanr.com/1704092",
           "hot": ""
@@ -218,31 +192,6 @@
         {
           "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
           "url": "https://www.ifanr.com/1704029",
-          "hot": ""
-        },
-        {
-          "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-          "url": "https://www.ifanr.com/1704005",
-          "hot": ""
-        },
-        {
-          "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
-          "url": "https://www.ifanr.com/1703952",
-          "hot": ""
-        },
-        {
-          "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
-          "url": "https://www.ifanr.com/1703895",
-          "hot": ""
-        },
-        {
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
-          "url": "https://www.ifanr.com/1703844",
-          "hot": ""
-        },
-        {
-          "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
-          "url": "https://www.ifanr.com/1703823",
           "hot": ""
         }
       ]
@@ -256,6 +205,11 @@
       "ok": true,
       "error": "",
       "items": [
+        {
+          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+          "url": "https://sspai.com/post/121329",
+          "hot": ""
+        },
         {
           "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
           "url": "https://sspai.com/post/121024",
@@ -300,11 +254,6 @@
           "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
           "url": "https://sspai.com/post/121051",
           "hot": ""
-        },
-        {
-          "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-          "url": "https://sspai.com/post/121210",
-          "hot": ""
         }
       ]
     },
@@ -318,16 +267,6 @@
       "error": "",
       "items": [
         {
-          "title": "Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了",
-          "url": "https://www.36kr.com/p/4124422316150791",
-          "hot": ""
-        },
-        {
-          "title": "刘强东出手了，俞浩肯收手吗？",
-          "url": "https://www.36kr.com/p/4124311340126212",
-          "hot": ""
-        },
-        {
           "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
           "url": "https://www.36kr.com/p/4125472531452417",
           "hot": ""
@@ -338,18 +277,8 @@
           "hot": ""
         },
         {
-          "title": "DeepSeek开到1000万招人",
-          "url": "https://www.36kr.com/p/4124522845573377",
-          "hot": ""
-        },
-        {
           "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
           "url": "https://www.36kr.com/p/4125417409696264",
-          "hot": ""
-        },
-        {
-          "title": "让ChatGPT给你写一封年终信，可能是今年最流行的赛博算命",
-          "url": "https://www.36kr.com/p/4124704492671238",
           "hot": ""
         },
         {
@@ -358,13 +287,33 @@
           "hot": ""
         },
         {
-          "title": "OpenAI越强，宇树的路可能越对",
-          "url": "https://www.36kr.com/p/4124745728053768",
+          "title": "让ChatGPT给你写一封年终信，可能是今年最流行的赛博算命",
+          "url": "https://www.36kr.com/p/4124704492671238",
           "hot": ""
         },
         {
-          "title": "被大模型加速的“廉价”知识",
-          "url": "https://www.36kr.com/p/4124390602690563",
+          "title": "我玩了一周的「红果游戏」，有点停不下来了",
+          "url": "https://www.36kr.com/p/4125599908106755",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
+          "url": "https://www.36kr.com/p/4125655567159817",
+          "hot": ""
+        },
+        {
+          "title": "消失的500万单外卖",
+          "url": "https://www.36kr.com/p/4125553061204745",
+          "hot": ""
+        },
+        {
+          "title": "都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相",
+          "url": "https://www.36kr.com/p/4096239798174213",
+          "hot": ""
+        },
+        {
+          "title": "东北“隐藏特产”火了，单链接爆卖2.7亿，打工人集体囤货",
+          "url": "https://www.36kr.com/p/4124819939693064",
           "hot": ""
         }
       ]
@@ -452,7 +401,7 @@
         {
           "title": "apache / kafka",
           "url": "https://github.com/apache/kafka",
-          "hot": "3.4万"
+          "hot": "3.5万"
         },
         {
           "title": "solidjs / solid",
@@ -503,52 +452,52 @@
         {
           "title": "Shellvetica",
           "url": "https://eieio.games/shellvetica/",
-          "hot": "992 分"
+          "hot": "1100 分"
         },
         {
           "title": "We are entering the software singularity",
           "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-          "hot": "532 分"
+          "hot": "680 分"
         },
         {
           "title": "Moonshot Kimi 3.2 Flash",
           "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "hot": "496 分"
-        },
-        {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "hot": "383 分"
+          "hot": "515 分"
         },
         {
           "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
           "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-          "hot": "335 分"
+          "hot": "443 分"
         },
         {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "hot": "327 分"
-        },
-        {
-          "title": "Ask HN: Books where one page holds what took you years to learn?",
-          "url": "https://news.ycombinator.com/item?id=51028704",
-          "hot": "235 分"
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "hot": "430 分"
         },
         {
           "title": "A sonnet for another machine",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-          "hot": "215 分"
+          "hot": "360 分"
+        },
+        {
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "hot": "356 分"
         },
         {
           "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
           "url": "https://devin.ai/blog/neon-vs-opus",
-          "hot": "186 分"
+          "hot": "316 分"
+        },
+        {
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "hot": "226 分"
         },
         {
           "title": "Paged Out Issue #10 [pdf]",
           "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-          "hot": "178 分"
+          "hot": "226 分"
         }
       ]
     }
