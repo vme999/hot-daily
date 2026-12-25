@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:00:52+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "如何看待Deepseek拿着最少的卡却被抱着最大的期望？",
+          "url": "https://www.zhihu.com/question/2119460478824996971",
+          "hot": "839 万热度"
+        },
+        {
+          "title": "曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？",
+          "url": "https://www.zhihu.com/question/2119545259558564985",
+          "hot": "387 万热度"
+        },
+        {
+          "title": "收养「宫百万」的救助中心开通国内账号，发文称「从未索要钱财」，说法可信吗？白虎后续能得到妥善安置吗？",
+          "url": "https://www.zhihu.com/question/2119492512750515596",
+          "hot": "382 万热度"
+        },
+        {
+          "title": "如何看待厉娜向多个社交平台的内容创作者及用户发送律师函？",
+          "url": "https://www.zhihu.com/question/2118736313264493889",
+          "hot": "203 万热度"
+        },
+        {
+          "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？",
+          "url": "https://www.zhihu.com/question/2115823133701821559",
+          "hot": "178 万热度"
+        },
+        {
+          "title": "日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？",
+          "url": "https://www.zhihu.com/question/2119467833084137760",
+          "hot": "162 万热度"
+        },
+        {
+          "title": "发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？",
+          "url": "https://www.zhihu.com/question/2119094082106680312",
+          "hot": "145 万热度"
+        },
+        {
+          "title": "珠海拟联合 48 家银行强化对市属国企的金融支持，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2119090904564888040",
+          "hot": "137 万热度"
+        },
+        {
+          "title": "为什么现在年轻人越来越反感公司团建？难道真的是大家不合群了吗？",
+          "url": "https://www.zhihu.com/question/2077726829763475122",
+          "hot": "130 万热度"
+        },
+        {
+          "title": "你有没有那种把自己「吹过的牛」实现了的经历?",
+          "url": "https://www.zhihu.com/question/444901263",
+          "hot": "127 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
+          "hot": ""
+        },
+        {
+          "title": "一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34778310",
+          "hot": ""
+        },
+        {
+          "title": "实测7款国产大模型写年终总结，AI能读懂你的工作吗",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34592399",
+          "hot": ""
+        },
+        {
+          "title": "大江东｜上海出租车新政：如何答好市民、司机的期待？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34780316",
+          "hot": ""
+        },
+        {
+          "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
+          "hot": ""
+        },
+        {
+          "title": "青海省人大常委会原副主任鸟成云被查，长期在青海工作",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
+          "hot": ""
+        },
+        {
+          "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774596",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜“李乃文在暗示谁”不该是个问题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34776763",
+          "hot": ""
+        },
+        {
+          "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34775262",
+          "hot": ""
+        },
+        {
+          "title": "树兰（博鳌）医院：部分机构擅自使用院士团队名义进行商业背书，误导患者",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34775557",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "退休副总两次申请返岗被拒",
+          "url": "https://s.weibo.com/weibo?q=%E9%80%80%E4%BC%91%E5%89%AF%E6%80%BB%E4%B8%A4%E6%AC%A1%E7%94%B3%E8%AF%B7%E8%BF%94%E5%B2%97%E8%A2%AB%E6%8B%92",
+          "hot": "75万"
+        },
+        {
+          "title": "卫健局介入15岁少年做CT摔落后身亡",
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%AB%E5%81%A5%E5%B1%80%E4%BB%8B%E5%85%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+          "hot": "51万"
+        },
+        {
+          "title": "2026年这些纪录被刷新",
+          "url": "https://s.weibo.com/weibo?q=2026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0",
+          "hot": "41万"
+        },
+        {
+          "title": "PEL补偿方案",
+          "url": "https://s.weibo.com/weibo?q=PEL%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88",
+          "hot": "33万"
+        },
+        {
+          "title": "和父母同住免费的才是最贵的",
+          "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E7%88%B6%E6%AF%8D%E5%90%8C%E4%BD%8F%E5%85%8D%E8%B4%B9%E7%9A%84%E6%89%8D%E6%98%AF%E6%9C%80%E8%B4%B5%E7%9A%84",
+          "hot": "22万"
+        },
+        {
+          "title": "难怪女明星无论多瘦脸都是饱满的",
+          "url": "https://s.weibo.com/weibo?q=%E9%9A%BE%E6%80%AA%E5%A5%B3%E6%98%8E%E6%98%9F%E6%97%A0%E8%AE%BA%E5%A4%9A%E7%98%A6%E8%84%B8%E9%83%BD%E6%98%AF%E9%A5%B1%E6%BB%A1%E7%9A%84",
+          "hot": "13万"
+        },
+        {
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=PEL",
+          "hot": "10万"
+        },
+        {
+          "title": "村支书婚内出轨起诉抚养3非婚生子女",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%91%E6%94%AF%E4%B9%A6%E5%A9%9A%E5%86%85%E5%87%BA%E8%BD%A8%E8%B5%B7%E8%AF%89%E6%8A%9A%E5%85%BB3%E9%9D%9E%E5%A9%9A%E7%94%9F%E5%AD%90%E5%A5%B3",
+          "hot": "9万"
+        },
+        {
+          "title": "易立竞 青稚",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%93%E7%AB%8B%E7%AB%9E+%E9%9D%92%E7%A8%9A",
+          "hot": "8万"
+        },
+        {
+          "title": "辛芷蕾认出自己车急喊别刮",
+          "url": "https://s.weibo.com/weibo?q=%E8%BE%9B%E8%8A%B7%E8%95%BE%E8%AE%A4%E5%87%BA%E8%87%AA%E5%B7%B1%E8%BD%A6%E6%80%A5%E5%96%8A%E5%88%AB%E5%88%AE",
+          "hot": "8万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "url": "https://www.ifanr.com/1704501",
+          "hot": ""
+        },
+        {
+          "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+          "url": "https://www.ifanr.com/1704472",
+          "hot": ""
+        },
+        {
+          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+          "url": "https://www.ifanr.com/1704413",
+          "hot": ""
+        },
+        {
+          "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+          "url": "https://www.ifanr.com/1704444",
+          "hot": ""
+        },
+        {
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+          "url": "https://www.ifanr.com/1704194",
+          "hot": ""
+        },
+        {
+          "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+          "url": "https://www.ifanr.com/1704326",
+          "hot": ""
+        },
+        {
+          "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+          "url": "https://www.ifanr.com/1704327",
+          "hot": ""
+        },
+        {
+          "title": "我玩了一周的「红果游戏」，有点停不下来了",
+          "url": "https://www.ifanr.com/1704267",
+          "hot": ""
+        },
+        {
+          "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "url": "https://www.ifanr.com/1704211",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+          "url": "https://www.ifanr.com/1704177",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+          "url": "https://sspai.com/post/121231",
+          "hot": ""
+        },
+        {
+          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+          "url": "https://sspai.com/post/121329",
+          "hot": ""
+        },
+        {
+          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+          "url": "https://sspai.com/post/121024",
+          "hot": ""
+        },
+        {
+          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "url": "https://sspai.com/post/121384",
+          "hot": ""
+        },
+        {
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "url": "https://sspai.com/post/120381",
+          "hot": ""
+        },
+        {
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "url": "https://sspai.com/post/119597",
+          "hot": ""
+        },
+        {
+          "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+          "url": "https://sspai.com/post/120623",
+          "hot": ""
+        },
+        {
+          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "url": "https://sspai.com/post/121233",
+          "hot": ""
+        },
+        {
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "url": "https://sspai.com/post/120416",
+          "hot": ""
+        },
+        {
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "url": "https://sspai.com/post/121051",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相",
+          "url": "https://www.36kr.com/p/4096239798174213",
+          "hot": ""
+        },
+        {
+          "title": "谷歌Antigravity，终于支持原生中文了",
+          "url": "https://www.36kr.com/p/4126136366961161",
+          "hot": ""
+        },
+        {
+          "title": "我玩了一周的「红果游戏」，有点停不下来了",
+          "url": "https://www.36kr.com/p/4125599908106755",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
+          "url": "https://www.36kr.com/p/4125655567159817",
+          "hot": ""
+        },
+        {
+          "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+          "url": "https://www.36kr.com/p/4125738043707908",
+          "hot": ""
+        },
+        {
+          "title": "消失的500万单外卖",
+          "url": "https://www.36kr.com/p/4125553061204745",
+          "hot": ""
+        },
+        {
+          "title": "告别无效忙碌：用“约束理论”5步揪出人生短板（附AI自测提示词）",
+          "url": "https://www.36kr.com/p/4093837012255489",
+          "hot": ""
+        },
+        {
+          "title": "如何悄然走向成功：智胜自己的艺术",
+          "url": "https://www.36kr.com/p/4092046162836098",
+          "hot": ""
+        },
+        {
+          "title": "京东抄底「救追觅」，价格50亿",
+          "url": "https://www.36kr.com/p/4124877276877568",
+          "hot": ""
+        },
+        {
+          "title": "超一年没手写代码，团队连长期路线图都取消了，Claude Code 之父公开最新AI编程工作流",
+          "url": "https://www.36kr.com/p/4125665777160704",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "icon": "TC",
+      "color": "#0a9c5d",
+      "home": "https://techcrunch.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "hot": ""
+        },
+        {
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "hot": ""
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "hot": ""
+        },
+        {
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "hot": ""
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "hot": ""
+        },
+        {
+          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "hot": ""
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "hot": ""
+        },
+        {
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "hot": ""
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "hot": ""
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "hot": "17.0万"
+        },
+        {
+          "title": "google-gemini / demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "hot": "9391"
+        },
+        {
+          "title": "google / skills",
+          "url": "https://github.com/google/skills",
+          "hot": "2.7万"
+        },
+        {
+          "title": "NVIDIA / NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "hot": "1.2万"
+        },
+        {
+          "title": "earendil-works / pi",
+          "url": "https://github.com/earendil-works/pi",
+          "hot": "12.9万"
+        },
+        {
+          "title": "stablyai / orca",
+          "url": "https://github.com/stablyai/orca",
+          "hot": "21.1万"
+        },
+        {
+          "title": "kalil0321 / reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "hot": "1.0万"
+        },
+        {
+          "title": "f / prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "hot": "18.1万"
+        },
+        {
+          "title": "hacksider / Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "hot": "10.2万"
+        },
+        {
+          "title": "alibaba / open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "hot": "6.1万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "hot": "1337 分"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "hot": "1071 分"
+        },
+        {
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "hot": "939 分"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "hot": "806 分"
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "hot": "656 分"
+        },
+        {
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "hot": "636 分"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "hot": "402 分"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "hot": "275 分"
+        },
+        {
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "hot": "219 分"
+        },
+        {
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "hot": "202 分"
+        }
+      ]
+    }
+  ]
+}
