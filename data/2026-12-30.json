@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:00:55+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+          "url": "https://www.zhihu.com/question/2121362846495930335",
+          "hot": "883 万热度"
+        },
+        {
+          "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？",
+          "url": "https://www.zhihu.com/question/2121323967889928382",
+          "hot": "720 万热度"
+        },
+        {
+          "title": "勇士用追梦格林、波尔津吉斯、穆迪换奇才安东尼戴维斯，如何评价这笔交易？",
+          "url": "https://www.zhihu.com/question/2121435111182948041",
+          "hot": "496 万热度"
+        },
+        {
+          "title": "如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？",
+          "url": "https://www.zhihu.com/question/2120573827080115328",
+          "hot": "427 万热度"
+        },
+        {
+          "title": "95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？",
+          "url": "https://www.zhihu.com/question/2121374384489358798",
+          "hot": "331 万热度"
+        },
+        {
+          "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+          "url": "https://www.zhihu.com/question/2121011224519374399",
+          "hot": "301 万热度"
+        },
+        {
+          "title": "如果你是西游记中的一个角色，包括漫天神佛，取经团队，一路妖魔，你最想成为哪个角色？",
+          "url": "https://www.zhihu.com/question/1991897614501835055",
+          "hot": "274 万热度"
+        },
+        {
+          "title": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
+          "url": "https://www.zhihu.com/question/2121358134929273312",
+          "hot": "248 万热度"
+        },
+        {
+          "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？",
+          "url": "https://www.zhihu.com/question/2121230058362893197",
+          "hot": "193 万热度"
+        },
+        {
+          "title": "高三了，要不要和孩子沟通，戒断手机和电脑一年，全力冲刺？",
+          "url": "https://www.zhihu.com/question/2119864086221567135",
+          "hot": "180 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "国务院国资委就健全中央企业常态化稳市机制答问",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
+          "hot": ""
+        },
+        {
+          "title": "言短意长丨档案查不到，不能又让群众自证“我妈是我妈”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810710",
+          "hot": ""
+        },
+        {
+          "title": "澎湃早晚报·年终呈现丨2026，时代近景与我们的生活",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34766787",
+          "hot": ""
+        },
+        {
+          "title": "河南新野再通报在编教师“吃空饷”：孙某被解聘，两名校长被立案",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34811039",
+          "hot": ""
+        },
+        {
+          "title": "上海：建设面向智能体的词元（Token）工厂",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806540",
+          "hot": ""
+        },
+        {
+          "title": "剧版《哈利·波特》上线即陷争议：看或不看，成了一道“道德消费”题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808997",
+          "hot": ""
+        },
+        {
+          "title": "丹凤教体局通报“疑似学生欺负教师”事件：一学生课堂睡觉不服批评，和两名同学让老师不要上报并追缠至讲台角落",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34807163",
+          "hot": ""
+        },
+        {
+          "title": "“鸿茅药酒事件”当事人谭秦东逝世，年仅47岁",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808380",
+          "hot": ""
+        },
+        {
+          "title": "外交部：美方应立即停止对古巴的军事行动，停止一切形式的胁迫施压",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808505",
+          "hot": ""
+        },
+        {
+          "title": "王毅：反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34802076",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "自信站在世界舞台中央",
+          "url": "https://s.weibo.com/weibo?q=%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE",
+          "hot": ""
+        },
+        {
+          "title": "浓眉勇士",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB",
+          "hot": "117.5万"
+        },
+        {
+          "title": "内娱拍不出的上位感AI短剧给了",
+          "url": "https://s.weibo.com/weibo?q=%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
+          "hot": "86.4万"
+        },
+        {
+          "title": "一组数据感知中国经济发展活力",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B",
+          "hot": "65.2万"
+        },
+        {
+          "title": "奥迪纯电定义电动新豪华",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AA%E7%BA%AF%E7%94%B5%E5%AE%9A%E4%B9%89%E7%94%B5%E5%8A%A8%E6%96%B0%E8%B1%AA%E5%8D%8E",
+          "hot": ""
+        },
+        {
+          "title": "后会友期回门宴开始录制",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%BC%80%E5%A7%8B%E5%BD%95%E5%88%B6",
+          "hot": "52.2万"
+        },
+        {
+          "title": "文科生从月薪6k到年包35万",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E7%A7%91%E7%94%9F%E4%BB%8E%E6%9C%88%E8%96%AA6k%E5%88%B0%E5%B9%B4%E5%8C%8535%E4%B8%87",
+          "hot": "51.1万"
+        },
+        {
+          "title": "上班的尽头是佛系摸鱼",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E7%8F%AD%E7%9A%84%E5%B0%BD%E5%A4%B4%E6%98%AF%E4%BD%9B%E7%B3%BB%E6%91%B8%E9%B1%BC",
+          "hot": "33.1万"
+        },
+        {
+          "title": "我的年度美味清单",
+          "url": "https://s.weibo.com/weibo?q=%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E7%BE%8E%E5%91%B3%E6%B8%85%E5%8D%95",
+          "hot": ""
+        },
+        {
+          "title": "格林明年或重返勇士",
+          "url": "https://s.weibo.com/weibo?q=%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB",
+          "hot": "32.0万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+          "url": "https://www.ifanr.com/1705285",
+          "hot": ""
+        },
+        {
+          "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+          "url": "https://www.ifanr.com/1705229",
+          "hot": ""
+        },
+        {
+          "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+          "url": "https://www.ifanr.com/1705197",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+          "url": "https://www.ifanr.com/1705161",
+          "hot": ""
+        },
+        {
+          "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+          "url": "https://www.ifanr.com/1705128",
+          "hot": ""
+        },
+        {
+          "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+          "url": "https://www.ifanr.com/1705261",
+          "hot": ""
+        },
+        {
+          "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+          "url": "https://www.ifanr.com/1704864",
+          "hot": ""
+        },
+        {
+          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+          "url": "https://www.ifanr.com/1705064",
+          "hot": ""
+        },
+        {
+          "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+          "url": "https://www.ifanr.com/1705017",
+          "hot": ""
+        },
+        {
+          "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+          "url": "https://www.ifanr.com/1705099",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "url": "https://sspai.com/post/121914",
+          "hot": ""
+        },
+        {
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "url": "https://sspai.com/post/121846",
+          "hot": ""
+        },
+        {
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "url": "https://sspai.com/post/121807",
+          "hot": ""
+        },
+        {
+          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+          "url": "https://sspai.com/post/120982",
+          "hot": ""
+        },
+        {
+          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+          "url": "https://sspai.com/post/121835",
+          "hot": ""
+        },
+        {
+          "title": "派评 | 近期值得关注的 App",
+          "url": "https://sspai.com/post/121804",
+          "hot": ""
+        },
+        {
+          "title": "教育的新目标，绝不是换套题来做",
+          "url": "https://sspai.com/post/121710",
+          "hot": ""
+        },
+        {
+          "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+          "url": "https://sspai.com/post/121230",
+          "hot": ""
+        },
+        {
+          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+          "url": "https://sspai.com/post/121734",
+          "hot": ""
+        },
+        {
+          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+          "url": "https://sspai.com/post/121442",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "字节最怕的事发生了：AI开始替用户绕开推荐算法",
+          "url": "https://www.36kr.com/p/4132828924618504",
+          "hot": ""
+        },
+        {
+          "title": "方源资本收购精品咖啡品牌「M Stand」，估值约25亿元｜独家",
+          "url": "https://www.36kr.com/p/4132645008107012",
+          "hot": ""
+        },
+        {
+          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+          "url": "https://www.36kr.com/p/4132652164736520",
+          "hot": ""
+        },
+        {
+          "title": "买车最多省2万，2027年汽车国补来了，燃油车出局",
+          "url": "https://www.36kr.com/p/4133249661249287",
+          "hot": ""
+        },
+        {
+          "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+          "url": "https://www.36kr.com/p/4133946246620680",
+          "hot": ""
+        },
+        {
+          "title": "高铁第一省，易主了",
+          "url": "https://www.36kr.com/p/4132767333607173",
+          "hot": ""
+        },
+        {
+          "title": "2027 年国补最全解读：买手机的抓紧，买车的再等等",
+          "url": "https://www.36kr.com/p/4133493811406337",
+          "hot": ""
+        },
+        {
+          "title": "五星级酒店扎堆推出早餐卡，到底赚到了什么？",
+          "url": "https://www.36kr.com/p/4132687745393160",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI要开始卖芯片了",
+          "url": "https://www.36kr.com/p/4132700588434945",
+          "hot": ""
+        },
+        {
+          "title": "薄至1mm，雷克沙Muse缪斯移动固态硬盘正式上市，Apple授权专营店独家发售",
+          "url": "https://www.36kr.com/p/4132750170334725",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "icon": "TC",
+      "color": "#0a9c5d",
+      "home": "https://techcrunch.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "hot": ""
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "hot": ""
+        },
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "hot": ""
+        },
+        {
+          "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+          "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+          "hot": ""
+        },
+        {
+          "title": "Why nuclear startups are supersizing their small modular reactors",
+          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+          "hot": ""
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "hot": ""
+        },
+        {
+          "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+          "hot": ""
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "hot": ""
+        },
+        {
+          "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+          "hot": ""
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "0x0funky / agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "hot": "1.3万"
+        },
+        {
+          "title": "BitterSecurity / Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "hot": "3.0万"
+        },
+        {
+          "title": "Thysrael / Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "hot": "2.4万"
+        },
+        {
+          "title": "thisnick / agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "hot": "5135"
+        },
+        {
+          "title": "shinyobjectz / raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "hot": "7793"
+        },
+        {
+          "title": "infiniflow / ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "hot": "9.7万"
+        },
+        {
+          "title": "Panniantong / Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "hot": "13.0万"
+        },
+        {
+          "title": "mattpocock / skills",
+          "url": "https://github.com/mattpocock/skills",
+          "hot": "36.1万"
+        },
+        {
+          "title": "pbakaus / impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "hot": "13.3万"
+        },
+        {
+          "title": "HeyPuter / everything",
+          "url": "https://github.com/HeyPuter/everything",
+          "hot": "1.8万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": false,
+      "error": "The read operation timed out",
+      "items": []
+    }
+  ]
+}
