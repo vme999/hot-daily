@@ -1,0 +1,556 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:00:50+08:00",
+  "time": "09:00",
+  "sources": [
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "知",
+      "color": "#0084ff",
+      "home": "https://www.zhihu.com/hot",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？",
+          "url": "https://www.zhihu.com/question/2122045653853409331",
+          "hot": "1189 万热度"
+        },
+        {
+          "title": "你无意间做过哪些好事？",
+          "url": "https://www.zhihu.com/question/291727586",
+          "hot": "704 万热度"
+        },
+        {
+          "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
+          "url": "https://www.zhihu.com/question/2122273599398614875",
+          "hot": "478 万热度"
+        },
+        {
+          "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+          "url": "https://www.zhihu.com/question/2122291834911208614",
+          "hot": "261 万热度"
+        },
+        {
+          "title": "比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？",
+          "url": "https://www.zhihu.com/question/2122410158831825050",
+          "hot": "217 万热度"
+        },
+        {
+          "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
+          "url": "https://www.zhihu.com/question/2116194532253623619",
+          "hot": "161 万热度"
+        },
+        {
+          "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+          "url": "https://www.zhihu.com/question/2118745710321522460",
+          "hot": "106 万热度"
+        },
+        {
+          "title": "如何评价库洛新游《不完全燃烧》长文表示自己不是MMO是AMO？",
+          "url": "https://www.zhihu.com/question/2122072007445575045",
+          "hot": "103 万热度"
+        },
+        {
+          "title": "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+          "url": "https://www.zhihu.com/question/2122382423480722915",
+          "hot": "90 万热度"
+        },
+        {
+          "title": "为什么很多真品瓷器上印有“大明康熙年制“？",
+          "url": "https://www.zhihu.com/question/2111840311697790693",
+          "hot": "86 万热度"
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "澎",
+      "color": "#e60012",
+      "home": "https://www.thepaper.cn/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
+          "hot": ""
+        },
+        {
+          "title": "澎湃读报｜用新的奋斗书写新的华章，主要央媒元旦献词一览",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34830417",
+          "hot": ""
+        },
+        {
+          "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833005",
+          "hot": ""
+        },
+        {
+          "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34809003",
+          "hot": ""
+        },
+        {
+          "title": "12306优化候补购票，新增“接受夜间兑现”功能",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832162",
+          "hot": ""
+        },
+        {
+          "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34786415",
+          "hot": ""
+        },
+        {
+          "title": "蔡磊新年公开信披露近况：连唾液都无法吞咽，除了胜利我们别无选择",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832070",
+          "hot": ""
+        },
+        {
+          "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34834341",
+          "hot": ""
+        },
+        {
+          "title": "推行“无烟世代”，英国今日起禁止向2009年及以后出生者出售香烟",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832897",
+          "hot": ""
+        },
+        {
+          "title": "元旦假期多个热门景点“首日即高峰”，一万余名游客登顶泰山共迎新年第一缕阳光",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34834344",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "微",
+      "color": "#e6162d",
+      "home": "https://s.weibo.com/top/summary",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "跟着习近平总书记奔赴2027",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
+          "hot": ""
+        },
+        {
+          "title": "美国对伊朗发动大规模空袭",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+          "hot": "213.2万"
+        },
+        {
+          "title": "特朗普发表声明",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E",
+          "hot": "96.5万"
+        },
+        {
+          "title": "足迹2026",
+          "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
+          "hot": "73.9万"
+        },
+        {
+          "title": "女子怀孕36周做一大桌菜老公夸厉害",
+          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E6%80%80%E5%AD%9536%E5%91%A8%E5%81%9A%E4%B8%80%E5%A4%A7%E6%A1%8C%E8%8F%9C%E8%80%81%E5%85%AC%E5%A4%B8%E5%8E%89%E5%AE%B3",
+          "hot": "58.3万"
+        },
+        {
+          "title": "睡觉并非越早越好",
+          "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
+          "hot": "35.4万"
+        },
+        {
+          "title": "杨紫跨年夜台上变装原来是这样",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%8F%B0%E4%B8%8A%E5%8F%98%E8%A3%85%E5%8E%9F%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7",
+          "hot": "33.3万"
+        },
+        {
+          "title": "一夜之间伊朗发生了什么",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
+          "hot": "26.4万"
+        },
+        {
+          "title": "伊朗称已向敌方发射导弹",
+          "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
+          "hot": "25.6万"
+        },
+        {
+          "title": "皮卡晨50万年薪入职新景区",
+          "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA",
+          "hot": "23.0万"
+        }
+      ]
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "icon": "爱",
+      "color": "#ff5a36",
+      "home": "https://www.ifanr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "url": "https://www.ifanr.com/1706118",
+          "hot": ""
+        },
+        {
+          "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "url": "https://www.ifanr.com/1706080",
+          "hot": ""
+        },
+        {
+          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+          "url": "https://www.ifanr.com/1705951",
+          "hot": ""
+        },
+        {
+          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+          "url": "https://www.ifanr.com/1706107",
+          "hot": ""
+        },
+        {
+          "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+          "url": "https://www.ifanr.com/1706048",
+          "hot": ""
+        },
+        {
+          "title": "荷兰拒绝 AI 眼镜",
+          "url": "https://www.ifanr.com/1706014",
+          "hot": ""
+        },
+        {
+          "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+          "url": "https://www.ifanr.com/1705974",
+          "hot": ""
+        },
+        {
+          "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+          "url": "https://www.ifanr.com/1705841",
+          "hot": ""
+        },
+        {
+          "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+          "url": "https://www.ifanr.com/1705670",
+          "hot": ""
+        },
+        {
+          "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+          "url": "https://www.ifanr.com/1705642",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "icon": "少",
+      "color": "#1f8aa8",
+      "home": "https://sspai.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "url": "https://sspai.com/post/122079",
+          "hot": ""
+        },
+        {
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "url": "https://sspai.com/post/122084",
+          "hot": ""
+        },
+        {
+          "title": "告别 2026，用这些数据回顾这一年",
+          "url": "https://sspai.com/post/121840",
+          "hot": ""
+        },
+        {
+          "title": "城市漫游指南：在神户、在山与海之间散步",
+          "url": "https://sspai.com/post/121822",
+          "hot": ""
+        },
+        {
+          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "url": "https://sspai.com/post/121983",
+          "hot": ""
+        },
+        {
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "url": "https://sspai.com/post/121517",
+          "hot": ""
+        },
+        {
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+          "url": "https://sspai.com/post/121770",
+          "hot": ""
+        },
+        {
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+          "url": "https://sspai.com/post/121876",
+          "hot": ""
+        },
+        {
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+          "url": "https://sspai.com/post/121562",
+          "hot": ""
+        },
+        {
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "url": "https://sspai.com/post/121914",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "icon": "36",
+      "color": "#0a6cff",
+      "home": "https://36kr.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+          "url": "https://www.36kr.com/p/4136905972392453",
+          "hot": ""
+        },
+        {
+          "title": "OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？",
+          "url": "https://www.36kr.com/p/4137097086166792",
+          "hot": ""
+        },
+        {
+          "title": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+          "url": "https://www.36kr.com/p/4136868679673609",
+          "hot": ""
+        },
+        {
+          "title": "假肢公司，盯上了机器人的手",
+          "url": "https://www.36kr.com/p/4136195816547843",
+          "hot": ""
+        },
+        {
+          "title": "年轻人不喝白酒了，为什么劲酒和汾酒反而卖爆了？",
+          "url": "https://www.36kr.com/p/4137031374022152",
+          "hot": ""
+        },
+        {
+          "title": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+          "url": "https://www.36kr.com/p/4137149690160896",
+          "hot": ""
+        },
+        {
+          "title": "年轻人把面包，买成了速冻饺子",
+          "url": "https://www.36kr.com/p/4137136617825793",
+          "hot": ""
+        },
+        {
+          "title": "2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！",
+          "url": "https://www.36kr.com/p/4136915012445958",
+          "hot": ""
+        },
+        {
+          "title": "“翻完普通人的「2026幸福账单」，我破防了”",
+          "url": "https://www.36kr.com/p/4136854037538313",
+          "hot": ""
+        },
+        {
+          "title": "HBM，新博弈",
+          "url": "https://www.36kr.com/p/4136948707239430",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "icon": "TC",
+      "color": "#0a9c5d",
+      "home": "https://techcrunch.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "hot": ""
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "hot": ""
+        },
+        {
+          "title": "The government squeezes in one more startup stake before 2027",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "hot": ""
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "hot": ""
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "hot": ""
+        },
+        {
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+          "hot": ""
+        },
+        {
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "hot": ""
+        },
+        {
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "hot": ""
+        },
+        {
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "hot": ""
+        },
+        {
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "hot": ""
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub 趋势",
+      "icon": "GH",
+      "color": "#24292f",
+      "home": "https://github.com/trending",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "physicsdolphin / nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "hot": "9601"
+        },
+        {
+          "title": "mattpocock / skills",
+          "url": "https://github.com/mattpocock/skills",
+          "hot": "36.5万"
+        },
+        {
+          "title": "firecrawl / firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "hot": "22.8万"
+        },
+        {
+          "title": "t8y2 / motty",
+          "url": "https://github.com/t8y2/motty",
+          "hot": "6907"
+        },
+        {
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "hot": "4.2万"
+        },
+        {
+          "title": "OpenBMB / MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "hot": "2.8万"
+        },
+        {
+          "title": "KeygraphHQ / shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "hot": "5.6万"
+        },
+        {
+          "title": "soxoj / maigret",
+          "url": "https://github.com/soxoj/maigret",
+          "hot": "4.4万"
+        },
+        {
+          "title": "google / osv-scanner",
+          "url": "https://github.com/google/osv-scanner",
+          "hot": "1.3万"
+        },
+        {
+          "title": "LadybirdBrowser / ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "hot": "7.4万"
+        }
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "icon": "HN",
+      "color": "#ff6600",
+      "home": "https://news.ycombinator.com/",
+      "ok": true,
+      "error": "",
+      "items": [
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "hot": "1076 分"
+        },
+        {
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "hot": "866 分"
+        },
+        {
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "hot": "658 分"
+        },
+        {
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+          "hot": "463 分"
+        },
+        {
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "hot": "395 分"
+        },
+        {
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "url": "https://news.ycombinator.com/item?id=51150413",
+          "hot": "310 分"
+        },
+        {
+          "title": "The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "hot": "280 分"
+        },
+        {
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "hot": "252 分"
+        },
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "hot": "206 分"
+        },
+        {
+          "title": "Chongqing on Cyberpunk 35mm",
+          "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+          "hot": "202 分"
+        }
+      ]
+    }
+  ]
+}
